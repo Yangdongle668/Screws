@@ -30,6 +30,6 @@
 
 样品含模具约10–15天，具体以图纸、材料、工艺、表面处理与检测要求确认；报价明确计时起点，量产交期另行约定。产能为月数百万件量级，受产品组合影响。汽车背景仅为相关车型零部件供应链项目供货，不扩写成直接OEM批准。
 
-应用设计中的需求和验证计划是方案逻辑，不是已测数据。没有虚构载荷、扭矩、寿命、合格率、尺寸能力、认证或客户证言。Theo Wan为已披露的编辑署名，不作为工程资质证明。
+应用设计中的需求和验证计划是方案逻辑，不是已测数据。没有虚构载荷、扭矩、寿命、合格率、尺寸能力、认证或客户证言。Theo Wan（万天恩）为ZUFEK真实的工程负责人（2026-11-30更正，此前“编辑署名”的说法已过时）；未经确认的学历、证书或年限不写入。
 
 参考：[Google AI搜索要求](https://developers.google.com/search/docs/appearance/ai-features)、[Google内链建议](https://developers.google.com/search/docs/crawling-indexing/links-crawlable)、[Google站点地图](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap)。

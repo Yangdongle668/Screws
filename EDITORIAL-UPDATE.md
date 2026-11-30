@@ -9,7 +9,7 @@
 No OEM logos, certifications, approval numbers, exact throughput, invented customer case studies or factory statistics were added.
 
 ## Author
-Theo Wan (万天恩) is explicitly an editorial pen name. The author page does not claim individual qualifications, employment history, test experience or OEM approvals. Article structured data identifies the editorial publishing identity and links to the matching author page. No fabricated headshot is used.
+Theo Wan (万天恩) is ZUFEK's real Engineering Lead (updated 2026-11-30; earlier versions of this note described the byline as an editorial pen name, which is no longer accurate). The author page and article structured data identify him as a `Person` with `jobTitle: Engineering Lead`. Do not add qualifications, employment history, test experience or OEM approvals unless they are confirmed facts. No fabricated headshot is used.
 
 ## Article coverage
 32 new practical guides (8,332 words of topic-specific source content, before shared navigation and surrounding templates) expand the blog from 10 to 42 articles. Each new guide contains a distinct problem, four substantive sections, a five-point RFQ checklist and a labeled specification example. Examples are illustrative specification discussions, not customer project reports.

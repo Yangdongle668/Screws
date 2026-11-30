@@ -11,6 +11,8 @@ export async function staticResponse(request:Request,path?:string){
  const crawl=await crawlResponse(request);if(crawl)return crawl;
  const u=new URL(request.url),pathname=path??u.pathname;
  const normalized=pathname==='/'?'/':pathname.replace(/\/$/,'')+'/';
+ // English lives at the root; send /en and /en/... links to the canonical root URL in one hop.
+ if(normalized==='/en/'||normalized.startsWith('/en/'))return Response.redirect(u.origin+normalized.slice(3)+u.search,301);
  const {locale,path:base}=splitLocale(normalized);
  if(base==='/resources/visual-library/')return Response.redirect(u.origin+localePath('/products/',locale),308);
  let html=(pages as Record<string,string>)[base];if(locale!=='en'&&html)html=localizedArticleHtml(html,base,locale,locales);

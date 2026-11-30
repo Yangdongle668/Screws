@@ -17,7 +17,7 @@ for(const [url,html] of blogPages){
  assert(html.includes('By Theo Wan')&&html.includes('rel="author"'),'Visible author '+url);
  const schemas=[...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g)].map(m=>JSON.parse(m[1]));const article=schemas.find(x=>x['@type']==='BlogPosting');
  assert(article&&article.author.name==='Theo Wan'&&article.author.url.endsWith('/authors/theo-wan/'),'Article author schema '+url);
- assert(article.publisher.name.includes('ZUFEK'));
+ assert(article.publisher['@id']?.endsWith('/#organization')&&article.inLanguage);
  assert(html.includes('Continue exploring')&&html.includes('/request-a-quote/'),'Related reading and RFQ '+url);
  assert(pages['/blog/'].includes(url),'Article missing from index '+url);
 }
