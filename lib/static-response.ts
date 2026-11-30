@@ -9,8 +9,19 @@ import {crawlResponse} from './seo/response';
 import {requestCrawlHints} from './seo/request-hints.mjs';
 // Articles published before the author update store a JSON-LD author of type Organization ("#editorial", described as a
 // pen name). Theo Wan is the real Engineering Lead, so serve the same Person node that new articles use.
-const legacyAuthor=/\{"@type":"Organization","@id":"(https:\/\/[^"]+?)\/authors\/theo-wan\/#editorial"[^{}]*?"url":"([^"]+)"\}/g;
-export const normalizeLegacyAuthor=(html:string)=>html.includes('/authors/theo-wan/#editorial')?html.replace(legacyAuthor,(_,origin,url)=>JSON.stringify({'@type':'Person','@id':origin+'/authors/theo-wan/#person',name:'Theo Wan',jobTitle:'Engineering Lead',url}).replaceAll('<','\\u003c')):html;
+// Parse the JSON-LD instead of pattern-matching it: stored HTML may use any key order or whitespace.
+const legacyAuthorId='/authors/theo-wan/#editorial';
+const replaceLegacyAuthor=(value:unknown):unknown=>{
+ if(Array.isArray(value))return value.map(replaceLegacyAuthor);
+ if(!value||typeof value!=='object')return value;
+ const node=value as Record<string,unknown>;
+ if(typeof node['@id']==='string'&&node['@id'].endsWith(legacyAuthorId)){const id=node['@id'];return {'@type':'Person','@id':id.slice(0,-'#editorial'.length)+'#person',name:'Theo Wan',jobTitle:'Engineering Lead',url:typeof node.url==='string'?node.url:id.slice(0,-'#editorial'.length)};}
+ return Object.fromEntries(Object.entries(node).map(([k,v])=>[k,replaceLegacyAuthor(v)]));
+};
+export const normalizeLegacyAuthor=(html:string)=>!(html.includes('theo-wan')&&html.includes('#editorial'))?html:html.replace(/(<script[^>]*type="application\/ld\+json"[^>]*>)([\s\S]*?)(<\/script>)/g,(whole,open,json,close)=>{
+ if(!json.includes('#editorial'))return whole;
+ try{return open+JSON.stringify(replaceLegacyAuthor(JSON.parse(json))).replaceAll('<','\\u003c')+close;}catch{return whole;}
+});
 export async function staticResponse(request:Request,path?:string){
  const crawl=await crawlResponse(request);if(crawl)return crawl;
  const u=new URL(request.url),pathname=path??u.pathname;
