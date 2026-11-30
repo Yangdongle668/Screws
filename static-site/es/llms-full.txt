@@ -319,7 +319,7 @@ Descargar la hoja de inspección en blanco (inglés) Descargar el ejemplo de pla
 
 ### Recursos técnicos para tornillos metálicos personalizados
 Source: https://zufek.net/es/resources/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T16:02:53.992Z
 
 EL CENTRO DEL CONOCIMIENTO
 
@@ -327,7 +327,7 @@ EL CENTRO DEL CONOCIMIENTO
 
 Lectura práctica para ingenieros y equipos de abastecimiento que preparan requisitos de tornillos no estándar.
 
-#### Una solicitud de cotización más clara. Una respuesta más útil.
+#### Lista de verificación para solicitar tornillos especiales. Para recibir una oferta que pueda utilizar.
 
 Revise la lista de verificación a continuación antes de enviarla. Si aún no se conoce algún detalle, cuéntanos qué queda por resolver.
 
@@ -335,7 +335,7 @@ Revise la lista de verificación a continuación antes de enviarla. Si aún no s
 
 Una revisión de planos paso a paso para solicitudes de cotización de tornillos personalizados: definición controlada, interfaces de acoplamiento, características críticas, condición final y evidencia de liberación.
 
-#### Grado, estado y articulación. Tomen la decisión juntos.
+#### Selección de material y resistencia de tornillos. Calidad, estado y unión, juntos.
 
 El nombre de un material es el comienzo de una especificación. Las propiedades de acabado requeridas, el entorno y el montaje determinan si es adecuado.
 
@@ -1119,7 +1119,7 @@ Por Theo Wan Leer guía técnica → Ver el blog técnico completo ↗
 
 ### Preguntas frecuentes sobre sujetadores personalizados
 Source: https://zufek.net/es/faq/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:57:42.020Z
 
 INFORMACIONES TÉCNICAS
 
@@ -1392,7 +1392,7 @@ Rutas y operaciones de fabricación ↗ Familias de materiales y acabados ↗ Gu
 
 ### Tornillos personalizados a partir de su dibujo de ingeniería: herramientas y muestras
 Source: https://zufek.net/es/products/custom-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 CONSTRUIDO ALREDEDOR DE SU dibujo de ingeniería
 
@@ -1540,9 +1540,47 @@ Proporcionar el plano de ingeniería, material, acabado y montaje previsto. Iden
 
 El plazo habitual para preparar las muestras, incluido el utillaje, es de unos 10–15 días. Se confirma tras revisar el plano y acordar la especificación de las muestras. La disponibilidad del material, los tratamientos especiales y las inspecciones requeridas pueden afectar a la fecha. La oferta debe indicar cuándo empieza a contar el plazo. La aprobación de muestras y la entrega de producción son hitos distintos.
 
+#### Valores de referencia de especificación
+
+Requisitos habituales y exigentes que los planos de este tipo de pieza suelen especificar, con la norma de referencia. Son valores de referencia del sector, no una capacidad garantizada de ZUFEK: los valores alcanzables para su pieza se confirman en la revisión del plano y se indican en la oferta.
+
+Parámetro Requisito habitual Requisito exigente (ejemplo) Referencia
+
+Tolerancia de rosca exterior 6g 4h o 5h4h cuando el ajuste o el bloqueo son críticos, verificado con anillos calibre pasa/no pasa ISO 965-1, ISO 1502
+
+Clase de resistencia, acero al carbono y aleado 8.8 10.9 o 12.9, con control de dureza superficial y de núcleo ISO 898-1
+
+Clase de resistencia, acero inoxidable A2-70 A4-80 ISO 3506-1
+
+Protección contra la corrosión Zincado electrolítico con pasivado Laminillas de zinc, p. ej. 720 h de niebla salina neutra sin óxido rojo ISO 4042, 10683, 9227
+
+Control de la fragilización por hidrógeno Evaluación de riesgo para piezas electrolíticas Deshidrogenado tras el recubrimiento en piezas de 320 HV o más (clase 10.9 y superiores) ISO 4042
+
+Inspección dimensional Plan de muestreo de las características críticas Clasificación 100% por visión CCD de las características críticas acordadas, con registros de medición ISO 2859-1
+
+Limpieza técnica Sin residuos de aceite ni virutas visibles Límites de partículas por clase de tamaño, extracción y análisis según ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Documentos de aprobación Informe dimensional y certificado de material Presentación PPAP nivel 3 con certificado EN 10204 3.1 AIAG PPAP, EN 10204
+
+#### Comprar a ZUFEK
+
+Condiciones prácticas para una oferta de tornillos especiales. Lo indicado en la oferta prevalece sobre este resumen.
+
+Desde 2005
+
+Dalang, Dongguan, China
+
+Estampación en frío, torneado CNC y tipo suizo
+
+Inspección por visión CCD
+
+Proyectos de cadena de suministro de componentes para aplicaciones de vehículos
+
+Muestras El utillaje y las muestras requieren aproximadamente 10–15 días tras la revisión del plano y la confirmación de la oferta. Producción repetitiva El plazo de los pedidos repetitivos se cotiza por pieza y cantidad. La capacidad mensual es de aproximadamente varios millones de piezas en el conjunto de productos. Cantidad mínima de pedido Depende de la ruta de fabricación: las piezas estampadas en frío suelen requerir lotes mayores que las torneadas. La cantidad se confirma en la oferta. Qué enviar Plano 2D (PDF) y modelo 3D (STEP), material y acabado, cantidad de muestras y anual, y las características críticas que va a inspeccionar. Documentos Indique los documentos que necesita, como un informe dimensional o un certificado de material EN 10204 3.1, para incluirlos en la oferta. Condiciones de envío Indique sus Incoterms preferidos y el destino; la oferta indica las condiciones acordadas.
+
 ### Tornillos con hombro según plano
 Source: https://zufek.net/es/products/shoulder-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 TORNILLOS ESPECIALES PRINCIPALES
 
@@ -1672,6 +1710,34 @@ Referencia geométrica DIN 610 de Wikimedia Commons. ARFISA Representaciones, SC
 
 Plano y verificación de muestras Planificación de la calidad Elaboración de un plan personalizado de inspección y aceptación de sujetadores
 
+#### Valores de referencia de especificación
+
+Requisitos habituales y exigentes que los planos de este tipo de pieza suelen especificar, con la norma de referencia. Son valores de referencia del sector, no una capacidad garantizada de ZUFEK: los valores alcanzables para su pieza se confirman en la revisión del plano y se indican en la oferta.
+
+Parámetro Requisito habitual Requisito exigente (ejemplo) Referencia
+
+Tolerancia del diámetro del hombro f9 h8, h7 o g6 con hombro rectificado ISO 7379, ISO 286-2
+
+Rugosidad superficial del hombro Ra 1.6–3.2 µm (torneado) Ra 0.4–0.8 µm (rectificado) ISO 21920-2
+
+Coaxialidad del hombro respecto a la rosca Ø0.1 mm Ø0.02–0.05 mm ISO 1101
+
+Tolerancia de rosca exterior 6g 4h o 5h4h cuando el ajuste o el bloqueo son críticos, verificado con anillos calibre pasa/no pasa ISO 965-1, ISO 1502
+
+Clase de resistencia, acero al carbono y aleado 8.8 10.9 o 12.9, con control de dureza superficial y de núcleo ISO 898-1
+
+Clase de resistencia, acero inoxidable A2-70 A4-80 ISO 3506-1
+
+Protección contra la corrosión Zincado electrolítico con pasivado Laminillas de zinc, p. ej. 720 h de niebla salina neutra sin óxido rojo ISO 4042, 10683, 9227
+
+Control de la fragilización por hidrógeno Evaluación de riesgo para piezas electrolíticas Deshidrogenado tras el recubrimiento en piezas de 320 HV o más (clase 10.9 y superiores) ISO 4042
+
+Inspección dimensional Plan de muestreo de las características críticas Clasificación 100% por visión CCD de las características críticas acordadas, con registros de medición ISO 2859-1
+
+Limpieza técnica Sin residuos de aceite ni virutas visibles Límites de partículas por clase de tamaño, extracción y análisis según ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Documentos de aprobación Informe dimensional y certificado de material Presentación PPAP nivel 3 con certificado EN 10204 3.1 AIAG PPAP, EN 10204
+
 #### Normas de referencia
 
 Las piezas especiales de esta familia suelen derivarse de las normas siguientes. Úselas como punto de partida común; el plano aprobado indica si la pieza sigue una norma y en qué aspectos.
@@ -1681,6 +1747,22 @@ Norma Alcance
 ISO 7379 Tornillos con hombro de hexágono interior: punto de partida habitual para las proporciones de cabeza, hueco y hombro.
 
 Clases de resistencia: ISO 898-1 para acero al carbono y aleado, ISO 3506-1 para acero inoxidable. Los recubrimientos suelen especificarse según ISO 4042 (electrolíticos) o ISO 10683 (laminillas de zinc).
+
+#### Comprar a ZUFEK
+
+Condiciones prácticas para una oferta de tornillos especiales. Lo indicado en la oferta prevalece sobre este resumen.
+
+Desde 2005
+
+Dalang, Dongguan, China
+
+Estampación en frío, torneado CNC y tipo suizo
+
+Inspección por visión CCD
+
+Proyectos de cadena de suministro de componentes para aplicaciones de vehículos
+
+Muestras El utillaje y las muestras requieren aproximadamente 10–15 días tras la revisión del plano y la confirmación de la oferta. Producción repetitiva El plazo de los pedidos repetitivos se cotiza por pieza y cantidad. La capacidad mensual es de aproximadamente varios millones de piezas en el conjunto de productos. Cantidad mínima de pedido Depende de la ruta de fabricación: las piezas estampadas en frío suelen requerir lotes mayores que las torneadas. La cantidad se confirma en la oferta. Qué enviar Plano 2D (PDF) y modelo 3D (STEP), material y acabado, cantidad de muestras y anual, y las características críticas que va a inspeccionar. Documentos Indique los documentos que necesita, como un informe dimensional o un certificado de material EN 10204 3.1, para incluirlos en la oferta. Condiciones de envío Indique sus Incoterms preferidos y el destino; la oferta indica las condiciones acordadas.
 
 TEMAS DE ESPECIFICACIÓN CONECTADOS
 
@@ -1728,7 +1810,7 @@ Revise toda la cadena axial, incluidas arandelas y superficie de asiento. El hom
 
 ### Tornillos cautivos según dibujo de ingeniería
 Source: https://zufek.net/es/products/captive-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 DISEÑADO PARA LA RETENCIÓN
 
@@ -1820,6 +1902,46 @@ Proporcionar el plano de ingeniería, material, acabado y montaje previsto. Iden
 
 El plazo habitual para preparar las muestras, incluido el utillaje, es de unos 10–15 días. Se confirma tras revisar el plano y acordar la especificación de las muestras. La disponibilidad del material, los tratamientos especiales y las inspecciones requeridas pueden afectar a la fecha. La oferta debe indicar cuándo empieza a contar el plazo. La aprobación de muestras y la entrega de producción son hitos distintos.
 
+#### Valores de referencia de especificación
+
+Requisitos habituales y exigentes que los planos de este tipo de pieza suelen especificar, con la norma de referencia. Son valores de referencia del sector, no una capacidad garantizada de ZUFEK: los valores alcanzables para su pieza se confirman en la revisión del plano y se indican en la oferta.
+
+Parámetro Requisito habitual Requisito exigente (ejemplo) Referencia
+
+Retención imperdible Tornillo retenido por una garganta o un vástago reducido Fuerza de retención especificada, verificada en cada lote —
+
+Tolerancia de rosca exterior 6g 4h o 5h4h cuando el ajuste o el bloqueo son críticos, verificado con anillos calibre pasa/no pasa ISO 965-1, ISO 1502
+
+Clase de resistencia, acero al carbono y aleado 8.8 10.9 o 12.9, con control de dureza superficial y de núcleo ISO 898-1
+
+Clase de resistencia, acero inoxidable A2-70 A4-80 ISO 3506-1
+
+Protección contra la corrosión Zincado electrolítico con pasivado Laminillas de zinc, p. ej. 720 h de niebla salina neutra sin óxido rojo ISO 4042, 10683, 9227
+
+Control de la fragilización por hidrógeno Evaluación de riesgo para piezas electrolíticas Deshidrogenado tras el recubrimiento en piezas de 320 HV o más (clase 10.9 y superiores) ISO 4042
+
+Inspección dimensional Plan de muestreo de las características críticas Clasificación 100% por visión CCD de las características críticas acordadas, con registros de medición ISO 2859-1
+
+Limpieza técnica Sin residuos de aceite ni virutas visibles Límites de partículas por clase de tamaño, extracción y análisis según ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Documentos de aprobación Informe dimensional y certificado de material Presentación PPAP nivel 3 con certificado EN 10204 3.1 AIAG PPAP, EN 10204
+
+#### Comprar a ZUFEK
+
+Condiciones prácticas para una oferta de tornillos especiales. Lo indicado en la oferta prevalece sobre este resumen.
+
+Desde 2005
+
+Dalang, Dongguan, China
+
+Estampación en frío, torneado CNC y tipo suizo
+
+Inspección por visión CCD
+
+Proyectos de cadena de suministro de componentes para aplicaciones de vehículos
+
+Muestras El utillaje y las muestras requieren aproximadamente 10–15 días tras la revisión del plano y la confirmación de la oferta. Producción repetitiva El plazo de los pedidos repetitivos se cotiza por pieza y cantidad. La capacidad mensual es de aproximadamente varios millones de piezas en el conjunto de productos. Cantidad mínima de pedido Depende de la ruta de fabricación: las piezas estampadas en frío suelen requerir lotes mayores que las torneadas. La cantidad se confirma en la oferta. Qué enviar Plano 2D (PDF) y modelo 3D (STEP), material y acabado, cantidad de muestras y anual, y las características críticas que va a inspeccionar. Documentos Indique los documentos que necesita, como un informe dimensional o un certificado de material EN 10204 3.1, para incluirlos en la oferta. Condiciones de envío Indique sus Incoterms preferidos y el destino; la oferta indica las condiciones acordadas.
+
 TEMAS DE ESPECIFICACIÓN CONECTADOS
 
 #### Conecte la pieza a sus requisitos.
@@ -1834,7 +1956,7 @@ Sujetadores de accionamiento especial y cabeza personalizada para paneles de acc
 
 ### Tornillos de cabeza especial según plano de ingeniería
 Source: https://zufek.net/es/products/special-head-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 GEOMETRÍA ESPECÍFICA DE LA APLICACIÓN
 
@@ -1920,6 +2042,44 @@ Proporcionar el plano de ingeniería, material, acabado y montaje previsto. Iden
 
 El plazo habitual para preparar las muestras, incluido el utillaje, es de unos 10–15 días. Se confirma tras revisar el plano y acordar la especificación de las muestras. La disponibilidad del material, los tratamientos especiales y las inspecciones requeridas pueden afectar a la fecha. La oferta debe indicar cuándo empieza a contar el plazo. La aprobación de muestras y la entrega de producción son hitos distintos.
 
+#### Valores de referencia de especificación
+
+Requisitos habituales y exigentes que los planos de este tipo de pieza suelen especificar, con la norma de referencia. Son valores de referencia del sector, no una capacidad garantizada de ZUFEK: los valores alcanzables para su pieza se confirman en la revisión del plano y se indican en la oferta.
+
+Parámetro Requisito habitual Requisito exigente (ejemplo) Referencia
+
+Tolerancia de rosca exterior 6g 4h o 5h4h cuando el ajuste o el bloqueo son críticos, verificado con anillos calibre pasa/no pasa ISO 965-1, ISO 1502
+
+Clase de resistencia, acero al carbono y aleado 8.8 10.9 o 12.9, con control de dureza superficial y de núcleo ISO 898-1
+
+Clase de resistencia, acero inoxidable A2-70 A4-80 ISO 3506-1
+
+Protección contra la corrosión Zincado electrolítico con pasivado Laminillas de zinc, p. ej. 720 h de niebla salina neutra sin óxido rojo ISO 4042, 10683, 9227
+
+Control de la fragilización por hidrógeno Evaluación de riesgo para piezas electrolíticas Deshidrogenado tras el recubrimiento en piezas de 320 HV o más (clase 10.9 y superiores) ISO 4042
+
+Inspección dimensional Plan de muestreo de las características críticas Clasificación 100% por visión CCD de las características críticas acordadas, con registros de medición ISO 2859-1
+
+Limpieza técnica Sin residuos de aceite ni virutas visibles Límites de partículas por clase de tamaño, extracción y análisis según ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Documentos de aprobación Informe dimensional y certificado de material Presentación PPAP nivel 3 con certificado EN 10204 3.1 AIAG PPAP, EN 10204
+
+#### Comprar a ZUFEK
+
+Condiciones prácticas para una oferta de tornillos especiales. Lo indicado en la oferta prevalece sobre este resumen.
+
+Desde 2005
+
+Dalang, Dongguan, China
+
+Estampación en frío, torneado CNC y tipo suizo
+
+Inspección por visión CCD
+
+Proyectos de cadena de suministro de componentes para aplicaciones de vehículos
+
+Muestras El utillaje y las muestras requieren aproximadamente 10–15 días tras la revisión del plano y la confirmación de la oferta. Producción repetitiva El plazo de los pedidos repetitivos se cotiza por pieza y cantidad. La capacidad mensual es de aproximadamente varios millones de piezas en el conjunto de productos. Cantidad mínima de pedido Depende de la ruta de fabricación: las piezas estampadas en frío suelen requerir lotes mayores que las torneadas. La cantidad se confirma en la oferta. Qué enviar Plano 2D (PDF) y modelo 3D (STEP), material y acabado, cantidad de muestras y anual, y las características críticas que va a inspeccionar. Documentos Indique los documentos que necesita, como un informe dimensional o un certificado de material EN 10204 3.1, para incluirlos en la oferta. Condiciones de envío Indique sus Incoterms preferidos y el destino; la oferta indica las condiciones acordadas.
+
 TEMAS DE ESPECIFICACIÓN CONECTADOS
 
 #### Conecte la pieza a sus requisitos.
@@ -1956,9 +2116,9 @@ REQUISITOS DE SOLICITUD
 
 Sujetadores de accionamiento especial y cabeza personalizada para paneles de acceso, carcasas protectoras y equipos de seguridad reparables.
 
-### Tornillos especiales principales
+### Tornillos con hombro, de seguridad y prisioneros a medida
 Source: https://zufek.net/es/products/core-custom-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 COLECCIÓN FAMILIAR DE PRODUCTOS
 
@@ -2034,9 +2194,47 @@ Verifique la función con la contraparte.
 
 Preparar la solicitud Planificación de la calidad
 
+#### Valores de referencia de especificación
+
+Requisitos habituales y exigentes que los planos de este tipo de pieza suelen especificar, con la norma de referencia. Son valores de referencia del sector, no una capacidad garantizada de ZUFEK: los valores alcanzables para su pieza se confirman en la revisión del plano y se indican en la oferta.
+
+Parámetro Requisito habitual Requisito exigente (ejemplo) Referencia
+
+Tolerancia de rosca exterior 6g 4h o 5h4h cuando el ajuste o el bloqueo son críticos, verificado con anillos calibre pasa/no pasa ISO 965-1, ISO 1502
+
+Clase de resistencia, acero al carbono y aleado 8.8 10.9 o 12.9, con control de dureza superficial y de núcleo ISO 898-1
+
+Clase de resistencia, acero inoxidable A2-70 A4-80 ISO 3506-1
+
+Protección contra la corrosión Zincado electrolítico con pasivado Laminillas de zinc, p. ej. 720 h de niebla salina neutra sin óxido rojo ISO 4042, 10683, 9227
+
+Control de la fragilización por hidrógeno Evaluación de riesgo para piezas electrolíticas Deshidrogenado tras el recubrimiento en piezas de 320 HV o más (clase 10.9 y superiores) ISO 4042
+
+Inspección dimensional Plan de muestreo de las características críticas Clasificación 100% por visión CCD de las características críticas acordadas, con registros de medición ISO 2859-1
+
+Limpieza técnica Sin residuos de aceite ni virutas visibles Límites de partículas por clase de tamaño, extracción y análisis según ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Documentos de aprobación Informe dimensional y certificado de material Presentación PPAP nivel 3 con certificado EN 10204 3.1 AIAG PPAP, EN 10204
+
+#### Comprar a ZUFEK
+
+Condiciones prácticas para una oferta de tornillos especiales. Lo indicado en la oferta prevalece sobre este resumen.
+
+Desde 2005
+
+Dalang, Dongguan, China
+
+Estampación en frío, torneado CNC y tipo suizo
+
+Inspección por visión CCD
+
+Proyectos de cadena de suministro de componentes para aplicaciones de vehículos
+
+Muestras El utillaje y las muestras requieren aproximadamente 10–15 días tras la revisión del plano y la confirmación de la oferta. Producción repetitiva El plazo de los pedidos repetitivos se cotiza por pieza y cantidad. La capacidad mensual es de aproximadamente varios millones de piezas en el conjunto de productos. Cantidad mínima de pedido Depende de la ruta de fabricación: las piezas estampadas en frío suelen requerir lotes mayores que las torneadas. La cantidad se confirma en la oferta. Qué enviar Plano 2D (PDF) y modelo 3D (STEP), material y acabado, cantidad de muestras y anual, y las características críticas que va a inspeccionar. Documentos Indique los documentos que necesita, como un informe dimensional o un certificado de material EN 10204 3.1, para incluirlos en la oferta. Condiciones de envío Indique sus Incoterms preferidos y el destino; la oferta indica las condiciones acordadas.
+
 ### Cabezas especiales y pernos funcionales
 Source: https://zufek.net/es/products/special-head-bolts/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 COLECCIÓN FAMILIAR DE PRODUCTOS
 
@@ -2124,9 +2322,47 @@ Compruebe asiento y giro al apretar.
 
 Preparar la solicitud Planificación de la calidad
 
-### Roscas y mangos especiales
+#### Valores de referencia de especificación
+
+Requisitos habituales y exigentes que los planos de este tipo de pieza suelen especificar, con la norma de referencia. Son valores de referencia del sector, no una capacidad garantizada de ZUFEK: los valores alcanzables para su pieza se confirman en la revisión del plano y se indican en la oferta.
+
+Parámetro Requisito habitual Requisito exigente (ejemplo) Referencia
+
+Tolerancia de rosca exterior 6g 4h o 5h4h cuando el ajuste o el bloqueo son críticos, verificado con anillos calibre pasa/no pasa ISO 965-1, ISO 1502
+
+Clase de resistencia, acero al carbono y aleado 8.8 10.9 o 12.9, con control de dureza superficial y de núcleo ISO 898-1
+
+Clase de resistencia, acero inoxidable A2-70 A4-80 ISO 3506-1
+
+Protección contra la corrosión Zincado electrolítico con pasivado Laminillas de zinc, p. ej. 720 h de niebla salina neutra sin óxido rojo ISO 4042, 10683, 9227
+
+Control de la fragilización por hidrógeno Evaluación de riesgo para piezas electrolíticas Deshidrogenado tras el recubrimiento en piezas de 320 HV o más (clase 10.9 y superiores) ISO 4042
+
+Inspección dimensional Plan de muestreo de las características críticas Clasificación 100% por visión CCD de las características críticas acordadas, con registros de medición ISO 2859-1
+
+Limpieza técnica Sin residuos de aceite ni virutas visibles Límites de partículas por clase de tamaño, extracción y análisis según ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Documentos de aprobación Informe dimensional y certificado de material Presentación PPAP nivel 3 con certificado EN 10204 3.1 AIAG PPAP, EN 10204
+
+#### Comprar a ZUFEK
+
+Condiciones prácticas para una oferta de tornillos especiales. Lo indicado en la oferta prevalece sobre este resumen.
+
+Desde 2005
+
+Dalang, Dongguan, China
+
+Estampación en frío, torneado CNC y tipo suizo
+
+Inspección por visión CCD
+
+Proyectos de cadena de suministro de componentes para aplicaciones de vehículos
+
+Muestras El utillaje y las muestras requieren aproximadamente 10–15 días tras la revisión del plano y la confirmación de la oferta. Producción repetitiva El plazo de los pedidos repetitivos se cotiza por pieza y cantidad. La capacidad mensual es de aproximadamente varios millones de piezas en el conjunto de productos. Cantidad mínima de pedido Depende de la ruta de fabricación: las piezas estampadas en frío suelen requerir lotes mayores que las torneadas. La cantidad se confirma en la oferta. Qué enviar Plano 2D (PDF) y modelo 3D (STEP), material y acabado, cantidad de muestras y anual, y las características críticas que va a inspeccionar. Documentos Indique los documentos que necesita, como un informe dimensional o un certificado de material EN 10204 3.1, para incluirlos en la oferta. Condiciones de envío Indique sus Incoterms preferidos y el destino; la oferta indica las condiciones acordadas.
+
+### Tornillos de rosca y vástago especiales: paso fino, cónicos
 Source: https://zufek.net/es/products/special-thread-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 COLECCIÓN FAMILIAR DE PRODUCTOS
 
@@ -2194,9 +2430,49 @@ Verifique rosca final y acoplamiento útil por separado.
 
 Preparar la solicitud Planificación de la calidad
 
-### Estructuras compuestas
+#### Valores de referencia de especificación
+
+Requisitos habituales y exigentes que los planos de este tipo de pieza suelen especificar, con la norma de referencia. Son valores de referencia del sector, no una capacidad garantizada de ZUFEK: los valores alcanzables para su pieza se confirman en la revisión del plano y se indican en la oferta.
+
+Parámetro Requisito habitual Requisito exigente (ejemplo) Referencia
+
+Perfil de rosca Rosca métrica ISO de paso fino, 6g Paso o perfil especial, con calibres de rosca fabricados según plano ISO 261, ISO 965-1
+
+Tolerancia de rosca exterior 6g 4h o 5h4h cuando el ajuste o el bloqueo son críticos, verificado con anillos calibre pasa/no pasa ISO 965-1, ISO 1502
+
+Clase de resistencia, acero al carbono y aleado 8.8 10.9 o 12.9, con control de dureza superficial y de núcleo ISO 898-1
+
+Clase de resistencia, acero inoxidable A2-70 A4-80 ISO 3506-1
+
+Protección contra la corrosión Zincado electrolítico con pasivado Laminillas de zinc, p. ej. 720 h de niebla salina neutra sin óxido rojo ISO 4042, 10683, 9227
+
+Control de la fragilización por hidrógeno Evaluación de riesgo para piezas electrolíticas Deshidrogenado tras el recubrimiento en piezas de 320 HV o más (clase 10.9 y superiores) ISO 4042
+
+Inspección dimensional Plan de muestreo de las características críticas Clasificación 100% por visión CCD de las características críticas acordadas, con registros de medición ISO 2859-1
+
+Limpieza técnica Sin residuos de aceite ni virutas visibles Límites de partículas por clase de tamaño, extracción y análisis según ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Documentos de aprobación Informe dimensional y certificado de material Presentación PPAP nivel 3 con certificado EN 10204 3.1 AIAG PPAP, EN 10204
+
+#### Comprar a ZUFEK
+
+Condiciones prácticas para una oferta de tornillos especiales. Lo indicado en la oferta prevalece sobre este resumen.
+
+Desde 2005
+
+Dalang, Dongguan, China
+
+Estampación en frío, torneado CNC y tipo suizo
+
+Inspección por visión CCD
+
+Proyectos de cadena de suministro de componentes para aplicaciones de vehículos
+
+Muestras El utillaje y las muestras requieren aproximadamente 10–15 días tras la revisión del plano y la confirmación de la oferta. Producción repetitiva El plazo de los pedidos repetitivos se cotiza por pieza y cantidad. La capacidad mensual es de aproximadamente varios millones de piezas en el conjunto de productos. Cantidad mínima de pedido Depende de la ruta de fabricación: las piezas estampadas en frío suelen requerir lotes mayores que las torneadas. La cantidad se confirma en la oferta. Qué enviar Plano 2D (PDF) y modelo 3D (STEP), material y acabado, cantidad de muestras y anual, y las características críticas que va a inspeccionar. Documentos Indique los documentos que necesita, como un informe dimensional o un certificado de material EN 10204 3.1, para incluirlos en la oferta. Condiciones de envío Indique sus Incoterms preferidos y el destino; la oferta indica las condiciones acordadas.
+
+### Tornillos multifunción: taladros transversales y a presión
 Source: https://zufek.net/es/products/compound-structure-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 COLECCIÓN FAMILIAR DE PRODUCTOS
 
@@ -2264,9 +2540,47 @@ Verifique su relación tras el acabado.
 
 Preparar la solicitud Planificación de la calidad
 
+#### Valores de referencia de especificación
+
+Requisitos habituales y exigentes que los planos de este tipo de pieza suelen especificar, con la norma de referencia. Son valores de referencia del sector, no una capacidad garantizada de ZUFEK: los valores alcanzables para su pieza se confirman en la revisión del plano y se indican en la oferta.
+
+Parámetro Requisito habitual Requisito exigente (ejemplo) Referencia
+
+Tolerancia de rosca exterior 6g 4h o 5h4h cuando el ajuste o el bloqueo son críticos, verificado con anillos calibre pasa/no pasa ISO 965-1, ISO 1502
+
+Clase de resistencia, acero al carbono y aleado 8.8 10.9 o 12.9, con control de dureza superficial y de núcleo ISO 898-1
+
+Clase de resistencia, acero inoxidable A2-70 A4-80 ISO 3506-1
+
+Protección contra la corrosión Zincado electrolítico con pasivado Laminillas de zinc, p. ej. 720 h de niebla salina neutra sin óxido rojo ISO 4042, 10683, 9227
+
+Control de la fragilización por hidrógeno Evaluación de riesgo para piezas electrolíticas Deshidrogenado tras el recubrimiento en piezas de 320 HV o más (clase 10.9 y superiores) ISO 4042
+
+Inspección dimensional Plan de muestreo de las características críticas Clasificación 100% por visión CCD de las características críticas acordadas, con registros de medición ISO 2859-1
+
+Limpieza técnica Sin residuos de aceite ni virutas visibles Límites de partículas por clase de tamaño, extracción y análisis según ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Documentos de aprobación Informe dimensional y certificado de material Presentación PPAP nivel 3 con certificado EN 10204 3.1 AIAG PPAP, EN 10204
+
+#### Comprar a ZUFEK
+
+Condiciones prácticas para una oferta de tornillos especiales. Lo indicado en la oferta prevalece sobre este resumen.
+
+Desde 2005
+
+Dalang, Dongguan, China
+
+Estampación en frío, torneado CNC y tipo suizo
+
+Inspección por visión CCD
+
+Proyectos de cadena de suministro de componentes para aplicaciones de vehículos
+
+Muestras El utillaje y las muestras requieren aproximadamente 10–15 días tras la revisión del plano y la confirmación de la oferta. Producción repetitiva El plazo de los pedidos repetitivos se cotiza por pieza y cantidad. La capacidad mensual es de aproximadamente varios millones de piezas en el conjunto de productos. Cantidad mínima de pedido Depende de la ruta de fabricación: las piezas estampadas en frío suelen requerir lotes mayores que las torneadas. La cantidad se confirma en la oferta. Qué enviar Plano 2D (PDF) y modelo 3D (STEP), material y acabado, cantidad de muestras y anual, y las características críticas que va a inspeccionar. Documentos Indique los documentos que necesita, como un informe dimensional o un certificado de material EN 10204 3.1, para incluirlos en la oferta. Condiciones de envío Indique sus Incoterms preferidos y el destino; la oferta indica las condiciones acordadas.
+
 ### Tornillos de seguridad y resistentes a manipulaciones según plano de ingeniería
 Source: https://zufek.net/es/products/security-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 TORNILLOS ESPECIALES PRINCIPALES
 
@@ -2398,6 +2712,30 @@ Proporcione el dibujo de ingeniería del variador o la especificación de la her
 
 El plazo habitual para preparar las muestras, incluido el utillaje, es de unos 10–15 días. Se confirma tras revisar el plano y acordar la especificación de las muestras. La disponibilidad del material, los tratamientos especiales y las inspecciones requeridas pueden afectar a la fecha. La oferta debe indicar cuándo empieza a contar el plazo. La aprobación de muestras y la entrega de producción son hitos distintos.
 
+#### Valores de referencia de especificación
+
+Requisitos habituales y exigentes que los planos de este tipo de pieza suelen especificar, con la norma de referencia. Son valores de referencia del sector, no una capacidad garantizada de ZUFEK: los valores alcanzables para su pieza se confirman en la revisión del plano y se indican en la oferta.
+
+Parámetro Requisito habitual Requisito exigente (ejemplo) Referencia
+
+Accionamiento Hexalobular según ISO 10664 Accionamiento de seguridad con pivote o propio, verificado con una referencia de herramienta controlada ISO 10664
+
+Tolerancia de rosca exterior 6g 4h o 5h4h cuando el ajuste o el bloqueo son críticos, verificado con anillos calibre pasa/no pasa ISO 965-1, ISO 1502
+
+Clase de resistencia, acero al carbono y aleado 8.8 10.9 o 12.9, con control de dureza superficial y de núcleo ISO 898-1
+
+Clase de resistencia, acero inoxidable A2-70 A4-80 ISO 3506-1
+
+Protección contra la corrosión Zincado electrolítico con pasivado Laminillas de zinc, p. ej. 720 h de niebla salina neutra sin óxido rojo ISO 4042, 10683, 9227
+
+Control de la fragilización por hidrógeno Evaluación de riesgo para piezas electrolíticas Deshidrogenado tras el recubrimiento en piezas de 320 HV o más (clase 10.9 y superiores) ISO 4042
+
+Inspección dimensional Plan de muestreo de las características críticas Clasificación 100% por visión CCD de las características críticas acordadas, con registros de medición ISO 2859-1
+
+Limpieza técnica Sin residuos de aceite ni virutas visibles Límites de partículas por clase de tamaño, extracción y análisis según ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Documentos de aprobación Informe dimensional y certificado de material Presentación PPAP nivel 3 con certificado EN 10204 3.1 AIAG PPAP, EN 10204
+
 #### Normas de referencia
 
 Las piezas especiales de esta familia suelen derivarse de las normas siguientes. Úselas como punto de partida común; el plano aprobado indica si la pieza sigue una norma y en qué aspectos.
@@ -2407,6 +2745,22 @@ Norma Alcance
 ISO 10664 Accionamiento hexalobular interior. Las variantes con pivote y otros accionamientos de seguridad suelen definirse por plano o referencia de herramienta.
 
 Clases de resistencia: ISO 898-1 para acero al carbono y aleado, ISO 3506-1 para acero inoxidable. Los recubrimientos suelen especificarse según ISO 4042 (electrolíticos) o ISO 10683 (laminillas de zinc).
+
+#### Comprar a ZUFEK
+
+Condiciones prácticas para una oferta de tornillos especiales. Lo indicado en la oferta prevalece sobre este resumen.
+
+Desde 2005
+
+Dalang, Dongguan, China
+
+Estampación en frío, torneado CNC y tipo suizo
+
+Inspección por visión CCD
+
+Proyectos de cadena de suministro de componentes para aplicaciones de vehículos
+
+Muestras El utillaje y las muestras requieren aproximadamente 10–15 días tras la revisión del plano y la confirmación de la oferta. Producción repetitiva El plazo de los pedidos repetitivos se cotiza por pieza y cantidad. La capacidad mensual es de aproximadamente varios millones de piezas en el conjunto de productos. Cantidad mínima de pedido Depende de la ruta de fabricación: las piezas estampadas en frío suelen requerir lotes mayores que las torneadas. La cantidad se confirma en la oferta. Qué enviar Plano 2D (PDF) y modelo 3D (STEP), material y acabado, cantidad de muestras y anual, y las características críticas que va a inspeccionar. Documentos Indique los documentos que necesita, como un informe dimensional o un certificado de material EN 10204 3.1, para incluirlos en la oferta. Condiciones de envío Indique sus Incoterms preferidos y el destino; la oferta indica las condiciones acordadas.
 
 TEMAS DE ESPECIFICACIÓN CONECTADOS
 
@@ -2422,7 +2776,7 @@ Los grupos A2/A4 y las clases como 70 u 80 describen elementos de fijación de a
 
 ### Tornillos huecos y con taladro pasante
 Source: https://zufek.net/es/products/hollow-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 TORNILLOS ESPECIALES PRINCIPALES
 
@@ -2536,6 +2890,30 @@ Revise el espesor mínimo restante en la raíz de la rosca y en los cruces. Plan
 
 Coordinar acabado interior, limpieza e inspección La preparación de utillaje y muestras suele requerir aproximadamente 10–15 días tras revisión técnica y confirmación. Acuerde en la oferta inicio, aceptación de muestras y calendario de producción.
 
+#### Valores de referencia de especificación
+
+Requisitos habituales y exigentes que los planos de este tipo de pieza suelen especificar, con la norma de referencia. Son valores de referencia del sector, no una capacidad garantizada de ZUFEK: los valores alcanzables para su pieza se confirman en la revisión del plano y se indican en la oferta.
+
+Parámetro Requisito habitual Requisito exigente (ejemplo) Referencia
+
+Superficie de estanqueidad Ra 3.2 µm Ra 0.8 µm o más fino, planitud 0.02 mm, ensayo de fugas o de presión ISO 21920-2, ISO 1101
+
+Tolerancia de rosca exterior 6g 4h o 5h4h cuando el ajuste o el bloqueo son críticos, verificado con anillos calibre pasa/no pasa ISO 965-1, ISO 1502
+
+Clase de resistencia, acero al carbono y aleado 8.8 10.9 o 12.9, con control de dureza superficial y de núcleo ISO 898-1
+
+Clase de resistencia, acero inoxidable A2-70 A4-80 ISO 3506-1
+
+Protección contra la corrosión Zincado electrolítico con pasivado Laminillas de zinc, p. ej. 720 h de niebla salina neutra sin óxido rojo ISO 4042, 10683, 9227
+
+Control de la fragilización por hidrógeno Evaluación de riesgo para piezas electrolíticas Deshidrogenado tras el recubrimiento en piezas de 320 HV o más (clase 10.9 y superiores) ISO 4042
+
+Inspección dimensional Plan de muestreo de las características críticas Clasificación 100% por visión CCD de las características críticas acordadas, con registros de medición ISO 2859-1
+
+Limpieza técnica Sin residuos de aceite ni virutas visibles Límites de partículas por clase de tamaño, extracción y análisis según ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Documentos de aprobación Informe dimensional y certificado de material Presentación PPAP nivel 3 con certificado EN 10204 3.1 AIAG PPAP, EN 10204
+
 #### Normas de referencia
 
 Las piezas especiales de esta familia suelen derivarse de las normas siguientes. Úselas como punto de partida común; el plano aprobado indica si la pieza sigue una norma y en qué aspectos.
@@ -2545,6 +2923,22 @@ Norma Alcance
 DIN 7643 Tornillos huecos (banjo) para racores de anillo en conexiones de fluidos.
 
 Clases de resistencia: ISO 898-1 para acero al carbono y aleado, ISO 3506-1 para acero inoxidable. Los recubrimientos suelen especificarse según ISO 4042 (electrolíticos) o ISO 10683 (laminillas de zinc).
+
+#### Comprar a ZUFEK
+
+Condiciones prácticas para una oferta de tornillos especiales. Lo indicado en la oferta prevalece sobre este resumen.
+
+Desde 2005
+
+Dalang, Dongguan, China
+
+Estampación en frío, torneado CNC y tipo suizo
+
+Inspección por visión CCD
+
+Proyectos de cadena de suministro de componentes para aplicaciones de vehículos
+
+Muestras El utillaje y las muestras requieren aproximadamente 10–15 días tras la revisión del plano y la confirmación de la oferta. Producción repetitiva El plazo de los pedidos repetitivos se cotiza por pieza y cantidad. La capacidad mensual es de aproximadamente varios millones de piezas en el conjunto de productos. Cantidad mínima de pedido Depende de la ruta de fabricación: las piezas estampadas en frío suelen requerir lotes mayores que las torneadas. La cantidad se confirma en la oferta. Qué enviar Plano 2D (PDF) y modelo 3D (STEP), material y acabado, cantidad de muestras y anual, y las características críticas que va a inspeccionar. Documentos Indique los documentos que necesita, como un informe dimensional o un certificado de material EN 10204 3.1, para incluirlos en la oferta. Condiciones de envío Indique sus Incoterms preferidos y el destino; la oferta indica las condiciones acordadas.
 
 TEMAS DE ESPECIFICACIÓN CONECTADOS
 
@@ -2572,7 +2966,7 @@ La resistencia del cobre varía sustancialmente según la aleación, la forma de
 
 ### Tornillos de brida personalizados según dibujo de ingeniería
 Source: https://zufek.net/es/products/flange-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 TORNILLOS ESPECIALES PRINCIPALES
 
@@ -2704,6 +3098,28 @@ Incluya los requisitos del material de acoplamiento y de la cara del rodamiento.
 
 El plazo habitual para preparar las muestras, incluido el utillaje, es de unos 10–15 días. Se confirma tras revisar el plano y acordar la especificación de las muestras. La disponibilidad del material, los tratamientos especiales y las inspecciones requeridas pueden afectar a la fecha. La oferta debe indicar cuándo empieza a contar el plazo. La aprobación de muestras y la entrega de producción son hitos distintos.
 
+#### Valores de referencia de especificación
+
+Requisitos habituales y exigentes que los planos de este tipo de pieza suelen especificar, con la norma de referencia. Son valores de referencia del sector, no una capacidad garantizada de ZUFEK: los valores alcanzables para su pieza se confirman en la revisión del plano y se indican en la oferta.
+
+Parámetro Requisito habitual Requisito exigente (ejemplo) Referencia
+
+Tolerancia de rosca exterior 6g 4h o 5h4h cuando el ajuste o el bloqueo son críticos, verificado con anillos calibre pasa/no pasa ISO 965-1, ISO 1502
+
+Clase de resistencia, acero al carbono y aleado 8.8 10.9 o 12.9, con control de dureza superficial y de núcleo ISO 898-1
+
+Clase de resistencia, acero inoxidable A2-70 A4-80 ISO 3506-1
+
+Protección contra la corrosión Zincado electrolítico con pasivado Laminillas de zinc, p. ej. 720 h de niebla salina neutra sin óxido rojo ISO 4042, 10683, 9227
+
+Control de la fragilización por hidrógeno Evaluación de riesgo para piezas electrolíticas Deshidrogenado tras el recubrimiento en piezas de 320 HV o más (clase 10.9 y superiores) ISO 4042
+
+Inspección dimensional Plan de muestreo de las características críticas Clasificación 100% por visión CCD de las características críticas acordadas, con registros de medición ISO 2859-1
+
+Limpieza técnica Sin residuos de aceite ni virutas visibles Límites de partículas por clase de tamaño, extracción y análisis según ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Documentos de aprobación Informe dimensional y certificado de material Presentación PPAP nivel 3 con certificado EN 10204 3.1 AIAG PPAP, EN 10204
+
 #### Normas de referencia
 
 Las piezas especiales de esta familia suelen derivarse de las normas siguientes. Úselas como punto de partida común; el plano aprobado indica si la pieza sigue una norma y en qué aspectos.
@@ -2713,6 +3129,22 @@ Norma Alcance
 ISO 4162 Tornillos hexagonales con brida y superficie de apoyo integrada.
 
 Clases de resistencia: ISO 898-1 para acero al carbono y aleado, ISO 3506-1 para acero inoxidable. Los recubrimientos suelen especificarse según ISO 4042 (electrolíticos) o ISO 10683 (laminillas de zinc).
+
+#### Comprar a ZUFEK
+
+Condiciones prácticas para una oferta de tornillos especiales. Lo indicado en la oferta prevalece sobre este resumen.
+
+Desde 2005
+
+Dalang, Dongguan, China
+
+Estampación en frío, torneado CNC y tipo suizo
+
+Inspección por visión CCD
+
+Proyectos de cadena de suministro de componentes para aplicaciones de vehículos
+
+Muestras El utillaje y las muestras requieren aproximadamente 10–15 días tras la revisión del plano y la confirmación de la oferta. Producción repetitiva El plazo de los pedidos repetitivos se cotiza por pieza y cantidad. La capacidad mensual es de aproximadamente varios millones de piezas en el conjunto de productos. Cantidad mínima de pedido Depende de la ruta de fabricación: las piezas estampadas en frío suelen requerir lotes mayores que las torneadas. La cantidad se confirma en la oferta. Qué enviar Plano 2D (PDF) y modelo 3D (STEP), material y acabado, cantidad de muestras y anual, y las características críticas que va a inspeccionar. Documentos Indique los documentos que necesita, como un informe dimensional o un certificado de material EN 10204 3.1, para incluirlos en la oferta. Condiciones de envío Indique sus Incoterms preferidos y el destino; la oferta indica las condiciones acordadas.
 
 TEMAS DE ESPECIFICACIÓN CONECTADOS
 
@@ -2740,7 +3172,7 @@ Se suministra un tornillo premontado como un conjunto pequeño. La arandela, el 
 
 ### Tornillos de ajuste y pulgar moleteados según dibujo de ingeniería
 Source: https://zufek.net/es/products/knurled-thumb-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 TORNILLOS ESPECIALES PRINCIPALES
 
@@ -2874,6 +3306,28 @@ Especifique el agarre del cabezal, el recorrido de ajuste y cualquier método de
 
 El plazo habitual para preparar las muestras, incluido el utillaje, es de unos 10–15 días. Se confirma tras revisar el plano y acordar la especificación de las muestras. La disponibilidad del material, los tratamientos especiales y las inspecciones requeridas pueden afectar a la fecha. La oferta debe indicar cuándo empieza a contar el plazo. La aprobación de muestras y la entrega de producción son hitos distintos.
 
+#### Valores de referencia de especificación
+
+Requisitos habituales y exigentes que los planos de este tipo de pieza suelen especificar, con la norma de referencia. Son valores de referencia del sector, no una capacidad garantizada de ZUFEK: los valores alcanzables para su pieza se confirman en la revisión del plano y se indican en la oferta.
+
+Parámetro Requisito habitual Requisito exigente (ejemplo) Referencia
+
+Tolerancia de rosca exterior 6g 4h o 5h4h cuando el ajuste o el bloqueo son críticos, verificado con anillos calibre pasa/no pasa ISO 965-1, ISO 1502
+
+Clase de resistencia, acero al carbono y aleado 8.8 10.9 o 12.9, con control de dureza superficial y de núcleo ISO 898-1
+
+Clase de resistencia, acero inoxidable A2-70 A4-80 ISO 3506-1
+
+Protección contra la corrosión Zincado electrolítico con pasivado Laminillas de zinc, p. ej. 720 h de niebla salina neutra sin óxido rojo ISO 4042, 10683, 9227
+
+Control de la fragilización por hidrógeno Evaluación de riesgo para piezas electrolíticas Deshidrogenado tras el recubrimiento en piezas de 320 HV o más (clase 10.9 y superiores) ISO 4042
+
+Inspección dimensional Plan de muestreo de las características críticas Clasificación 100% por visión CCD de las características críticas acordadas, con registros de medición ISO 2859-1
+
+Limpieza técnica Sin residuos de aceite ni virutas visibles Límites de partículas por clase de tamaño, extracción y análisis según ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Documentos de aprobación Informe dimensional y certificado de material Presentación PPAP nivel 3 con certificado EN 10204 3.1 AIAG PPAP, EN 10204
+
 #### Normas de referencia
 
 Las piezas especiales de esta familia suelen derivarse de las normas siguientes. Úselas como punto de partida común; el plano aprobado indica si la pieza sigue una norma y en qué aspectos.
@@ -2883,6 +3337,22 @@ Norma Alcance
 DIN 464 / DIN 653 Tornillos moleteados, tipo alto y bajo.
 
 Clases de resistencia: ISO 898-1 para acero al carbono y aleado, ISO 3506-1 para acero inoxidable. Los recubrimientos suelen especificarse según ISO 4042 (electrolíticos) o ISO 10683 (laminillas de zinc).
+
+#### Comprar a ZUFEK
+
+Condiciones prácticas para una oferta de tornillos especiales. Lo indicado en la oferta prevalece sobre este resumen.
+
+Desde 2005
+
+Dalang, Dongguan, China
+
+Estampación en frío, torneado CNC y tipo suizo
+
+Inspección por visión CCD
+
+Proyectos de cadena de suministro de componentes para aplicaciones de vehículos
+
+Muestras El utillaje y las muestras requieren aproximadamente 10–15 días tras la revisión del plano y la confirmación de la oferta. Producción repetitiva El plazo de los pedidos repetitivos se cotiza por pieza y cantidad. La capacidad mensual es de aproximadamente varios millones de piezas en el conjunto de productos. Cantidad mínima de pedido Depende de la ruta de fabricación: las piezas estampadas en frío suelen requerir lotes mayores que las torneadas. La cantidad se confirma en la oferta. Qué enviar Plano 2D (PDF) y modelo 3D (STEP), material y acabado, cantidad de muestras y anual, y las características críticas que va a inspeccionar. Documentos Indique los documentos que necesita, como un informe dimensional o un certificado de material EN 10204 3.1, para incluirlos en la oferta. Condiciones de envío Indique sus Incoterms preferidos y el destino; la oferta indica las condiciones acordadas.
 
 TEMAS DE ESPECIFICACIÓN CONECTADOS
 
@@ -2910,7 +3380,7 @@ La fuerza cambia con la composición y el temperamento. El siguiente ejemplo son
 
 ### Tornillos de fijación y tornillos prisioneros personalizados según el dibujo de ingeniería
 Source: https://zufek.net/es/products/set-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 TORNILLOS ESPECIALES PRINCIPALES
 
@@ -3040,6 +3510,30 @@ Indique la geometría de la punta, la superficie de contacto, el accionamiento y
 
 El plazo habitual para preparar las muestras, incluido el utillaje, es de unos 10–15 días. Se confirma tras revisar el plano y acordar la especificación de las muestras. La disponibilidad del material, los tratamientos especiales y las inspecciones requeridas pueden afectar a la fecha. La oferta debe indicar cuándo empieza a contar el plazo. La aprobación de muestras y la entrega de producción son hitos distintos.
 
+#### Valores de referencia de especificación
+
+Requisitos habituales y exigentes que los planos de este tipo de pieza suelen especificar, con la norma de referencia. Son valores de referencia del sector, no una capacidad garantizada de ZUFEK: los valores alcanzables para su pieza se confirman en la revisión del plano y se indican en la oferta.
+
+Parámetro Requisito habitual Requisito exigente (ejemplo) Referencia
+
+Clase de resistencia, prisioneros 33H 45H, con control de dureza de la punta ISO 898-5
+
+Tolerancia de rosca exterior 6g 4h o 5h4h cuando el ajuste o el bloqueo son críticos, verificado con anillos calibre pasa/no pasa ISO 965-1, ISO 1502
+
+Clase de resistencia, acero al carbono y aleado 8.8 10.9 o 12.9, con control de dureza superficial y de núcleo ISO 898-1
+
+Clase de resistencia, acero inoxidable A2-70 A4-80 ISO 3506-1
+
+Protección contra la corrosión Zincado electrolítico con pasivado Laminillas de zinc, p. ej. 720 h de niebla salina neutra sin óxido rojo ISO 4042, 10683, 9227
+
+Control de la fragilización por hidrógeno Evaluación de riesgo para piezas electrolíticas Deshidrogenado tras el recubrimiento en piezas de 320 HV o más (clase 10.9 y superiores) ISO 4042
+
+Inspección dimensional Plan de muestreo de las características críticas Clasificación 100% por visión CCD de las características críticas acordadas, con registros de medición ISO 2859-1
+
+Limpieza técnica Sin residuos de aceite ni virutas visibles Límites de partículas por clase de tamaño, extracción y análisis según ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Documentos de aprobación Informe dimensional y certificado de material Presentación PPAP nivel 3 con certificado EN 10204 3.1 AIAG PPAP, EN 10204
+
 #### Normas de referencia
 
 Las piezas especiales de esta familia suelen derivarse de las normas siguientes. Úselas como punto de partida común; el plano aprobado indica si la pieza sigue una norma y en qué aspectos.
@@ -3049,6 +3543,22 @@ Norma Alcance
 ISO 4026, 4027, 4028, 4029 Prisioneros de hexágono interior con punta plana, cónica, de espiga y de copa.
 
 Clases de resistencia: ISO 898-1 para acero al carbono y aleado, ISO 3506-1 para acero inoxidable. Los recubrimientos suelen especificarse según ISO 4042 (electrolíticos) o ISO 10683 (laminillas de zinc).
+
+#### Comprar a ZUFEK
+
+Condiciones prácticas para una oferta de tornillos especiales. Lo indicado en la oferta prevalece sobre este resumen.
+
+Desde 2005
+
+Dalang, Dongguan, China
+
+Estampación en frío, torneado CNC y tipo suizo
+
+Inspección por visión CCD
+
+Proyectos de cadena de suministro de componentes para aplicaciones de vehículos
+
+Muestras El utillaje y las muestras requieren aproximadamente 10–15 días tras la revisión del plano y la confirmación de la oferta. Producción repetitiva El plazo de los pedidos repetitivos se cotiza por pieza y cantidad. La capacidad mensual es de aproximadamente varios millones de piezas en el conjunto de productos. Cantidad mínima de pedido Depende de la ruta de fabricación: las piezas estampadas en frío suelen requerir lotes mayores que las torneadas. La cantidad se confirma en la oferta. Qué enviar Plano 2D (PDF) y modelo 3D (STEP), material y acabado, cantidad de muestras y anual, y las características críticas que va a inspeccionar. Documentos Indique los documentos que necesita, como un informe dimensional o un certificado de material EN 10204 3.1, para incluirlos en la oferta. Condiciones de envío Indique sus Incoterms preferidos y el destino; la oferta indica las condiciones acordadas.
 
 TEMAS DE ESPECIFICACIÓN CONECTADOS
 
@@ -3064,7 +3574,7 @@ Especifique la clase de propiedad del sujetador terminado, no una resistencia in
 
 ### Pernos con ranura en T personalizados según el dibujo de ingeniería
 Source: https://zufek.net/es/products/t-slot-bolts/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 CABEZAS ESPECIALES Y TORNILLOS FUNCIONALES
 
@@ -3160,6 +3670,28 @@ Proporcionar sección transversal de ranura y método de inserción; No seleccio
 
 El plazo habitual para preparar las muestras, incluido el utillaje, es de unos 10–15 días. Se confirma tras revisar el plano y acordar la especificación de las muestras. La disponibilidad del material, los tratamientos especiales y las inspecciones requeridas pueden afectar a la fecha. La oferta debe indicar cuándo empieza a contar el plazo. La aprobación de muestras y la entrega de producción son hitos distintos.
 
+#### Valores de referencia de especificación
+
+Requisitos habituales y exigentes que los planos de este tipo de pieza suelen especificar, con la norma de referencia. Son valores de referencia del sector, no una capacidad garantizada de ZUFEK: los valores alcanzables para su pieza se confirman en la revisión del plano y se indican en la oferta.
+
+Parámetro Requisito habitual Requisito exigente (ejemplo) Referencia
+
+Tolerancia de rosca exterior 6g 4h o 5h4h cuando el ajuste o el bloqueo son críticos, verificado con anillos calibre pasa/no pasa ISO 965-1, ISO 1502
+
+Clase de resistencia, acero al carbono y aleado 8.8 10.9 o 12.9, con control de dureza superficial y de núcleo ISO 898-1
+
+Clase de resistencia, acero inoxidable A2-70 A4-80 ISO 3506-1
+
+Protección contra la corrosión Zincado electrolítico con pasivado Laminillas de zinc, p. ej. 720 h de niebla salina neutra sin óxido rojo ISO 4042, 10683, 9227
+
+Control de la fragilización por hidrógeno Evaluación de riesgo para piezas electrolíticas Deshidrogenado tras el recubrimiento en piezas de 320 HV o más (clase 10.9 y superiores) ISO 4042
+
+Inspección dimensional Plan de muestreo de las características críticas Clasificación 100% por visión CCD de las características críticas acordadas, con registros de medición ISO 2859-1
+
+Limpieza técnica Sin residuos de aceite ni virutas visibles Límites de partículas por clase de tamaño, extracción y análisis según ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Documentos de aprobación Informe dimensional y certificado de material Presentación PPAP nivel 3 con certificado EN 10204 3.1 AIAG PPAP, EN 10204
+
 #### Normas de referencia
 
 Las piezas especiales de esta familia suelen derivarse de las normas siguientes. Úselas como punto de partida común; el plano aprobado indica si la pieza sigue una norma y en qué aspectos.
@@ -3170,9 +3702,25 @@ DIN 186 / DIN 787 Tornillos de cabeza de martillo con cuello cuadrado y tornillo
 
 Clases de resistencia: ISO 898-1 para acero al carbono y aleado, ISO 3506-1 para acero inoxidable. Los recubrimientos suelen especificarse según ISO 4042 (electrolíticos) o ISO 10683 (laminillas de zinc).
 
+#### Comprar a ZUFEK
+
+Condiciones prácticas para una oferta de tornillos especiales. Lo indicado en la oferta prevalece sobre este resumen.
+
+Desde 2005
+
+Dalang, Dongguan, China
+
+Estampación en frío, torneado CNC y tipo suizo
+
+Inspección por visión CCD
+
+Proyectos de cadena de suministro de componentes para aplicaciones de vehículos
+
+Muestras El utillaje y las muestras requieren aproximadamente 10–15 días tras la revisión del plano y la confirmación de la oferta. Producción repetitiva El plazo de los pedidos repetitivos se cotiza por pieza y cantidad. La capacidad mensual es de aproximadamente varios millones de piezas en el conjunto de productos. Cantidad mínima de pedido Depende de la ruta de fabricación: las piezas estampadas en frío suelen requerir lotes mayores que las torneadas. La cantidad se confirma en la oferta. Qué enviar Plano 2D (PDF) y modelo 3D (STEP), material y acabado, cantidad de muestras y anual, y las características críticas que va a inspeccionar. Documentos Indique los documentos que necesita, como un informe dimensional o un certificado de material EN 10204 3.1, para incluirlos en la oferta. Condiciones de envío Indique sus Incoterms preferidos y el destino; la oferta indica las condiciones acordadas.
+
 ### Pernos articulados y de ojo personalizados para dibujos de ingeniería
 Source: https://zufek.net/es/products/eye-bolts/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 CABEZAS ESPECIALES Y TORNILLOS FUNCIONALES
 
@@ -3260,6 +3808,28 @@ Dirección de la fuerza estatal y uso previsto. Cualquier aplicación de elevaci
 
 El plazo habitual para preparar las muestras, incluido el utillaje, es de unos 10–15 días. Se confirma tras revisar el plano y acordar la especificación de las muestras. La disponibilidad del material, los tratamientos especiales y las inspecciones requeridas pueden afectar a la fecha. La oferta debe indicar cuándo empieza a contar el plazo. La aprobación de muestras y la entrega de producción son hitos distintos.
 
+#### Valores de referencia de especificación
+
+Requisitos habituales y exigentes que los planos de este tipo de pieza suelen especificar, con la norma de referencia. Son valores de referencia del sector, no una capacidad garantizada de ZUFEK: los valores alcanzables para su pieza se confirman en la revisión del plano y se indican en la oferta.
+
+Parámetro Requisito habitual Requisito exigente (ejemplo) Referencia
+
+Tolerancia de rosca exterior 6g 4h o 5h4h cuando el ajuste o el bloqueo son críticos, verificado con anillos calibre pasa/no pasa ISO 965-1, ISO 1502
+
+Clase de resistencia, acero al carbono y aleado 8.8 10.9 o 12.9, con control de dureza superficial y de núcleo ISO 898-1
+
+Clase de resistencia, acero inoxidable A2-70 A4-80 ISO 3506-1
+
+Protección contra la corrosión Zincado electrolítico con pasivado Laminillas de zinc, p. ej. 720 h de niebla salina neutra sin óxido rojo ISO 4042, 10683, 9227
+
+Control de la fragilización por hidrógeno Evaluación de riesgo para piezas electrolíticas Deshidrogenado tras el recubrimiento en piezas de 320 HV o más (clase 10.9 y superiores) ISO 4042
+
+Inspección dimensional Plan de muestreo de las características críticas Clasificación 100% por visión CCD de las características críticas acordadas, con registros de medición ISO 2859-1
+
+Limpieza técnica Sin residuos de aceite ni virutas visibles Límites de partículas por clase de tamaño, extracción y análisis según ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Documentos de aprobación Informe dimensional y certificado de material Presentación PPAP nivel 3 con certificado EN 10204 3.1 AIAG PPAP, EN 10204
+
 #### Normas de referencia
 
 Las piezas especiales de esta familia suelen derivarse de las normas siguientes. Úselas como punto de partida común; el plano aprobado indica si la pieza sigue una norma y en qué aspectos.
@@ -3270,9 +3840,25 @@ DIN 444 Tornillos de ojo para uniones articuladas y de amarre; no destinados a e
 
 Clases de resistencia: ISO 898-1 para acero al carbono y aleado, ISO 3506-1 para acero inoxidable. Los recubrimientos suelen especificarse según ISO 4042 (electrolíticos) o ISO 10683 (laminillas de zinc).
 
+#### Comprar a ZUFEK
+
+Condiciones prácticas para una oferta de tornillos especiales. Lo indicado en la oferta prevalece sobre este resumen.
+
+Desde 2005
+
+Dalang, Dongguan, China
+
+Estampación en frío, torneado CNC y tipo suizo
+
+Inspección por visión CCD
+
+Proyectos de cadena de suministro de componentes para aplicaciones de vehículos
+
+Muestras El utillaje y las muestras requieren aproximadamente 10–15 días tras la revisión del plano y la confirmación de la oferta. Producción repetitiva El plazo de los pedidos repetitivos se cotiza por pieza y cantidad. La capacidad mensual es de aproximadamente varios millones de piezas en el conjunto de productos. Cantidad mínima de pedido Depende de la ruta de fabricación: las piezas estampadas en frío suelen requerir lotes mayores que las torneadas. La cantidad se confirma en la oferta. Qué enviar Plano 2D (PDF) y modelo 3D (STEP), material y acabado, cantidad de muestras y anual, y las características críticas que va a inspeccionar. Documentos Indique los documentos que necesita, como un informe dimensional o un certificado de material EN 10204 3.1, para incluirlos en la oferta. Condiciones de envío Indique sus Incoterms preferidos y el destino; la oferta indica las condiciones acordadas.
+
 ### Diseños de cáncamos de elevación personalizados según dibujo de ingeniería
 Source: https://zufek.net/es/products/lifting-eye-bolts/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 CABEZAS ESPECIALES Y TORNILLOS FUNCIONALES
 
@@ -3358,6 +3944,30 @@ Suministre el caso de carga aprobado y la norma aplicable. La geometría persona
 
 El plazo habitual para preparar las muestras, incluido el utillaje, es de unos 10–15 días. Se confirma tras revisar el plano y acordar la especificación de las muestras. La disponibilidad del material, los tratamientos especiales y las inspecciones requeridas pueden afectar a la fecha. La oferta debe indicar cuándo empieza a contar el plazo. La aprobación de muestras y la entrega de producción son hitos distintos.
 
+#### Valores de referencia de especificación
+
+Requisitos habituales y exigentes que los planos de este tipo de pieza suelen especificar, con la norma de referencia. Son valores de referencia del sector, no una capacidad garantizada de ZUFEK: los valores alcanzables para su pieza se confirman en la revisión del plano y se indican en la oferta.
+
+Parámetro Requisito habitual Requisito exigente (ejemplo) Referencia
+
+Marcado de carga y verificación Carga de trabajo marcada según DIN 580 Ensayo de carga de prueba y marcado trazable en cada lote DIN 580
+
+Tolerancia de rosca exterior 6g 4h o 5h4h cuando el ajuste o el bloqueo son críticos, verificado con anillos calibre pasa/no pasa ISO 965-1, ISO 1502
+
+Clase de resistencia, acero al carbono y aleado 8.8 10.9 o 12.9, con control de dureza superficial y de núcleo ISO 898-1
+
+Clase de resistencia, acero inoxidable A2-70 A4-80 ISO 3506-1
+
+Protección contra la corrosión Zincado electrolítico con pasivado Laminillas de zinc, p. ej. 720 h de niebla salina neutra sin óxido rojo ISO 4042, 10683, 9227
+
+Control de la fragilización por hidrógeno Evaluación de riesgo para piezas electrolíticas Deshidrogenado tras el recubrimiento en piezas de 320 HV o más (clase 10.9 y superiores) ISO 4042
+
+Inspección dimensional Plan de muestreo de las características críticas Clasificación 100% por visión CCD de las características críticas acordadas, con registros de medición ISO 2859-1
+
+Limpieza técnica Sin residuos de aceite ni virutas visibles Límites de partículas por clase de tamaño, extracción y análisis según ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Documentos de aprobación Informe dimensional y certificado de material Presentación PPAP nivel 3 con certificado EN 10204 3.1 AIAG PPAP, EN 10204
+
 #### Normas de referencia
 
 Las piezas especiales de esta familia suelen derivarse de las normas siguientes. Úselas como punto de partida común; el plano aprobado indica si la pieza sigue una norma y en qué aspectos.
@@ -3368,9 +3978,25 @@ DIN 580 Cáncamos de elevación. El uso para elevación debe cumplir la norma ap
 
 Clases de resistencia: ISO 898-1 para acero al carbono y aleado, ISO 3506-1 para acero inoxidable. Los recubrimientos suelen especificarse según ISO 4042 (electrolíticos) o ISO 10683 (laminillas de zinc).
 
+#### Comprar a ZUFEK
+
+Condiciones prácticas para una oferta de tornillos especiales. Lo indicado en la oferta prevalece sobre este resumen.
+
+Desde 2005
+
+Dalang, Dongguan, China
+
+Estampación en frío, torneado CNC y tipo suizo
+
+Inspección por visión CCD
+
+Proyectos de cadena de suministro de componentes para aplicaciones de vehículos
+
+Muestras El utillaje y las muestras requieren aproximadamente 10–15 días tras la revisión del plano y la confirmación de la oferta. Producción repetitiva El plazo de los pedidos repetitivos se cotiza por pieza y cantidad. La capacidad mensual es de aproximadamente varios millones de piezas en el conjunto de productos. Cantidad mínima de pedido Depende de la ruta de fabricación: las piezas estampadas en frío suelen requerir lotes mayores que las torneadas. La cantidad se confirma en la oferta. Qué enviar Plano 2D (PDF) y modelo 3D (STEP), material y acabado, cantidad de muestras y anual, y las características críticas que va a inspeccionar. Documentos Indique los documentos que necesita, como un informe dimensional o un certificado de material EN 10204 3.1, para incluirlos en la oferta. Condiciones de envío Indique sus Incoterms preferidos y el destino; la oferta indica las condiciones acordadas.
+
 ### Pernos en U personalizados según el dibujo de ingeniería
 Source: https://zufek.net/es/products/u-bolts/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 CABEZAS ESPECIALES Y TORNILLOS FUNCIONALES
 
@@ -3456,6 +4082,28 @@ Proporcione la sección transversal sujeta y los requisitos de carga. El materia
 
 El plazo habitual para preparar las muestras, incluido el utillaje, es de unos 10–15 días. Se confirma tras revisar el plano y acordar la especificación de las muestras. La disponibilidad del material, los tratamientos especiales y las inspecciones requeridas pueden afectar a la fecha. La oferta debe indicar cuándo empieza a contar el plazo. La aprobación de muestras y la entrega de producción son hitos distintos.
 
+#### Valores de referencia de especificación
+
+Requisitos habituales y exigentes que los planos de este tipo de pieza suelen especificar, con la norma de referencia. Son valores de referencia del sector, no una capacidad garantizada de ZUFEK: los valores alcanzables para su pieza se confirman en la revisión del plano y se indican en la oferta.
+
+Parámetro Requisito habitual Requisito exigente (ejemplo) Referencia
+
+Tolerancia de rosca exterior 6g 4h o 5h4h cuando el ajuste o el bloqueo son críticos, verificado con anillos calibre pasa/no pasa ISO 965-1, ISO 1502
+
+Clase de resistencia, acero al carbono y aleado 8.8 10.9 o 12.9, con control de dureza superficial y de núcleo ISO 898-1
+
+Clase de resistencia, acero inoxidable A2-70 A4-80 ISO 3506-1
+
+Protección contra la corrosión Zincado electrolítico con pasivado Laminillas de zinc, p. ej. 720 h de niebla salina neutra sin óxido rojo ISO 4042, 10683, 9227
+
+Control de la fragilización por hidrógeno Evaluación de riesgo para piezas electrolíticas Deshidrogenado tras el recubrimiento en piezas de 320 HV o más (clase 10.9 y superiores) ISO 4042
+
+Inspección dimensional Plan de muestreo de las características críticas Clasificación 100% por visión CCD de las características críticas acordadas, con registros de medición ISO 2859-1
+
+Limpieza técnica Sin residuos de aceite ni virutas visibles Límites de partículas por clase de tamaño, extracción y análisis según ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Documentos de aprobación Informe dimensional y certificado de material Presentación PPAP nivel 3 con certificado EN 10204 3.1 AIAG PPAP, EN 10204
+
 #### Normas de referencia
 
 Las piezas especiales de esta familia suelen derivarse de las normas siguientes. Úselas como punto de partida común; el plano aprobado indica si la pieza sigue una norma y en qué aspectos.
@@ -3466,9 +4114,25 @@ DIN 3570 Pernos en U para fijación de tuberías.
 
 Clases de resistencia: ISO 898-1 para acero al carbono y aleado, ISO 3506-1 para acero inoxidable. Los recubrimientos suelen especificarse según ISO 4042 (electrolíticos) o ISO 10683 (laminillas de zinc).
 
+#### Comprar a ZUFEK
+
+Condiciones prácticas para una oferta de tornillos especiales. Lo indicado en la oferta prevalece sobre este resumen.
+
+Desde 2005
+
+Dalang, Dongguan, China
+
+Estampación en frío, torneado CNC y tipo suizo
+
+Inspección por visión CCD
+
+Proyectos de cadena de suministro de componentes para aplicaciones de vehículos
+
+Muestras El utillaje y las muestras requieren aproximadamente 10–15 días tras la revisión del plano y la confirmación de la oferta. Producción repetitiva El plazo de los pedidos repetitivos se cotiza por pieza y cantidad. La capacidad mensual es de aproximadamente varios millones de piezas en el conjunto de productos. Cantidad mínima de pedido Depende de la ruta de fabricación: las piezas estampadas en frío suelen requerir lotes mayores que las torneadas. La cantidad se confirma en la oferta. Qué enviar Plano 2D (PDF) y modelo 3D (STEP), material y acabado, cantidad de muestras y anual, y las características críticas que va a inspeccionar. Documentos Indique los documentos que necesita, como un informe dimensional o un certificado de material EN 10204 3.1, para incluirlos en la oferta. Condiciones de envío Indique sus Incoterms preferidos y el destino; la oferta indica las condiciones acordadas.
+
 ### Pernos de cabeza cuadrada personalizados según dibujo de ingeniería
 Source: https://zufek.net/es/products/square-head-bolts/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 CABEZAS ESPECIALES Y TORNILLOS FUNCIONALES
 
@@ -3556,6 +4220,28 @@ Muestre el acceso a la llave o el bolsillo de retención y las propiedades mecá
 
 El plazo habitual para preparar las muestras, incluido el utillaje, es de unos 10–15 días. Se confirma tras revisar el plano y acordar la especificación de las muestras. La disponibilidad del material, los tratamientos especiales y las inspecciones requeridas pueden afectar a la fecha. La oferta debe indicar cuándo empieza a contar el plazo. La aprobación de muestras y la entrega de producción son hitos distintos.
 
+#### Valores de referencia de especificación
+
+Requisitos habituales y exigentes que los planos de este tipo de pieza suelen especificar, con la norma de referencia. Son valores de referencia del sector, no una capacidad garantizada de ZUFEK: los valores alcanzables para su pieza se confirman en la revisión del plano y se indican en la oferta.
+
+Parámetro Requisito habitual Requisito exigente (ejemplo) Referencia
+
+Tolerancia de rosca exterior 6g 4h o 5h4h cuando el ajuste o el bloqueo son críticos, verificado con anillos calibre pasa/no pasa ISO 965-1, ISO 1502
+
+Clase de resistencia, acero al carbono y aleado 8.8 10.9 o 12.9, con control de dureza superficial y de núcleo ISO 898-1
+
+Clase de resistencia, acero inoxidable A2-70 A4-80 ISO 3506-1
+
+Protección contra la corrosión Zincado electrolítico con pasivado Laminillas de zinc, p. ej. 720 h de niebla salina neutra sin óxido rojo ISO 4042, 10683, 9227
+
+Control de la fragilización por hidrógeno Evaluación de riesgo para piezas electrolíticas Deshidrogenado tras el recubrimiento en piezas de 320 HV o más (clase 10.9 y superiores) ISO 4042
+
+Inspección dimensional Plan de muestreo de las características críticas Clasificación 100% por visión CCD de las características críticas acordadas, con registros de medición ISO 2859-1
+
+Limpieza técnica Sin residuos de aceite ni virutas visibles Límites de partículas por clase de tamaño, extracción y análisis según ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Documentos de aprobación Informe dimensional y certificado de material Presentación PPAP nivel 3 con certificado EN 10204 3.1 AIAG PPAP, EN 10204
+
 #### Normas de referencia
 
 Las piezas especiales de esta familia suelen derivarse de las normas siguientes. Úselas como punto de partida común; el plano aprobado indica si la pieza sigue una norma y en qué aspectos.
@@ -3566,9 +4252,25 @@ DIN 478, 479, 480 Tornillos de cabeza cuadrada con collar o variantes con espiga
 
 Clases de resistencia: ISO 898-1 para acero al carbono y aleado, ISO 3506-1 para acero inoxidable. Los recubrimientos suelen especificarse según ISO 4042 (electrolíticos) o ISO 10683 (laminillas de zinc).
 
+#### Comprar a ZUFEK
+
+Condiciones prácticas para una oferta de tornillos especiales. Lo indicado en la oferta prevalece sobre este resumen.
+
+Desde 2005
+
+Dalang, Dongguan, China
+
+Estampación en frío, torneado CNC y tipo suizo
+
+Inspección por visión CCD
+
+Proyectos de cadena de suministro de componentes para aplicaciones de vehículos
+
+Muestras El utillaje y las muestras requieren aproximadamente 10–15 días tras la revisión del plano y la confirmación de la oferta. Producción repetitiva El plazo de los pedidos repetitivos se cotiza por pieza y cantidad. La capacidad mensual es de aproximadamente varios millones de piezas en el conjunto de productos. Cantidad mínima de pedido Depende de la ruta de fabricación: las piezas estampadas en frío suelen requerir lotes mayores que las torneadas. La cantidad se confirma en la oferta. Qué enviar Plano 2D (PDF) y modelo 3D (STEP), material y acabado, cantidad de muestras y anual, y las características críticas que va a inspeccionar. Documentos Indique los documentos que necesita, como un informe dimensional o un certificado de material EN 10204 3.1, para incluirlos en la oferta. Condiciones de envío Indique sus Incoterms preferidos y el destino; la oferta indica las condiciones acordadas.
+
 ### Pernos de carro personalizados según el plano de ingeniería
 Source: https://zufek.net/es/products/carriage-bolts/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 CABEZAS ESPECIALES Y TORNILLOS FUNCIONALES
 
@@ -3654,6 +4356,28 @@ Proporcionar la geometría del orificio de acoplamiento y el material del cojine
 
 El plazo habitual para preparar las muestras, incluido el utillaje, es de unos 10–15 días. Se confirma tras revisar el plano y acordar la especificación de las muestras. La disponibilidad del material, los tratamientos especiales y las inspecciones requeridas pueden afectar a la fecha. La oferta debe indicar cuándo empieza a contar el plazo. La aprobación de muestras y la entrega de producción son hitos distintos.
 
+#### Valores de referencia de especificación
+
+Requisitos habituales y exigentes que los planos de este tipo de pieza suelen especificar, con la norma de referencia. Son valores de referencia del sector, no una capacidad garantizada de ZUFEK: los valores alcanzables para su pieza se confirman en la revisión del plano y se indican en la oferta.
+
+Parámetro Requisito habitual Requisito exigente (ejemplo) Referencia
+
+Tolerancia de rosca exterior 6g 4h o 5h4h cuando el ajuste o el bloqueo son críticos, verificado con anillos calibre pasa/no pasa ISO 965-1, ISO 1502
+
+Clase de resistencia, acero al carbono y aleado 8.8 10.9 o 12.9, con control de dureza superficial y de núcleo ISO 898-1
+
+Clase de resistencia, acero inoxidable A2-70 A4-80 ISO 3506-1
+
+Protección contra la corrosión Zincado electrolítico con pasivado Laminillas de zinc, p. ej. 720 h de niebla salina neutra sin óxido rojo ISO 4042, 10683, 9227
+
+Control de la fragilización por hidrógeno Evaluación de riesgo para piezas electrolíticas Deshidrogenado tras el recubrimiento en piezas de 320 HV o más (clase 10.9 y superiores) ISO 4042
+
+Inspección dimensional Plan de muestreo de las características críticas Clasificación 100% por visión CCD de las características críticas acordadas, con registros de medición ISO 2859-1
+
+Limpieza técnica Sin residuos de aceite ni virutas visibles Límites de partículas por clase de tamaño, extracción y análisis según ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Documentos de aprobación Informe dimensional y certificado de material Presentación PPAP nivel 3 con certificado EN 10204 3.1 AIAG PPAP, EN 10204
+
 #### Normas de referencia
 
 Las piezas especiales de esta familia suelen derivarse de las normas siguientes. Úselas como punto de partida común; el plano aprobado indica si la pieza sigue una norma y en qué aspectos.
@@ -3664,9 +4388,25 @@ DIN 603 / ISO 8677 Pernos de cabeza redonda con cuello cuadrado.
 
 Clases de resistencia: ISO 898-1 para acero al carbono y aleado, ISO 3506-1 para acero inoxidable. Los recubrimientos suelen especificarse según ISO 4042 (electrolíticos) o ISO 10683 (laminillas de zinc).
 
+#### Comprar a ZUFEK
+
+Condiciones prácticas para una oferta de tornillos especiales. Lo indicado en la oferta prevalece sobre este resumen.
+
+Desde 2005
+
+Dalang, Dongguan, China
+
+Estampación en frío, torneado CNC y tipo suizo
+
+Inspección por visión CCD
+
+Proyectos de cadena de suministro de componentes para aplicaciones de vehículos
+
+Muestras El utillaje y las muestras requieren aproximadamente 10–15 días tras la revisión del plano y la confirmación de la oferta. Producción repetitiva El plazo de los pedidos repetitivos se cotiza por pieza y cantidad. La capacidad mensual es de aproximadamente varios millones de piezas en el conjunto de productos. Cantidad mínima de pedido Depende de la ruta de fabricación: las piezas estampadas en frío suelen requerir lotes mayores que las torneadas. La cantidad se confirma en la oferta. Qué enviar Plano 2D (PDF) y modelo 3D (STEP), material y acabado, cantidad de muestras y anual, y las características críticas que va a inspeccionar. Documentos Indique los documentos que necesita, como un informe dimensional o un certificado de material EN 10204 3.1, para incluirlos en la oferta. Condiciones de envío Indique sus Incoterms preferidos y el destino; la oferta indica las condiciones acordadas.
+
 ### Tornillos de cabeza excéntrica y angulada según plano de ingeniería
 Source: https://zufek.net/es/products/eccentric-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 CABEZAS ESPECIALES Y TORNILLOS FUNCIONALES
 
@@ -3762,9 +4502,51 @@ Proporcione una vista de ensamblaje, un esquema de referencia y el rango de ajus
 
 El plazo habitual para preparar las muestras, incluido el utillaje, es de unos 10–15 días. Se confirma tras revisar el plano y acordar la especificación de las muestras. La disponibilidad del material, los tratamientos especiales y las inspecciones requeridas pueden afectar a la fecha. La oferta debe indicar cuándo empieza a contar el plazo. La aprobación de muestras y la entrega de producción son hitos distintos.
 
+#### Valores de referencia de especificación
+
+Requisitos habituales y exigentes que los planos de este tipo de pieza suelen especificar, con la norma de referencia. Son valores de referencia del sector, no una capacidad garantizada de ZUFEK: los valores alcanzables para su pieza se confirman en la revisión del plano y se indican en la oferta.
+
+Parámetro Requisito habitual Requisito exigente (ejemplo) Referencia
+
+Rugosidad superficial del hombro Ra 1.6–3.2 µm (torneado) Ra 0.4–0.8 µm (rectificado) ISO 21920-2
+
+Coaxialidad del hombro respecto a la rosca Ø0.1 mm Ø0.02–0.05 mm ISO 1101
+
+Tolerancia de rosca exterior 6g 4h o 5h4h cuando el ajuste o el bloqueo son críticos, verificado con anillos calibre pasa/no pasa ISO 965-1, ISO 1502
+
+Clase de resistencia, acero al carbono y aleado 8.8 10.9 o 12.9, con control de dureza superficial y de núcleo ISO 898-1
+
+Clase de resistencia, acero inoxidable A2-70 A4-80 ISO 3506-1
+
+Protección contra la corrosión Zincado electrolítico con pasivado Laminillas de zinc, p. ej. 720 h de niebla salina neutra sin óxido rojo ISO 4042, 10683, 9227
+
+Control de la fragilización por hidrógeno Evaluación de riesgo para piezas electrolíticas Deshidrogenado tras el recubrimiento en piezas de 320 HV o más (clase 10.9 y superiores) ISO 4042
+
+Inspección dimensional Plan de muestreo de las características críticas Clasificación 100% por visión CCD de las características críticas acordadas, con registros de medición ISO 2859-1
+
+Limpieza técnica Sin residuos de aceite ni virutas visibles Límites de partículas por clase de tamaño, extracción y análisis según ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Documentos de aprobación Informe dimensional y certificado de material Presentación PPAP nivel 3 con certificado EN 10204 3.1 AIAG PPAP, EN 10204
+
+#### Comprar a ZUFEK
+
+Condiciones prácticas para una oferta de tornillos especiales. Lo indicado en la oferta prevalece sobre este resumen.
+
+Desde 2005
+
+Dalang, Dongguan, China
+
+Estampación en frío, torneado CNC y tipo suizo
+
+Inspección por visión CCD
+
+Proyectos de cadena de suministro de componentes para aplicaciones de vehículos
+
+Muestras El utillaje y las muestras requieren aproximadamente 10–15 días tras la revisión del plano y la confirmación de la oferta. Producción repetitiva El plazo de los pedidos repetitivos se cotiza por pieza y cantidad. La capacidad mensual es de aproximadamente varios millones de piezas en el conjunto de productos. Cantidad mínima de pedido Depende de la ruta de fabricación: las piezas estampadas en frío suelen requerir lotes mayores que las torneadas. La cantidad se confirma en la oferta. Qué enviar Plano 2D (PDF) y modelo 3D (STEP), material y acabado, cantidad de muestras y anual, y las características críticas que va a inspeccionar. Documentos Indique los documentos que necesita, como un informe dimensional o un certificado de material EN 10204 3.1, para incluirlos en la oferta. Condiciones de envío Indique sus Incoterms preferidos y el destino; la oferta indica las condiciones acordadas.
+
 ### Pernos de doble extremo personalizados según dibujo de ingeniería
 Source: https://zufek.net/es/products/double-ended-studs/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 CABEZAS ESPECIALES Y TORNILLOS FUNCIONALES
 
@@ -3860,6 +4642,28 @@ Indique ambas roscas coincidentes, el asiento del hombro y la secuencia de ensam
 
 El plazo habitual para preparar las muestras, incluido el utillaje, es de unos 10–15 días. Se confirma tras revisar el plano y acordar la especificación de las muestras. La disponibilidad del material, los tratamientos especiales y las inspecciones requeridas pueden afectar a la fecha. La oferta debe indicar cuándo empieza a contar el plazo. La aprobación de muestras y la entrega de producción son hitos distintos.
 
+#### Valores de referencia de especificación
+
+Requisitos habituales y exigentes que los planos de este tipo de pieza suelen especificar, con la norma de referencia. Son valores de referencia del sector, no una capacidad garantizada de ZUFEK: los valores alcanzables para su pieza se confirman en la revisión del plano y se indican en la oferta.
+
+Parámetro Requisito habitual Requisito exigente (ejemplo) Referencia
+
+Tolerancia de rosca exterior 6g 4h o 5h4h cuando el ajuste o el bloqueo son críticos, verificado con anillos calibre pasa/no pasa ISO 965-1, ISO 1502
+
+Clase de resistencia, acero al carbono y aleado 8.8 10.9 o 12.9, con control de dureza superficial y de núcleo ISO 898-1
+
+Clase de resistencia, acero inoxidable A2-70 A4-80 ISO 3506-1
+
+Protección contra la corrosión Zincado electrolítico con pasivado Laminillas de zinc, p. ej. 720 h de niebla salina neutra sin óxido rojo ISO 4042, 10683, 9227
+
+Control de la fragilización por hidrógeno Evaluación de riesgo para piezas electrolíticas Deshidrogenado tras el recubrimiento en piezas de 320 HV o más (clase 10.9 y superiores) ISO 4042
+
+Inspección dimensional Plan de muestreo de las características críticas Clasificación 100% por visión CCD de las características críticas acordadas, con registros de medición ISO 2859-1
+
+Limpieza técnica Sin residuos de aceite ni virutas visibles Límites de partículas por clase de tamaño, extracción y análisis según ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Documentos de aprobación Informe dimensional y certificado de material Presentación PPAP nivel 3 con certificado EN 10204 3.1 AIAG PPAP, EN 10204
+
 #### Normas de referencia
 
 Las piezas especiales de esta familia suelen derivarse de las normas siguientes. Úselas como punto de partida común; el plano aprobado indica si la pieza sigue una norma y en qué aspectos.
@@ -3869,6 +4673,22 @@ Norma Alcance
 DIN 835, 938, 939, 940 Espárragos con extremo de rosca de 2d, 1d, 1,25d y 2,5d.
 
 Clases de resistencia: ISO 898-1 para acero al carbono y aleado, ISO 3506-1 para acero inoxidable. Los recubrimientos suelen especificarse según ISO 4042 (electrolíticos) o ISO 10683 (laminillas de zinc).
+
+#### Comprar a ZUFEK
+
+Condiciones prácticas para una oferta de tornillos especiales. Lo indicado en la oferta prevalece sobre este resumen.
+
+Desde 2005
+
+Dalang, Dongguan, China
+
+Estampación en frío, torneado CNC y tipo suizo
+
+Inspección por visión CCD
+
+Proyectos de cadena de suministro de componentes para aplicaciones de vehículos
+
+Muestras El utillaje y las muestras requieren aproximadamente 10–15 días tras la revisión del plano y la confirmación de la oferta. Producción repetitiva El plazo de los pedidos repetitivos se cotiza por pieza y cantidad. La capacidad mensual es de aproximadamente varios millones de piezas en el conjunto de productos. Cantidad mínima de pedido Depende de la ruta de fabricación: las piezas estampadas en frío suelen requerir lotes mayores que las torneadas. La cantidad se confirma en la oferta. Qué enviar Plano 2D (PDF) y modelo 3D (STEP), material y acabado, cantidad de muestras y anual, y las características críticas que va a inspeccionar. Documentos Indique los documentos que necesita, como un informe dimensional o un certificado de material EN 10204 3.1, para incluirlos en la oferta. Condiciones de envío Indique sus Incoterms preferidos y el destino; la oferta indica las condiciones acordadas.
 
 TEMAS DE ESPECIFICACIÓN CONECTADOS
 
@@ -3890,7 +4710,7 @@ La resistencia del cobre varía sustancialmente según la aleación, la forma de
 
 ### Tornillos de paso fino y extrafino según plano de ingeniería
 Source: https://zufek.net/es/products/fine-thread-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 HILOS Y ESPÁRRAGOS ESPECIALES
 
@@ -3978,6 +4798,30 @@ La brea fina por sí sola no garantiza resistencia al aflojamiento. Especifique 
 
 El plazo habitual para preparar las muestras, incluido el utillaje, es de unos 10–15 días. Se confirma tras revisar el plano y acordar la especificación de las muestras. La disponibilidad del material, los tratamientos especiales y las inspecciones requeridas pueden afectar a la fecha. La oferta debe indicar cuándo empieza a contar el plazo. La aprobación de muestras y la entrega de producción son hitos distintos.
 
+#### Valores de referencia de especificación
+
+Requisitos habituales y exigentes que los planos de este tipo de pieza suelen especificar, con la norma de referencia. Son valores de referencia del sector, no una capacidad garantizada de ZUFEK: los valores alcanzables para su pieza se confirman en la revisión del plano y se indican en la oferta.
+
+Parámetro Requisito habitual Requisito exigente (ejemplo) Referencia
+
+Perfil de rosca Rosca métrica ISO de paso fino, 6g Paso o perfil especial, con calibres de rosca fabricados según plano ISO 261, ISO 965-1
+
+Tolerancia de rosca exterior 6g 4h o 5h4h cuando el ajuste o el bloqueo son críticos, verificado con anillos calibre pasa/no pasa ISO 965-1, ISO 1502
+
+Clase de resistencia, acero al carbono y aleado 8.8 10.9 o 12.9, con control de dureza superficial y de núcleo ISO 898-1
+
+Clase de resistencia, acero inoxidable A2-70 A4-80 ISO 3506-1
+
+Protección contra la corrosión Zincado electrolítico con pasivado Laminillas de zinc, p. ej. 720 h de niebla salina neutra sin óxido rojo ISO 4042, 10683, 9227
+
+Control de la fragilización por hidrógeno Evaluación de riesgo para piezas electrolíticas Deshidrogenado tras el recubrimiento en piezas de 320 HV o más (clase 10.9 y superiores) ISO 4042
+
+Inspección dimensional Plan de muestreo de las características críticas Clasificación 100% por visión CCD de las características críticas acordadas, con registros de medición ISO 2859-1
+
+Limpieza técnica Sin residuos de aceite ni virutas visibles Límites de partículas por clase de tamaño, extracción y análisis según ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Documentos de aprobación Informe dimensional y certificado de material Presentación PPAP nivel 3 con certificado EN 10204 3.1 AIAG PPAP, EN 10204
+
 #### Normas de referencia
 
 Las piezas especiales de esta familia suelen derivarse de las normas siguientes. Úselas como punto de partida común; el plano aprobado indica si la pieza sigue una norma y en qué aspectos.
@@ -3987,6 +4831,22 @@ Norma Alcance
 ISO 261 / ISO 262 Roscas métricas ISO: plan general y tamaños seleccionados, incluidos pasos finos.
 
 Clases de resistencia: ISO 898-1 para acero al carbono y aleado, ISO 3506-1 para acero inoxidable. Los recubrimientos suelen especificarse según ISO 4042 (electrolíticos) o ISO 10683 (laminillas de zinc).
+
+#### Comprar a ZUFEK
+
+Condiciones prácticas para una oferta de tornillos especiales. Lo indicado en la oferta prevalece sobre este resumen.
+
+Desde 2005
+
+Dalang, Dongguan, China
+
+Estampación en frío, torneado CNC y tipo suizo
+
+Inspección por visión CCD
+
+Proyectos de cadena de suministro de componentes para aplicaciones de vehículos
+
+Muestras El utillaje y las muestras requieren aproximadamente 10–15 días tras la revisión del plano y la confirmación de la oferta. Producción repetitiva El plazo de los pedidos repetitivos se cotiza por pieza y cantidad. La capacidad mensual es de aproximadamente varios millones de piezas en el conjunto de productos. Cantidad mínima de pedido Depende de la ruta de fabricación: las piezas estampadas en frío suelen requerir lotes mayores que las torneadas. La cantidad se confirma en la oferta. Qué enviar Plano 2D (PDF) y modelo 3D (STEP), material y acabado, cantidad de muestras y anual, y las características críticas que va a inspeccionar. Documentos Indique los documentos que necesita, como un informe dimensional o un certificado de material EN 10204 3.1, para incluirlos en la oferta. Condiciones de envío Indique sus Incoterms preferidos y el destino; la oferta indica las condiciones acordadas.
 
 TEMAS DE ESPECIFICACIÓN CONECTADOS
 
@@ -4008,7 +4868,7 @@ El grado 2 comercialmente puro y el Ti-6Al-4V son materiales diferentes. El grad
 
 ### Perfiles de rosca especiales y compuestos según plano de ingeniería
 Source: https://zufek.net/es/products/special-thread-profiles/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 HILOS Y ESPÁRRAGOS ESPECIALES
 
@@ -4096,6 +4956,46 @@ El autobloqueo depende de la geometría, la fricción y las condiciones de funci
 
 El plazo habitual para preparar las muestras, incluido el utillaje, es de unos 10–15 días. Se confirma tras revisar el plano y acordar la especificación de las muestras. La disponibilidad del material, los tratamientos especiales y las inspecciones requeridas pueden afectar a la fecha. La oferta debe indicar cuándo empieza a contar el plazo. La aprobación de muestras y la entrega de producción son hitos distintos.
 
+#### Valores de referencia de especificación
+
+Requisitos habituales y exigentes que los planos de este tipo de pieza suelen especificar, con la norma de referencia. Son valores de referencia del sector, no una capacidad garantizada de ZUFEK: los valores alcanzables para su pieza se confirman en la revisión del plano y se indican en la oferta.
+
+Parámetro Requisito habitual Requisito exigente (ejemplo) Referencia
+
+Perfil de rosca Rosca métrica ISO de paso fino, 6g Paso o perfil especial, con calibres de rosca fabricados según plano ISO 261, ISO 965-1
+
+Tolerancia de rosca exterior 6g 4h o 5h4h cuando el ajuste o el bloqueo son críticos, verificado con anillos calibre pasa/no pasa ISO 965-1, ISO 1502
+
+Clase de resistencia, acero al carbono y aleado 8.8 10.9 o 12.9, con control de dureza superficial y de núcleo ISO 898-1
+
+Clase de resistencia, acero inoxidable A2-70 A4-80 ISO 3506-1
+
+Protección contra la corrosión Zincado electrolítico con pasivado Laminillas de zinc, p. ej. 720 h de niebla salina neutra sin óxido rojo ISO 4042, 10683, 9227
+
+Control de la fragilización por hidrógeno Evaluación de riesgo para piezas electrolíticas Deshidrogenado tras el recubrimiento en piezas de 320 HV o más (clase 10.9 y superiores) ISO 4042
+
+Inspección dimensional Plan de muestreo de las características críticas Clasificación 100% por visión CCD de las características críticas acordadas, con registros de medición ISO 2859-1
+
+Limpieza técnica Sin residuos de aceite ni virutas visibles Límites de partículas por clase de tamaño, extracción y análisis según ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Documentos de aprobación Informe dimensional y certificado de material Presentación PPAP nivel 3 con certificado EN 10204 3.1 AIAG PPAP, EN 10204
+
+#### Comprar a ZUFEK
+
+Condiciones prácticas para una oferta de tornillos especiales. Lo indicado en la oferta prevalece sobre este resumen.
+
+Desde 2005
+
+Dalang, Dongguan, China
+
+Estampación en frío, torneado CNC y tipo suizo
+
+Inspección por visión CCD
+
+Proyectos de cadena de suministro de componentes para aplicaciones de vehículos
+
+Muestras El utillaje y las muestras requieren aproximadamente 10–15 días tras la revisión del plano y la confirmación de la oferta. Producción repetitiva El plazo de los pedidos repetitivos se cotiza por pieza y cantidad. La capacidad mensual es de aproximadamente varios millones de piezas en el conjunto de productos. Cantidad mínima de pedido Depende de la ruta de fabricación: las piezas estampadas en frío suelen requerir lotes mayores que las torneadas. La cantidad se confirma en la oferta. Qué enviar Plano 2D (PDF) y modelo 3D (STEP), material y acabado, cantidad de muestras y anual, y las características críticas que va a inspeccionar. Documentos Indique los documentos que necesita, como un informe dimensional o un certificado de material EN 10204 3.1, para incluirlos en la oferta. Condiciones de envío Indique sus Incoterms preferidos y el destino; la oferta indica las condiciones acordadas.
+
 TEMAS DE ESPECIFICACIÓN CONECTADOS
 
 #### Conecte la pieza a sus requisitos.
@@ -4110,7 +5010,7 @@ La fuerza cambia con la composición y el temperamento. El siguiente ejemplo son
 
 ### Tornillos autorroscantes de punta modificada según plano de ingeniería
 Source: https://zufek.net/es/products/modified-tip-self-tapping-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 HILOS Y ESPÁRRAGOS ESPECIALES
 
@@ -4196,6 +5096,30 @@ Las puntas de corte pueden generar virutas. El control de escombros y avance deb
 
 El plazo habitual para preparar las muestras, incluido el utillaje, es de unos 10–15 días. Se confirma tras revisar el plano y acordar la especificación de las muestras. La disponibilidad del material, los tratamientos especiales y las inspecciones requeridas pueden afectar a la fecha. La oferta debe indicar cuándo empieza a contar el plazo. La aprobación de muestras y la entrega de producción son hitos distintos.
 
+#### Valores de referencia de especificación
+
+Requisitos habituales y exigentes que los planos de este tipo de pieza suelen especificar, con la norma de referencia. Son valores de referencia del sector, no una capacidad garantizada de ZUFEK: los valores alcanzables para su pieza se confirman en la revisión del plano y se indican en la oferta.
+
+Parámetro Requisito habitual Requisito exigente (ejemplo) Referencia
+
+Cementación y ensayos de par Cementado según ISO 2702 Profundidad de capa y durezas superficial y de núcleo registradas por lote, con ensayos de par de atornillado y de rotura ISO 2702
+
+Tolerancia de rosca exterior 6g 4h o 5h4h cuando el ajuste o el bloqueo son críticos, verificado con anillos calibre pasa/no pasa ISO 965-1, ISO 1502
+
+Clase de resistencia, acero al carbono y aleado 8.8 10.9 o 12.9, con control de dureza superficial y de núcleo ISO 898-1
+
+Clase de resistencia, acero inoxidable A2-70 A4-80 ISO 3506-1
+
+Protección contra la corrosión Zincado electrolítico con pasivado Laminillas de zinc, p. ej. 720 h de niebla salina neutra sin óxido rojo ISO 4042, 10683, 9227
+
+Control de la fragilización por hidrógeno Evaluación de riesgo para piezas electrolíticas Deshidrogenado tras el recubrimiento en piezas de 320 HV o más (clase 10.9 y superiores) ISO 4042
+
+Inspección dimensional Plan de muestreo de las características críticas Clasificación 100% por visión CCD de las características críticas acordadas, con registros de medición ISO 2859-1
+
+Limpieza técnica Sin residuos de aceite ni virutas visibles Límites de partículas por clase de tamaño, extracción y análisis según ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Documentos de aprobación Informe dimensional y certificado de material Presentación PPAP nivel 3 con certificado EN 10204 3.1 AIAG PPAP, EN 10204
+
 #### Normas de referencia
 
 Las piezas especiales de esta familia suelen derivarse de las normas siguientes. Úselas como punto de partida común; el plano aprobado indica si la pieza sigue una norma y en qué aspectos.
@@ -4205,6 +5129,22 @@ Norma Alcance
 ISO 1478 Perfil de rosca para tornillos autorroscantes. Las variantes normalizadas de cabeza y accionamiento se recogen en normas como ISO 7049.
 
 Clases de resistencia: ISO 898-1 para acero al carbono y aleado, ISO 3506-1 para acero inoxidable. Los recubrimientos suelen especificarse según ISO 4042 (electrolíticos) o ISO 10683 (laminillas de zinc).
+
+#### Comprar a ZUFEK
+
+Condiciones prácticas para una oferta de tornillos especiales. Lo indicado en la oferta prevalece sobre este resumen.
+
+Desde 2005
+
+Dalang, Dongguan, China
+
+Estampación en frío, torneado CNC y tipo suizo
+
+Inspección por visión CCD
+
+Proyectos de cadena de suministro de componentes para aplicaciones de vehículos
+
+Muestras El utillaje y las muestras requieren aproximadamente 10–15 días tras la revisión del plano y la confirmación de la oferta. Producción repetitiva El plazo de los pedidos repetitivos se cotiza por pieza y cantidad. La capacidad mensual es de aproximadamente varios millones de piezas en el conjunto de productos. Cantidad mínima de pedido Depende de la ruta de fabricación: las piezas estampadas en frío suelen requerir lotes mayores que las torneadas. La cantidad se confirma en la oferta. Qué enviar Plano 2D (PDF) y modelo 3D (STEP), material y acabado, cantidad de muestras y anual, y las características críticas que va a inspeccionar. Documentos Indique los documentos que necesita, como un informe dimensional o un certificado de material EN 10204 3.1, para incluirlos en la oferta. Condiciones de envío Indique sus Incoterms preferidos y el destino; la oferta indica las condiciones acordadas.
 
 TEMAS DE ESPECIFICACIÓN CONECTADOS
 
@@ -4220,7 +5160,7 @@ MATERIAL Y ESTADO FINAL
 
 ### Tornillos de mango reducido y variable según plano de ingeniería
 Source: https://zufek.net/es/products/reduced-shank-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 HILOS Y ESPÁRRAGOS ESPECIALES
 
@@ -4306,9 +5246,49 @@ Un mango reducido no evita automáticamente el agrietamiento. Suministrar requis
 
 El plazo habitual para preparar las muestras, incluido el utillaje, es de unos 10–15 días. Se confirma tras revisar el plano y acordar la especificación de las muestras. La disponibilidad del material, los tratamientos especiales y las inspecciones requeridas pueden afectar a la fecha. La oferta debe indicar cuándo empieza a contar el plazo. La aprobación de muestras y la entrega de producción son hitos distintos.
 
+#### Valores de referencia de especificación
+
+Requisitos habituales y exigentes que los planos de este tipo de pieza suelen especificar, con la norma de referencia. Son valores de referencia del sector, no una capacidad garantizada de ZUFEK: los valores alcanzables para su pieza se confirman en la revisión del plano y se indican en la oferta.
+
+Parámetro Requisito habitual Requisito exigente (ejemplo) Referencia
+
+Coaxialidad del hombro respecto a la rosca Ø0.1 mm Ø0.02–0.05 mm ISO 1101
+
+Tolerancia de rosca exterior 6g 4h o 5h4h cuando el ajuste o el bloqueo son críticos, verificado con anillos calibre pasa/no pasa ISO 965-1, ISO 1502
+
+Clase de resistencia, acero al carbono y aleado 8.8 10.9 o 12.9, con control de dureza superficial y de núcleo ISO 898-1
+
+Clase de resistencia, acero inoxidable A2-70 A4-80 ISO 3506-1
+
+Protección contra la corrosión Zincado electrolítico con pasivado Laminillas de zinc, p. ej. 720 h de niebla salina neutra sin óxido rojo ISO 4042, 10683, 9227
+
+Control de la fragilización por hidrógeno Evaluación de riesgo para piezas electrolíticas Deshidrogenado tras el recubrimiento en piezas de 320 HV o más (clase 10.9 y superiores) ISO 4042
+
+Inspección dimensional Plan de muestreo de las características críticas Clasificación 100% por visión CCD de las características críticas acordadas, con registros de medición ISO 2859-1
+
+Limpieza técnica Sin residuos de aceite ni virutas visibles Límites de partículas por clase de tamaño, extracción y análisis según ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Documentos de aprobación Informe dimensional y certificado de material Presentación PPAP nivel 3 con certificado EN 10204 3.1 AIAG PPAP, EN 10204
+
+#### Comprar a ZUFEK
+
+Condiciones prácticas para una oferta de tornillos especiales. Lo indicado en la oferta prevalece sobre este resumen.
+
+Desde 2005
+
+Dalang, Dongguan, China
+
+Estampación en frío, torneado CNC y tipo suizo
+
+Inspección por visión CCD
+
+Proyectos de cadena de suministro de componentes para aplicaciones de vehículos
+
+Muestras El utillaje y las muestras requieren aproximadamente 10–15 días tras la revisión del plano y la confirmación de la oferta. Producción repetitiva El plazo de los pedidos repetitivos se cotiza por pieza y cantidad. La capacidad mensual es de aproximadamente varios millones de piezas en el conjunto de productos. Cantidad mínima de pedido Depende de la ruta de fabricación: las piezas estampadas en frío suelen requerir lotes mayores que las torneadas. La cantidad se confirma en la oferta. Qué enviar Plano 2D (PDF) y modelo 3D (STEP), material y acabado, cantidad de muestras y anual, y las características críticas que va a inspeccionar. Documentos Indique los documentos que necesita, como un informe dimensional o un certificado de material EN 10204 3.1, para incluirlos en la oferta. Condiciones de envío Indique sus Incoterms preferidos y el destino; la oferta indica las condiciones acordadas.
+
 ### Tornillos cónicos y de vástago cónico según plano de ingeniería
 Source: https://zufek.net/es/products/tapered-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 HILOS Y ESPÁRRAGOS ESPECIALES
 
@@ -4396,9 +5376,47 @@ El rendimiento del sellado requiere un diseño y una verificación combinados; u
 
 El plazo habitual para preparar las muestras, incluido el utillaje, es de unos 10–15 días. Se confirma tras revisar el plano y acordar la especificación de las muestras. La disponibilidad del material, los tratamientos especiales y las inspecciones requeridas pueden afectar a la fecha. La oferta debe indicar cuándo empieza a contar el plazo. La aprobación de muestras y la entrega de producción son hitos distintos.
 
+#### Valores de referencia de especificación
+
+Requisitos habituales y exigentes que los planos de este tipo de pieza suelen especificar, con la norma de referencia. Son valores de referencia del sector, no una capacidad garantizada de ZUFEK: los valores alcanzables para su pieza se confirman en la revisión del plano y se indican en la oferta.
+
+Parámetro Requisito habitual Requisito exigente (ejemplo) Referencia
+
+Tolerancia de rosca exterior 6g 4h o 5h4h cuando el ajuste o el bloqueo son críticos, verificado con anillos calibre pasa/no pasa ISO 965-1, ISO 1502
+
+Clase de resistencia, acero al carbono y aleado 8.8 10.9 o 12.9, con control de dureza superficial y de núcleo ISO 898-1
+
+Clase de resistencia, acero inoxidable A2-70 A4-80 ISO 3506-1
+
+Protección contra la corrosión Zincado electrolítico con pasivado Laminillas de zinc, p. ej. 720 h de niebla salina neutra sin óxido rojo ISO 4042, 10683, 9227
+
+Control de la fragilización por hidrógeno Evaluación de riesgo para piezas electrolíticas Deshidrogenado tras el recubrimiento en piezas de 320 HV o más (clase 10.9 y superiores) ISO 4042
+
+Inspección dimensional Plan de muestreo de las características críticas Clasificación 100% por visión CCD de las características críticas acordadas, con registros de medición ISO 2859-1
+
+Limpieza técnica Sin residuos de aceite ni virutas visibles Límites de partículas por clase de tamaño, extracción y análisis según ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Documentos de aprobación Informe dimensional y certificado de material Presentación PPAP nivel 3 con certificado EN 10204 3.1 AIAG PPAP, EN 10204
+
+#### Comprar a ZUFEK
+
+Condiciones prácticas para una oferta de tornillos especiales. Lo indicado en la oferta prevalece sobre este resumen.
+
+Desde 2005
+
+Dalang, Dongguan, China
+
+Estampación en frío, torneado CNC y tipo suizo
+
+Inspección por visión CCD
+
+Proyectos de cadena de suministro de componentes para aplicaciones de vehículos
+
+Muestras El utillaje y las muestras requieren aproximadamente 10–15 días tras la revisión del plano y la confirmación de la oferta. Producción repetitiva El plazo de los pedidos repetitivos se cotiza por pieza y cantidad. La capacidad mensual es de aproximadamente varios millones de piezas en el conjunto de productos. Cantidad mínima de pedido Depende de la ruta de fabricación: las piezas estampadas en frío suelen requerir lotes mayores que las torneadas. La cantidad se confirma en la oferta. Qué enviar Plano 2D (PDF) y modelo 3D (STEP), material y acabado, cantidad de muestras y anual, y las características críticas que va a inspeccionar. Documentos Indique los documentos que necesita, como un informe dimensional o un certificado de material EN 10204 3.1, para incluirlos en la oferta. Condiciones de envío Indique sus Incoterms preferidos y el destino; la oferta indica las condiciones acordadas.
+
 ### Tornillos con pasadores de ubicación integrales según plano de ingeniería
 Source: https://zufek.net/es/products/locating-pin-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 ESTRUCTURAS COMPUESTAS
 
@@ -4486,9 +5504,53 @@ Proporcione el orificio de acoplamiento y la dirección de montaje. Confirme qu�
 
 El plazo habitual para preparar las muestras, incluido el utillaje, es de unos 10–15 días. Se confirma tras revisar el plano y acordar la especificación de las muestras. La disponibilidad del material, los tratamientos especiales y las inspecciones requeridas pueden afectar a la fecha. La oferta debe indicar cuándo empieza a contar el plazo. La aprobación de muestras y la entrega de producción son hitos distintos.
 
+#### Valores de referencia de especificación
+
+Requisitos habituales y exigentes que los planos de este tipo de pieza suelen especificar, con la norma de referencia. Son valores de referencia del sector, no una capacidad garantizada de ZUFEK: los valores alcanzables para su pieza se confirman en la revisión del plano y se indican en la oferta.
+
+Parámetro Requisito habitual Requisito exigente (ejemplo) Referencia
+
+Tolerancia del diámetro del hombro f9 h8, h7 o g6 con hombro rectificado ISO 7379, ISO 286-2
+
+Rugosidad superficial del hombro Ra 1.6–3.2 µm (torneado) Ra 0.4–0.8 µm (rectificado) ISO 21920-2
+
+Coaxialidad del hombro respecto a la rosca Ø0.1 mm Ø0.02–0.05 mm ISO 1101
+
+Tolerancia de rosca exterior 6g 4h o 5h4h cuando el ajuste o el bloqueo son críticos, verificado con anillos calibre pasa/no pasa ISO 965-1, ISO 1502
+
+Clase de resistencia, acero al carbono y aleado 8.8 10.9 o 12.9, con control de dureza superficial y de núcleo ISO 898-1
+
+Clase de resistencia, acero inoxidable A2-70 A4-80 ISO 3506-1
+
+Protección contra la corrosión Zincado electrolítico con pasivado Laminillas de zinc, p. ej. 720 h de niebla salina neutra sin óxido rojo ISO 4042, 10683, 9227
+
+Control de la fragilización por hidrógeno Evaluación de riesgo para piezas electrolíticas Deshidrogenado tras el recubrimiento en piezas de 320 HV o más (clase 10.9 y superiores) ISO 4042
+
+Inspección dimensional Plan de muestreo de las características críticas Clasificación 100% por visión CCD de las características críticas acordadas, con registros de medición ISO 2859-1
+
+Limpieza técnica Sin residuos de aceite ni virutas visibles Límites de partículas por clase de tamaño, extracción y análisis según ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Documentos de aprobación Informe dimensional y certificado de material Presentación PPAP nivel 3 con certificado EN 10204 3.1 AIAG PPAP, EN 10204
+
+#### Comprar a ZUFEK
+
+Condiciones prácticas para una oferta de tornillos especiales. Lo indicado en la oferta prevalece sobre este resumen.
+
+Desde 2005
+
+Dalang, Dongguan, China
+
+Estampación en frío, torneado CNC y tipo suizo
+
+Inspección por visión CCD
+
+Proyectos de cadena de suministro de componentes para aplicaciones de vehículos
+
+Muestras El utillaje y las muestras requieren aproximadamente 10–15 días tras la revisión del plano y la confirmación de la oferta. Producción repetitiva El plazo de los pedidos repetitivos se cotiza por pieza y cantidad. La capacidad mensual es de aproximadamente varios millones de piezas en el conjunto de productos. Cantidad mínima de pedido Depende de la ruta de fabricación: las piezas estampadas en frío suelen requerir lotes mayores que las torneadas. La cantidad se confirma en la oferta. Qué enviar Plano 2D (PDF) y modelo 3D (STEP), material y acabado, cantidad de muestras y anual, y las características críticas que va a inspeccionar. Documentos Indique los documentos que necesita, como un informe dimensional o un certificado de material EN 10204 3.1, para incluirlos en la oferta. Condiciones de envío Indique sus Incoterms preferidos y el destino; la oferta indica las condiciones acordadas.
+
 ### Tornillos con resalte de doble extremo según plano de ingeniería
 Source: https://zufek.net/es/products/double-ended-shoulder-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 ESTRUCTURAS COMPUESTAS
 
@@ -4574,9 +5636,53 @@ Incluya ambos componentes coincidentes y explique qué extremo se instala primer
 
 El plazo habitual para preparar las muestras, incluido el utillaje, es de unos 10–15 días. Se confirma tras revisar el plano y acordar la especificación de las muestras. La disponibilidad del material, los tratamientos especiales y las inspecciones requeridas pueden afectar a la fecha. La oferta debe indicar cuándo empieza a contar el plazo. La aprobación de muestras y la entrega de producción son hitos distintos.
 
+#### Valores de referencia de especificación
+
+Requisitos habituales y exigentes que los planos de este tipo de pieza suelen especificar, con la norma de referencia. Son valores de referencia del sector, no una capacidad garantizada de ZUFEK: los valores alcanzables para su pieza se confirman en la revisión del plano y se indican en la oferta.
+
+Parámetro Requisito habitual Requisito exigente (ejemplo) Referencia
+
+Tolerancia del diámetro del hombro f9 h8, h7 o g6 con hombro rectificado ISO 7379, ISO 286-2
+
+Rugosidad superficial del hombro Ra 1.6–3.2 µm (torneado) Ra 0.4–0.8 µm (rectificado) ISO 21920-2
+
+Coaxialidad del hombro respecto a la rosca Ø0.1 mm Ø0.02–0.05 mm ISO 1101
+
+Tolerancia de rosca exterior 6g 4h o 5h4h cuando el ajuste o el bloqueo son críticos, verificado con anillos calibre pasa/no pasa ISO 965-1, ISO 1502
+
+Clase de resistencia, acero al carbono y aleado 8.8 10.9 o 12.9, con control de dureza superficial y de núcleo ISO 898-1
+
+Clase de resistencia, acero inoxidable A2-70 A4-80 ISO 3506-1
+
+Protección contra la corrosión Zincado electrolítico con pasivado Laminillas de zinc, p. ej. 720 h de niebla salina neutra sin óxido rojo ISO 4042, 10683, 9227
+
+Control de la fragilización por hidrógeno Evaluación de riesgo para piezas electrolíticas Deshidrogenado tras el recubrimiento en piezas de 320 HV o más (clase 10.9 y superiores) ISO 4042
+
+Inspección dimensional Plan de muestreo de las características críticas Clasificación 100% por visión CCD de las características críticas acordadas, con registros de medición ISO 2859-1
+
+Limpieza técnica Sin residuos de aceite ni virutas visibles Límites de partículas por clase de tamaño, extracción y análisis según ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Documentos de aprobación Informe dimensional y certificado de material Presentación PPAP nivel 3 con certificado EN 10204 3.1 AIAG PPAP, EN 10204
+
+#### Comprar a ZUFEK
+
+Condiciones prácticas para una oferta de tornillos especiales. Lo indicado en la oferta prevalece sobre este resumen.
+
+Desde 2005
+
+Dalang, Dongguan, China
+
+Estampación en frío, torneado CNC y tipo suizo
+
+Inspección por visión CCD
+
+Proyectos de cadena de suministro de componentes para aplicaciones de vehículos
+
+Muestras El utillaje y las muestras requieren aproximadamente 10–15 días tras la revisión del plano y la confirmación de la oferta. Producción repetitiva El plazo de los pedidos repetitivos se cotiza por pieza y cantidad. La capacidad mensual es de aproximadamente varios millones de piezas en el conjunto de productos. Cantidad mínima de pedido Depende de la ruta de fabricación: las piezas estampadas en frío suelen requerir lotes mayores que las torneadas. La cantidad se confirma en la oferta. Qué enviar Plano 2D (PDF) y modelo 3D (STEP), material y acabado, cantidad de muestras y anual, y las características críticas que va a inspeccionar. Documentos Indique los documentos que necesita, como un informe dimensional o un certificado de material EN 10204 3.1, para incluirlos en la oferta. Condiciones de envío Indique sus Incoterms preferidos y el destino; la oferta indica las condiciones acordadas.
+
 ### Tornillos con perforación cruzada y con orificio de cabeza según plano de ingeniería
 Source: https://zufek.net/es/products/cross-drilled-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 ESTRUCTURAS COMPUESTAS
 
@@ -4664,9 +5770,47 @@ Indique el método de retención previsto y los requisitos de carga; un orificio
 
 El plazo habitual para preparar las muestras, incluido el utillaje, es de unos 10–15 días. Se confirma tras revisar el plano y acordar la especificación de las muestras. La disponibilidad del material, los tratamientos especiales y las inspecciones requeridas pueden afectar a la fecha. La oferta debe indicar cuándo empieza a contar el plazo. La aprobación de muestras y la entrega de producción son hitos distintos.
 
+#### Valores de referencia de especificación
+
+Requisitos habituales y exigentes que los planos de este tipo de pieza suelen especificar, con la norma de referencia. Son valores de referencia del sector, no una capacidad garantizada de ZUFEK: los valores alcanzables para su pieza se confirman en la revisión del plano y se indican en la oferta.
+
+Parámetro Requisito habitual Requisito exigente (ejemplo) Referencia
+
+Tolerancia de rosca exterior 6g 4h o 5h4h cuando el ajuste o el bloqueo son críticos, verificado con anillos calibre pasa/no pasa ISO 965-1, ISO 1502
+
+Clase de resistencia, acero al carbono y aleado 8.8 10.9 o 12.9, con control de dureza superficial y de núcleo ISO 898-1
+
+Clase de resistencia, acero inoxidable A2-70 A4-80 ISO 3506-1
+
+Protección contra la corrosión Zincado electrolítico con pasivado Laminillas de zinc, p. ej. 720 h de niebla salina neutra sin óxido rojo ISO 4042, 10683, 9227
+
+Control de la fragilización por hidrógeno Evaluación de riesgo para piezas electrolíticas Deshidrogenado tras el recubrimiento en piezas de 320 HV o más (clase 10.9 y superiores) ISO 4042
+
+Inspección dimensional Plan de muestreo de las características críticas Clasificación 100% por visión CCD de las características críticas acordadas, con registros de medición ISO 2859-1
+
+Limpieza técnica Sin residuos de aceite ni virutas visibles Límites de partículas por clase de tamaño, extracción y análisis según ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Documentos de aprobación Informe dimensional y certificado de material Presentación PPAP nivel 3 con certificado EN 10204 3.1 AIAG PPAP, EN 10204
+
+#### Comprar a ZUFEK
+
+Condiciones prácticas para una oferta de tornillos especiales. Lo indicado en la oferta prevalece sobre este resumen.
+
+Desde 2005
+
+Dalang, Dongguan, China
+
+Estampación en frío, torneado CNC y tipo suizo
+
+Inspección por visión CCD
+
+Proyectos de cadena de suministro de componentes para aplicaciones de vehículos
+
+Muestras El utillaje y las muestras requieren aproximadamente 10–15 días tras la revisión del plano y la confirmación de la oferta. Producción repetitiva El plazo de los pedidos repetitivos se cotiza por pieza y cantidad. La capacidad mensual es de aproximadamente varios millones de piezas en el conjunto de productos. Cantidad mínima de pedido Depende de la ruta de fabricación: las piezas estampadas en frío suelen requerir lotes mayores que las torneadas. La cantidad se confirma en la oferta. Qué enviar Plano 2D (PDF) y modelo 3D (STEP), material y acabado, cantidad de muestras y anual, y las características críticas que va a inspeccionar. Documentos Indique los documentos que necesita, como un informe dimensional o un certificado de material EN 10204 3.1, para incluirlos en la oferta. Condiciones de envío Indique sus Incoterms preferidos y el destino; la oferta indica las condiciones acordadas.
+
 ### Tornillos de varios pasos y de múltiples hombros según el plano de ingeniería
 Source: https://zufek.net/es/products/multi-step-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 ESTRUCTURAS COMPUESTAS
 
@@ -4754,9 +5898,53 @@ Utilice un dibujo de ingeniería basado en datos de referencia e identifique las
 
 El plazo habitual para preparar las muestras, incluido el utillaje, es de unos 10–15 días. Se confirma tras revisar el plano y acordar la especificación de las muestras. La disponibilidad del material, los tratamientos especiales y las inspecciones requeridas pueden afectar a la fecha. La oferta debe indicar cuándo empieza a contar el plazo. La aprobación de muestras y la entrega de producción son hitos distintos.
 
+#### Valores de referencia de especificación
+
+Requisitos habituales y exigentes que los planos de este tipo de pieza suelen especificar, con la norma de referencia. Son valores de referencia del sector, no una capacidad garantizada de ZUFEK: los valores alcanzables para su pieza se confirman en la revisión del plano y se indican en la oferta.
+
+Parámetro Requisito habitual Requisito exigente (ejemplo) Referencia
+
+Tolerancia del diámetro del hombro f9 h8, h7 o g6 con hombro rectificado ISO 7379, ISO 286-2
+
+Rugosidad superficial del hombro Ra 1.6–3.2 µm (torneado) Ra 0.4–0.8 µm (rectificado) ISO 21920-2
+
+Coaxialidad del hombro respecto a la rosca Ø0.1 mm Ø0.02–0.05 mm ISO 1101
+
+Tolerancia de rosca exterior 6g 4h o 5h4h cuando el ajuste o el bloqueo son críticos, verificado con anillos calibre pasa/no pasa ISO 965-1, ISO 1502
+
+Clase de resistencia, acero al carbono y aleado 8.8 10.9 o 12.9, con control de dureza superficial y de núcleo ISO 898-1
+
+Clase de resistencia, acero inoxidable A2-70 A4-80 ISO 3506-1
+
+Protección contra la corrosión Zincado electrolítico con pasivado Laminillas de zinc, p. ej. 720 h de niebla salina neutra sin óxido rojo ISO 4042, 10683, 9227
+
+Control de la fragilización por hidrógeno Evaluación de riesgo para piezas electrolíticas Deshidrogenado tras el recubrimiento en piezas de 320 HV o más (clase 10.9 y superiores) ISO 4042
+
+Inspección dimensional Plan de muestreo de las características críticas Clasificación 100% por visión CCD de las características críticas acordadas, con registros de medición ISO 2859-1
+
+Limpieza técnica Sin residuos de aceite ni virutas visibles Límites de partículas por clase de tamaño, extracción y análisis según ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Documentos de aprobación Informe dimensional y certificado de material Presentación PPAP nivel 3 con certificado EN 10204 3.1 AIAG PPAP, EN 10204
+
+#### Comprar a ZUFEK
+
+Condiciones prácticas para una oferta de tornillos especiales. Lo indicado en la oferta prevalece sobre este resumen.
+
+Desde 2005
+
+Dalang, Dongguan, China
+
+Estampación en frío, torneado CNC y tipo suizo
+
+Inspección por visión CCD
+
+Proyectos de cadena de suministro de componentes para aplicaciones de vehículos
+
+Muestras El utillaje y las muestras requieren aproximadamente 10–15 días tras la revisión del plano y la confirmación de la oferta. Producción repetitiva El plazo de los pedidos repetitivos se cotiza por pieza y cantidad. La capacidad mensual es de aproximadamente varios millones de piezas en el conjunto de productos. Cantidad mínima de pedido Depende de la ruta de fabricación: las piezas estampadas en frío suelen requerir lotes mayores que las torneadas. La cantidad se confirma en la oferta. Qué enviar Plano 2D (PDF) y modelo 3D (STEP), material y acabado, cantidad de muestras y anual, y las características críticas que va a inspeccionar. Documentos Indique los documentos que necesita, como un informe dimensional o un certificado de material EN 10204 3.1, para incluirlos en la oferta. Condiciones de envío Indique sus Incoterms preferidos y el destino; la oferta indica las condiciones acordadas.
+
 ### Tornillos y pernos de remachado personalizados según el dibujo de ingeniería
 Source: https://zufek.net/es/products/custom-clinch-fasteners/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 ESTRUCTURAS COMPUESTAS
 
@@ -4842,16 +6030,54 @@ Proporcionar las especificaciones del panel y las pruebas de aceptación. No asu
 
 El plazo habitual para preparar las muestras, incluido el utillaje, es de unos 10–15 días. Se confirma tras revisar el plano y acordar la especificación de las muestras. La disponibilidad del material, los tratamientos especiales y las inspecciones requeridas pueden afectar a la fecha. La oferta debe indicar cuándo empieza a contar el plazo. La aprobación de muestras y la entrega de producción son hitos distintos.
 
+#### Valores de referencia de especificación
+
+Requisitos habituales y exigentes que los planos de este tipo de pieza suelen especificar, con la norma de referencia. Son valores de referencia del sector, no una capacidad garantizada de ZUFEK: los valores alcanzables para su pieza se confirman en la revisión del plano y se indican en la oferta.
+
+Parámetro Requisito habitual Requisito exigente (ejemplo) Referencia
+
+Tolerancia de rosca exterior 6g 4h o 5h4h cuando el ajuste o el bloqueo son críticos, verificado con anillos calibre pasa/no pasa ISO 965-1, ISO 1502
+
+Clase de resistencia, acero al carbono y aleado 8.8 10.9 o 12.9, con control de dureza superficial y de núcleo ISO 898-1
+
+Clase de resistencia, acero inoxidable A2-70 A4-80 ISO 3506-1
+
+Protección contra la corrosión Zincado electrolítico con pasivado Laminillas de zinc, p. ej. 720 h de niebla salina neutra sin óxido rojo ISO 4042, 10683, 9227
+
+Control de la fragilización por hidrógeno Evaluación de riesgo para piezas electrolíticas Deshidrogenado tras el recubrimiento en piezas de 320 HV o más (clase 10.9 y superiores) ISO 4042
+
+Inspección dimensional Plan de muestreo de las características críticas Clasificación 100% por visión CCD de las características críticas acordadas, con registros de medición ISO 2859-1
+
+Limpieza técnica Sin residuos de aceite ni virutas visibles Límites de partículas por clase de tamaño, extracción y análisis según ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Documentos de aprobación Informe dimensional y certificado de material Presentación PPAP nivel 3 con certificado EN 10204 3.1 AIAG PPAP, EN 10204
+
+#### Comprar a ZUFEK
+
+Condiciones prácticas para una oferta de tornillos especiales. Lo indicado en la oferta prevalece sobre este resumen.
+
+Desde 2005
+
+Dalang, Dongguan, China
+
+Estampación en frío, torneado CNC y tipo suizo
+
+Inspección por visión CCD
+
+Proyectos de cadena de suministro de componentes para aplicaciones de vehículos
+
+Muestras El utillaje y las muestras requieren aproximadamente 10–15 días tras la revisión del plano y la confirmación de la oferta. Producción repetitiva El plazo de los pedidos repetitivos se cotiza por pieza y cantidad. La capacidad mensual es de aproximadamente varios millones de piezas en el conjunto de productos. Cantidad mínima de pedido Depende de la ruta de fabricación: las piezas estampadas en frío suelen requerir lotes mayores que las torneadas. La cantidad se confirma en la oferta. Qué enviar Plano 2D (PDF) y modelo 3D (STEP), material y acabado, cantidad de muestras y anual, y las características críticas que va a inspeccionar. Documentos Indique los documentos que necesita, como un informe dimensional o un certificado de material EN 10204 3.1, para incluirlos en la oferta. Condiciones de envío Indique sus Incoterms preferidos y el destino; la oferta indica las condiciones acordadas.
+
 
 ## Guías técnicas
 
 ### Lista de verificación de RFQ de tornillos personalizados
 Source: https://zufek.net/es/guides/rfq-checklist/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T16:02:53.992Z
 
 HOJA DE TRABAJO DE ADQUISICIONES IMPRIMIBLE
 
-### Una solicitud de cotización más clara. Una respuesta más útil.
+### Lista de verificación para solicitar tornillos especiales. Para recibir una oferta que pueda utilizar.
 
 Revise la lista de verificación a continuación antes de enviarla. Si aún no se conoce algún detalle, cuéntanos qué queda por resolver.
 
@@ -4893,13 +6119,13 @@ Envíe una revisión del dibujo de ingeniería, la cantidad de muestra, el volum
 
 Prepare la lista de verificación de RFQ ↗ Comparar rutas de fabricación completas ↗
 
-### Guía especial para tornillos y huecos de seguridad
+### Accionamientos especiales: Pentalobe, tipo Y, con pivote
 Source: https://zufek.net/es/guides/drive-types/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T16:02:53.992Z
 
 GUÍA DE INTERFAZ DE CONDUCCIÓN
 
-### El receso correcto. La herramienta de combinación.
+### Accionamientos especiales para tornillos. Defina el perfil y la herramienta.
 
 Especifique la interfaz real y el acceso al ensamblaje disponible. El nombre de una unidad o el parecido visual no es una definición completa de ajuste de herramienta.
 
@@ -4945,11 +6171,11 @@ Tornillos de seguridad y antimanipulación ↗ Tornillos moleteados de apriete m
 
 ### Flujo de trabajo de selección de resistencia y material de tornillo personalizado
 Source: https://zufek.net/es/guides/material-strength-selection/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T16:02:53.992Z
 
 FLUJO DE TRABAJO DE SELECCIÓN DE MATERIALES
 
-### Grado, estado y articulación. Tomen la decisión juntos.
+### Selección de material y resistencia de tornillos. Calidad, estado y unión, juntos.
 
 El nombre de un material es el comienzo de una especificación. Las propiedades de acabado requeridas, el entorno y el montaje determinan si es adecuado.
 
@@ -5053,7 +6279,7 @@ Manual de diseño de sujetadores de la NASA, 1990: antecedentes generales de dis
 
 #### Continuar explorando
 
-Una solicitud de cotización más clara. Una respuesta más útil. Tornillos de hombro y escalonados Elaboración de un plan personalizado de inspección y aceptación de sujetadores
+Lista de verificación para solicitar tornillos especiales. Para recibir una oferta que pueda utilizar. Tornillos de hombro y escalonados Elaboración de un plan personalizado de inspección y aceptación de sujetadores
 
 ### Elegir una ruta de fabricación para un tornillo personalizado
 Source: https://zufek.net/es/guides/manufacturing-route-selection/
@@ -5323,11 +6549,11 @@ Manual de diseño de sujetadores de la NASA, 1990: antecedentes generales de dis
 
 #### Continuar explorando
 
-Una solicitud de cotización más clara. Una respuesta más útil. Elegir una ruta de fabricación para un tornillo personalizado Elaboración de un plan personalizado de inspección y aceptación de sujetadores
+Lista de verificación para solicitar tornillos especiales. Para recibir una oferta que pueda utilizar. Elegir una ruta de fabricación para un tornillo personalizado Elaboración de un plan personalizado de inspección y aceptación de sujetadores
 
 ### Guías de ingeniería
 Source: https://zufek.net/es/guides/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T16:02:53.992Z
 
 INFORMACIONES TÉCNICAS
 
@@ -5335,7 +6561,7 @@ INFORMACIONES TÉCNICAS
 
 Guías de planos, selección de materiales y accionamientos para solicitar fijaciones a medida.
 
-#### Una solicitud de cotización más clara. Una respuesta más útil.
+#### Lista de verificación para solicitar tornillos especiales. Para recibir una oferta que pueda utilizar.
 
 Revise la lista de verificación a continuación antes de enviarla. Si aún no se conoce algún detalle, cuéntanos qué queda por resolver.
 
@@ -5343,11 +6569,11 @@ Revise la lista de verificación a continuación antes de enviarla. Si aún no s
 
 Una revisión de planos paso a paso para solicitudes de cotización de tornillos personalizados: definición controlada, interfaces de acoplamiento, características críticas, condición final y evidencia de liberación.
 
-#### Grado, estado y articulación. Tomen la decisión juntos.
+#### Selección de material y resistencia de tornillos. Calidad, estado y unión, juntos.
 
 El nombre de un material es el comienzo de una especificación. Las propiedades de acabado requeridas, el entorno y el montaje determinan si es adecuado.
 
-#### El receso correcto. La herramienta de combinación.
+#### Accionamientos especiales para tornillos. Defina el perfil y la herramienta.
 
 Especifique la interfaz real y el acceso al ensamblaje disponible. El nombre de una unidad o el parecido visual no es una definición completa de ajuste de herramienta.
 
@@ -13522,4 +14748,4 @@ Perspectiva mundial de minerales críticos de la AIE 2026
 
 #### Continuar explorando
 
-Nombra el material. Definir su desempeño. Grado, estado y articulación. Tomen la decisión juntos. Elegir una ruta de fabricación para un tornillo personalizado Especificación de un tratamiento de superficie de sujetador sin dejar la interfaz sin definir
+Nombra el material. Definir su desempeño. Selección de material y resistencia de tornillos. Calidad, estado y unión, juntos. Elegir una ruta de fabricación para un tornillo personalizado Especificación de un tratamiento de superficie de sujetador sin dejar la interfaz sin definir

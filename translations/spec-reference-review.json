@@ -1,0 +1,681 @@
+{
+  "Specification reference values": {
+    "de": "Referenzwerte für Spezifikationen",
+    "es": "Valores de referencia de especificación",
+    "it": "Valori di riferimento delle specifiche",
+    "fr": "Valeurs de référence des spécifications",
+    "zh": "规格参考值"
+  },
+  "Typical and demanding requirements that drawings for this type of part commonly specify, with the governing standard. These are industry reference values, not a guaranteed ZUFEK capability: the achievable values for your part are confirmed in drawing review and stated in the quotation.": {
+    "de": "Typische und anspruchsvolle Anforderungen, die Zeichnungen für diese Teileart häufig festlegen, mit der maßgeblichen Norm. Es handelt sich um Branchenreferenzwerte, nicht um eine zugesicherte Fähigkeit von ZUFEK: Die für Ihr Teil erreichbaren Werte werden in der Zeichnungsprüfung bestätigt und im Angebot angegeben.",
+    "es": "Requisitos habituales y exigentes que los planos de este tipo de pieza suelen especificar, con la norma de referencia. Son valores de referencia del sector, no una capacidad garantizada de ZUFEK: los valores alcanzables para su pieza se confirman en la revisión del plano y se indican en la oferta.",
+    "it": "Requisiti tipici ed esigenti che i disegni di questo tipo di pezzo specificano spesso, con la norma di riferimento. Sono valori di riferimento del settore, non una capacità garantita di ZUFEK: i valori ottenibili per il vostro pezzo vengono confermati nella revisione del disegno e indicati nel preventivo.",
+    "fr": "Exigences courantes et exigeantes que les plans de ce type de pièce spécifient souvent, avec la norme de référence. Ce sont des valeurs de référence du secteur, pas une capacité garantie de ZUFEK : les valeurs atteignables pour votre pièce sont confirmées lors de la revue du plan et indiquées dans le devis.",
+    "zh": "此类零件图纸中常见的一般要求与高要求，并列出对应标准。以下为行业参考值，并非 ZUFEK 承诺的加工能力：贵司零件可实现的数值将在图纸评审中确认，并写入报价。"
+  },
+  "Parameter": {
+    "de": "Parameter",
+    "es": "Parámetro",
+    "it": "Parametro",
+    "fr": "Paramètre",
+    "zh": "参数"
+  },
+  "Typical requirement": {
+    "de": "Typische Anforderung",
+    "es": "Requisito habitual",
+    "it": "Requisito tipico",
+    "fr": "Exigence courante",
+    "zh": "一般要求"
+  },
+  "Demanding requirement (example)": {
+    "de": "Anspruchsvolle Anforderung (Beispiel)",
+    "es": "Requisito exigente (ejemplo)",
+    "it": "Requisito esigente (esempio)",
+    "fr": "Exigence élevée (exemple)",
+    "zh": "高要求（示例）"
+  },
+  "Reference": {
+    "de": "Referenz",
+    "es": "Referencia",
+    "it": "Riferimento",
+    "fr": "Référence",
+    "zh": "参考标准"
+  },
+  "Buying from ZUFEK": {
+    "de": "Einkauf bei ZUFEK",
+    "es": "Comprar a ZUFEK",
+    "it": "Acquistare da ZUFEK",
+    "fr": "Acheter chez ZUFEK",
+    "zh": "与 ZUFEK 合作须知"
+  },
+  "Practical terms for a custom screw quotation. Items marked in the quotation take precedence over this summary.": {
+    "de": "Praktische Bedingungen für ein Angebot über Sonderschrauben. Im Angebot genannte Punkte haben Vorrang vor dieser Übersicht.",
+    "es": "Condiciones prácticas para una oferta de tornillos especiales. Lo indicado en la oferta prevalece sobre este resumen.",
+    "it": "Condizioni pratiche per un preventivo di viti speciali. Quanto indicato nel preventivo prevale su questo riepilogo.",
+    "fr": "Conditions pratiques pour un devis de vis spéciales. Les éléments indiqués dans le devis priment sur ce résumé.",
+    "zh": "非标螺丝报价的实际合作条件。如与报价单不一致，以报价单为准。"
+  },
+  "Since 2005": {
+    "de": "Seit 2005",
+    "es": "Desde 2005",
+    "it": "Dal 2005",
+    "fr": "Depuis 2005",
+    "zh": "2005 年成立"
+  },
+  "Dalang, Dongguan, China": {
+    "de": "Dalang, Dongguan, China",
+    "es": "Dalang, Dongguan, China",
+    "it": "Dalang, Dongguan, Cina",
+    "fr": "Dalang, Dongguan, Chine",
+    "zh": "中国东莞大朗"
+  },
+  "Cold heading, CNC and Swiss-type turning": {
+    "de": "Kaltumformung, CNC- und Langdrehen",
+    "es": "Estampación en frío, torneado CNC y tipo suizo",
+    "it": "Stampaggio a freddo, tornitura CNC e a fantina mobile",
+    "fr": "Frappe à froid, décolletage CNC et de type suisse",
+    "zh": "冷镦、CNC 车削与走心机加工"
+  },
+  "CCD vision inspection": {
+    "de": "CCD-Bildverarbeitungsprüfung",
+    "es": "Inspección por visión CCD",
+    "it": "Controllo con visione CCD",
+    "fr": "Contrôle par vision CCD",
+    "zh": "CCD 视觉检测"
+  },
+  "Component supply-chain projects for vehicle applications": {
+    "de": "Projekte in der Bauteil-Lieferkette für Fahrzeuganwendungen",
+    "es": "Proyectos de cadena de suministro de componentes para aplicaciones de vehículos",
+    "it": "Progetti di filiera di componenti per applicazioni veicolari",
+    "fr": "Projets de chaîne d’approvisionnement de composants pour applications automobiles",
+    "zh": "车辆应用相关零部件供应链项目"
+  },
+  "Samples": {
+    "de": "Muster",
+    "es": "Muestras",
+    "it": "Campioni",
+    "fr": "Échantillons",
+    "zh": "打样"
+  },
+  "Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation.": {
+    "de": "Werkzeug und Muster dauern nach Zeichnungsprüfung und Angebotsbestätigung etwa 10–15 Tage.",
+    "es": "El utillaje y las muestras requieren aproximadamente 10–15 días tras la revisión del plano y la confirmación de la oferta.",
+    "it": "Stampi e campioni richiedono circa 10–15 giorni dopo la revisione del disegno e la conferma del preventivo.",
+    "fr": "L’outillage et les échantillons prennent environ 10–15 jours après la revue du plan et la confirmation du devis.",
+    "zh": "图纸评审及报价确认后，含模具打样约 10–15 天。"
+  },
+  "Repeat production": {
+    "de": "Wiederholaufträge",
+    "es": "Producción repetitiva",
+    "it": "Produzione ripetitiva",
+    "fr": "Production récurrente",
+    "zh": "后续量产"
+  },
+  "Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix.": {
+    "de": "Die Lieferzeit für Folgeaufträge wird je Teil und Menge angeboten. Die Monatskapazität beträgt über das gesamte Produktspektrum etwa mehrere Millionen Teile.",
+    "es": "El plazo de los pedidos repetitivos se cotiza por pieza y cantidad. La capacidad mensual es de aproximadamente varios millones de piezas en el conjunto de productos.",
+    "it": "I tempi di consegna degli ordini ripetitivi sono quotati per pezzo e quantità. La capacità mensile è di circa diversi milioni di pezzi sull’intera gamma.",
+    "fr": "Le délai des commandes récurrentes est chiffré par pièce et par quantité. La capacité mensuelle est d’environ plusieurs millions de pièces sur l’ensemble de la gamme.",
+    "zh": "批量订单交期按零件和数量单独报价。综合各类产品，月产能约数百万件。"
+  },
+  "Minimum order quantity": {
+    "de": "Mindestbestellmenge",
+    "es": "Cantidad mínima de pedido",
+    "it": "Quantità minima d’ordine",
+    "fr": "Quantité minimale de commande",
+    "zh": "起订量"
+  },
+  "Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation.": {
+    "de": "Hängt vom Fertigungsweg ab: Kaltgeformte Teile erfordern meist größere Lose als gedrehte Teile. Die Menge wird im Angebot bestätigt.",
+    "es": "Depende de la ruta de fabricación: las piezas estampadas en frío suelen requerir lotes mayores que las torneadas. La cantidad se confirma en la oferta.",
+    "it": "Dipende dal ciclo produttivo: i pezzi stampati a freddo richiedono di solito lotti maggiori rispetto a quelli torniti. La quantità viene confermata nel preventivo.",
+    "fr": "Dépend de la gamme de fabrication : les pièces frappées à froid nécessitent généralement des lots plus importants que les pièces décolletées. La quantité est confirmée dans le devis.",
+    "zh": "取决于工艺路线：冷镦件通常比车削件需要更大的批量。具体数量在报价中确认。"
+  },
+  "What to send": {
+    "de": "Benötigte Unterlagen",
+    "es": "Qué enviar",
+    "it": "Cosa inviare",
+    "fr": "Éléments à envoyer",
+    "zh": "需提供的资料"
+  },
+  "2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect.": {
+    "de": "2D-Zeichnung (PDF) und 3D-Modell (STEP), Werkstoff und Oberfläche, Muster- und Jahresmenge sowie die kritischen Merkmale, die Sie prüfen werden.",
+    "es": "Plano 2D (PDF) y modelo 3D (STEP), material y acabado, cantidad de muestras y anual, y las características críticas que va a inspeccionar.",
+    "it": "Disegno 2D (PDF) e modello 3D (STEP), materiale e finitura, quantità di campioni e annuale, e le caratteristiche critiche che verranno controllate.",
+    "fr": "Plan 2D (PDF) et modèle 3D (STEP), matière et finition, quantités d’échantillons et annuelle, et les caractéristiques critiques que vous contrôlerez.",
+    "zh": "2D 图纸（PDF）和 3D 模型（STEP）、材料与表面处理、样品数量和年用量，以及贵司将检验的关键特性。"
+  },
+  "Documents": {
+    "de": "Dokumente",
+    "es": "Documentos",
+    "it": "Documenti",
+    "fr": "Documents",
+    "zh": "文件资料"
+  },
+  "State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation.": {
+    "de": "Nennen Sie die benötigten Dokumente, etwa einen Maßbericht oder ein Werkstoffzeugnis EN 10204 3.1, damit sie im Angebot berücksichtigt werden.",
+    "es": "Indique los documentos que necesita, como un informe dimensional o un certificado de material EN 10204 3.1, para incluirlos en la oferta.",
+    "it": "Indicate i documenti necessari, ad esempio un rapporto dimensionale o un certificato del materiale EN 10204 3.1, così da includerli nel preventivo.",
+    "fr": "Indiquez les documents nécessaires, par exemple un rapport dimensionnel ou un certificat matière EN 10204 3.1, afin qu’ils soient inclus dans le devis.",
+    "zh": "请注明所需文件，例如尺寸报告或 EN 10204 3.1 材质证明，以便计入报价。"
+  },
+  "Shipping terms": {
+    "de": "Lieferbedingungen",
+    "es": "Condiciones de envío",
+    "it": "Condizioni di spedizione",
+    "fr": "Conditions de livraison",
+    "zh": "贸易条款"
+  },
+  "State your preferred Incoterms and destination; the quotation states the agreed terms.": {
+    "de": "Nennen Sie Ihre bevorzugten Incoterms und den Bestimmungsort; das Angebot nennt die vereinbarten Bedingungen.",
+    "es": "Indique sus Incoterms preferidos y el destino; la oferta indica las condiciones acordadas.",
+    "it": "Indicate gli Incoterms preferiti e la destinazione; il preventivo riporta le condizioni concordate.",
+    "fr": "Indiquez vos Incoterms préférés et la destination ; le devis précise les conditions convenues.",
+    "zh": "请注明希望采用的贸易术语（Incoterms）和目的地，报价单将写明双方约定的条款。"
+  },
+  "External thread tolerance": {
+    "de": "Toleranz Außengewinde",
+    "es": "Tolerancia de rosca exterior",
+    "it": "Tolleranza filettatura esterna",
+    "fr": "Tolérance du filetage extérieur",
+    "zh": "外螺纹公差"
+  },
+  "6g": {
+    "de": "6g",
+    "es": "6g",
+    "it": "6g",
+    "fr": "6g",
+    "zh": "6g"
+  },
+  "4h or 5h4h where the fit or locking is critical, checked with GO/NO-GO ring gauges": {
+    "de": "4h oder 5h4h, wenn Passung oder Sicherung kritisch ist, geprüft mit Gut-/Ausschuss-Gewinderinglehren",
+    "es": "4h o 5h4h cuando el ajuste o el bloqueo son críticos, verificado con anillos calibre pasa/no pasa",
+    "it": "4h o 5h4h quando accoppiamento o bloccaggio sono critici, verificato con anelli calibro passa/non passa",
+    "fr": "4h ou 5h4h lorsque l’ajustement ou le freinage est critique, contrôlé avec des bagues entre/n’entre pas",
+    "zh": "配合或防松要求关键时采用 4h 或 5h4h，并用通止环规检验"
+  },
+  "Property class, carbon and alloy steel": {
+    "de": "Festigkeitsklasse, C- und legierter Stahl",
+    "es": "Clase de resistencia, acero al carbono y aleado",
+    "it": "Classe di resistenza, acciaio al carbonio e legato",
+    "fr": "Classe de qualité, acier au carbone et allié",
+    "zh": "性能等级（碳钢及合金钢）"
+  },
+  "8.8": {
+    "de": "8.8",
+    "es": "8.8",
+    "it": "8.8",
+    "fr": "8.8",
+    "zh": "8.8"
+  },
+  "10.9 or 12.9, with surface and core hardness checks": {
+    "de": "10.9 oder 12.9, mit Prüfung der Oberflächen- und Kernhärte",
+    "es": "10.9 o 12.9, con control de dureza superficial y de núcleo",
+    "it": "10.9 o 12.9, con controllo della durezza superficiale e a cuore",
+    "fr": "10.9 ou 12.9, avec contrôle de la dureté en surface et à cœur",
+    "zh": "10.9 或 12.9，并检测表面及心部硬度"
+  },
+  "Property class, stainless steel": {
+    "de": "Festigkeitsklasse, nichtrostender Stahl",
+    "es": "Clase de resistencia, acero inoxidable",
+    "it": "Classe di resistenza, acciaio inossidabile",
+    "fr": "Classe de qualité, acier inoxydable",
+    "zh": "性能等级（不锈钢）"
+  },
+  "A2-70": {
+    "de": "A2-70",
+    "es": "A2-70",
+    "it": "A2-70",
+    "fr": "A2-70",
+    "zh": "A2-70"
+  },
+  "A4-80": {
+    "de": "A4-80",
+    "es": "A4-80",
+    "it": "A4-80",
+    "fr": "A4-80",
+    "zh": "A4-80"
+  },
+  "Corrosion protection": {
+    "de": "Korrosionsschutz",
+    "es": "Protección contra la corrosión",
+    "it": "Protezione dalla corrosione",
+    "fr": "Protection contre la corrosion",
+    "zh": "防腐处理"
+  },
+  "Electroplated zinc with passivation": {
+    "de": "Galvanisch verzinkt mit Passivierung",
+    "es": "Zincado electrolítico con pasivado",
+    "it": "Zincatura elettrolitica con passivazione",
+    "fr": "Zingage électrolytique avec passivation",
+    "zh": "电镀锌加钝化"
+  },
+  "Zinc flake, e.g. 720 h neutral salt spray without red rust": {
+    "de": "Zinklamelle, z. B. 720 h neutraler Salzsprühnebel ohne Rotrost",
+    "es": "Laminillas de zinc, p. ej. 720 h de niebla salina neutra sin óxido rojo",
+    "it": "Lamellare di zinco, ad es. 720 h di nebbia salina neutra senza ruggine rossa",
+    "fr": "Zinc lamellaire, p. ex. 720 h de brouillard salin neutre sans rouille rouge",
+    "zh": "锌铝涂层，例如中性盐雾 720 h 不出红锈"
+  },
+  "Hydrogen embrittlement control": {
+    "de": "Beherrschung der Wasserstoffversprödung",
+    "es": "Control de la fragilización por hidrógeno",
+    "it": "Controllo dell’infragilimento da idrogeno",
+    "fr": "Maîtrise de la fragilisation par l’hydrogène",
+    "zh": "氢脆控制"
+  },
+  "Risk review for electroplated parts": {
+    "de": "Risikobewertung für galvanisch beschichtete Teile",
+    "es": "Evaluación de riesgo para piezas electrolíticas",
+    "it": "Valutazione del rischio per pezzi con rivestimento elettrolitico",
+    "fr": "Évaluation du risque pour les pièces à revêtement électrolytique",
+    "zh": "电镀件进行风险评估"
+  },
+  "Baking after plating for parts of 320 HV and above (class 10.9 and higher)": {
+    "de": "Tempern nach dem Beschichten bei Teilen ab 320 HV (Klasse 10.9 und höher)",
+    "es": "Deshidrogenado tras el recubrimiento en piezas de 320 HV o más (clase 10.9 y superiores)",
+    "it": "Deidrogenazione dopo il rivestimento per pezzi da 320 HV in su (classe 10.9 e superiori)",
+    "fr": "Dégazage après revêtement pour les pièces de 320 HV et plus (classe 10.9 et supérieures)",
+    "zh": "硬度 320 HV 及以上（10.9 级及更高）电镀后进行除氢烘烤"
+  },
+  "Dimensional inspection": {
+    "de": "Maßprüfung",
+    "es": "Inspección dimensional",
+    "it": "Controllo dimensionale",
+    "fr": "Contrôle dimensionnel",
+    "zh": "尺寸检验"
+  },
+  "Sampling plan on critical features": {
+    "de": "Stichprobenplan für kritische Merkmale",
+    "es": "Plan de muestreo de las características críticas",
+    "it": "Piano di campionamento sulle caratteristiche critiche",
+    "fr": "Plan d’échantillonnage sur les caractéristiques critiques",
+    "zh": "关键特性按抽样方案检验"
+  },
+  "100% CCD vision sorting of the agreed critical features, with measurement records": {
+    "de": "100% CCD-Sortierung der vereinbarten kritischen Merkmale mit Messaufzeichnungen",
+    "es": "Clasificación 100% por visión CCD de las características críticas acordadas, con registros de medición",
+    "it": "Selezione 100% con visione CCD delle caratteristiche critiche concordate, con registrazioni delle misure",
+    "fr": "Tri 100% par vision CCD des caractéristiques critiques convenues, avec enregistrements de mesure",
+    "zh": "对约定关键特性进行 100% CCD 视觉筛选，并保留测量记录"
+  },
+  "Technical cleanliness": {
+    "de": "Technische Sauberkeit",
+    "es": "Limpieza técnica",
+    "it": "Pulizia tecnica",
+    "fr": "Propreté technique",
+    "zh": "技术清洁度"
+  },
+  "No visible oil residue or chips": {
+    "de": "Keine sichtbaren Ölrückstände oder Späne",
+    "es": "Sin residuos de aceite ni virutas visibles",
+    "it": "Nessun residuo d’olio o truciolo visibile",
+    "fr": "Aucun résidu d’huile ni copeau visible",
+    "zh": "无可见油污与切屑"
+  },
+  "Particle limits by size class, extraction and analysis to ISO 16232 / VDA 19.1": {
+    "de": "Partikelgrenzwerte nach Größenklassen, Extraktion und Analyse nach ISO 16232 / VDA 19.1",
+    "es": "Límites de partículas por clase de tamaño, extracción y análisis según ISO 16232 / VDA 19.1",
+    "it": "Limiti di particelle per classe dimensionale, estrazione e analisi secondo ISO 16232 / VDA 19.1",
+    "fr": "Limites de particules par classe de taille, extraction et analyse selon ISO 16232 / VDA 19.1",
+    "zh": "按尺寸等级限定颗粒，按 ISO 16232 / VDA 19.1 进行萃取与分析"
+  },
+  "Approval documents": {
+    "de": "Freigabedokumente",
+    "es": "Documentos de aprobación",
+    "it": "Documenti di approvazione",
+    "fr": "Documents d’approbation",
+    "zh": "批准文件"
+  },
+  "Dimensional report and material certificate": {
+    "de": "Maßbericht und Werkstoffzeugnis",
+    "es": "Informe dimensional y certificado de material",
+    "it": "Rapporto dimensionale e certificato del materiale",
+    "fr": "Rapport dimensionnel et certificat matière",
+    "zh": "尺寸报告与材质证明"
+  },
+  "PPAP submission level 3 with an EN 10204 3.1 certificate": {
+    "de": "PPAP-Vorlage Stufe 3 mit Zeugnis EN 10204 3.1",
+    "es": "Presentación PPAP nivel 3 con certificado EN 10204 3.1",
+    "it": "Sottomissione PPAP livello 3 con certificato EN 10204 3.1",
+    "fr": "Soumission PPAP niveau 3 avec certificat EN 10204 3.1",
+    "zh": "PPAP 第 3 级提交，附 EN 10204 3.1 证书"
+  },
+  "Shoulder diameter tolerance": {
+    "de": "Toleranz Schulterdurchmesser",
+    "es": "Tolerancia del diámetro del hombro",
+    "it": "Tolleranza diametro dello spallamento",
+    "fr": "Tolérance du diamètre d’épaulement",
+    "zh": "台阶直径公差"
+  },
+  "f9": {
+    "de": "f9",
+    "es": "f9",
+    "it": "f9",
+    "fr": "f9",
+    "zh": "f9"
+  },
+  "h8, h7 or g6 on a ground shoulder": {
+    "de": "h8, h7 oder g6 bei geschliffener Schulter",
+    "es": "h8, h7 o g6 con hombro rectificado",
+    "it": "h8, h7 o g6 con spallamento rettificato",
+    "fr": "h8, h7 ou g6 avec épaulement rectifié",
+    "zh": "磨削台阶可达 h8、h7 或 g6"
+  },
+  "Shoulder surface roughness": {
+    "de": "Oberflächenrauheit der Schulter",
+    "es": "Rugosidad superficial del hombro",
+    "it": "Rugosità superficiale dello spallamento",
+    "fr": "Rugosité de l’épaulement",
+    "zh": "台阶表面粗糙度"
+  },
+  "Ra 1.6–3.2 µm (turned)": {
+    "de": "Ra 1.6–3.2 µm (gedreht)",
+    "es": "Ra 1.6–3.2 µm (torneado)",
+    "it": "Ra 1.6–3.2 µm (tornito)",
+    "fr": "Ra 1.6–3.2 µm (tourné)",
+    "zh": "Ra 1.6–3.2 µm（车削）"
+  },
+  "Ra 0.4–0.8 µm (ground)": {
+    "de": "Ra 0.4–0.8 µm (geschliffen)",
+    "es": "Ra 0.4–0.8 µm (rectificado)",
+    "it": "Ra 0.4–0.8 µm (rettificato)",
+    "fr": "Ra 0.4–0.8 µm (rectifié)",
+    "zh": "Ra 0.4–0.8 µm（磨削）"
+  },
+  "Coaxiality of shoulder to thread": {
+    "de": "Koaxialität Schulter zu Gewinde",
+    "es": "Coaxialidad del hombro respecto a la rosca",
+    "it": "Coassialità dello spallamento rispetto alla filettatura",
+    "fr": "Coaxialité de l’épaulement par rapport au filetage",
+    "zh": "台阶对螺纹的同轴度"
+  },
+  "Ø0.1 mm": {
+    "de": "Ø0.1 mm",
+    "es": "Ø0.1 mm",
+    "it": "Ø0.1 mm",
+    "fr": "Ø0.1 mm",
+    "zh": "Ø0.1 mm"
+  },
+  "Ø0.02–0.05 mm": {
+    "de": "Ø0.02–0.05 mm",
+    "es": "Ø0.02–0.05 mm",
+    "it": "Ø0.02–0.05 mm",
+    "fr": "Ø0.02–0.05 mm",
+    "zh": "Ø0.02–0.05 mm"
+  },
+  "Property class, set screws": {
+    "de": "Festigkeitsklasse, Gewindestifte",
+    "es": "Clase de resistencia, prisioneros",
+    "it": "Classe di resistenza, grani",
+    "fr": "Classe de qualité, vis sans tête",
+    "zh": "性能等级（紧定螺丝）"
+  },
+  "33H": {
+    "de": "33H",
+    "es": "33H",
+    "it": "33H",
+    "fr": "33H",
+    "zh": "33H"
+  },
+  "45H, with point hardness checked": {
+    "de": "45H, mit Prüfung der Kuppenhärte",
+    "es": "45H, con control de dureza de la punta",
+    "it": "45H, con controllo della durezza della punta",
+    "fr": "45H, avec contrôle de la dureté du bout",
+    "zh": "45H，并检测端部硬度"
+  },
+  "Case hardening and torque tests": {
+    "de": "Einsatzhärtung und Drehmomentprüfungen",
+    "es": "Cementación y ensayos de par",
+    "it": "Cementazione e prove di coppia",
+    "fr": "Cémentation et essais de couple",
+    "zh": "渗碳淬火与扭矩试验"
+  },
+  "Case hardened to ISO 2702": {
+    "de": "Einsatzgehärtet nach ISO 2702",
+    "es": "Cementado según ISO 2702",
+    "it": "Cementato secondo ISO 2702",
+    "fr": "Cémenté selon ISO 2702",
+    "zh": "按 ISO 2702 渗碳淬火"
+  },
+  "Case depth, surface and core hardness recorded per lot, with drive and failure torque tests": {
+    "de": "Einsatzhärtetiefe, Oberflächen- und Kernhärte je Los aufgezeichnet, mit Eindreh- und Bruchdrehmomentprüfung",
+    "es": "Profundidad de capa y durezas superficial y de núcleo registradas por lote, con ensayos de par de atornillado y de rotura",
+    "it": "Profondità di cementazione e durezze superficiale e a cuore registrate per lotto, con prove di coppia di avvitamento e di rottura",
+    "fr": "Profondeur de cémentation et duretés de surface et à cœur enregistrées par lot, avec essais de couple de vissage et de rupture",
+    "zh": "每批记录渗层深度、表面及心部硬度，并进行旋入扭矩与破坏扭矩试验"
+  },
+  "Drive feature": {
+    "de": "Antriebsform",
+    "es": "Accionamiento",
+    "it": "Impronta",
+    "fr": "Empreinte",
+    "zh": "驱动槽型"
+  },
+  "Hexalobular drive to ISO 10664": {
+    "de": "Innensechsrund nach ISO 10664",
+    "es": "Hexalobular según ISO 10664",
+    "it": "Esalobata secondo ISO 10664",
+    "fr": "Six-lobes selon ISO 10664",
+    "zh": "按 ISO 10664 内梅花槽"
+  },
+  "Pin-in or proprietary security drive gauged to a controlled tool reference": {
+    "de": "Sicherheitsantrieb mit Zapfen oder herstellerspezifisch, geprüft gegen eine gelenkte Werkzeugreferenz",
+    "es": "Accionamiento de seguridad con pivote o propio, verificado con una referencia de herramienta controlada",
+    "it": "Impronta di sicurezza con perno o proprietaria, verificata con un riferimento utensile controllato",
+    "fr": "Empreinte de sécurité à téton ou propriétaire, contrôlée avec une référence d’outil maîtrisée",
+    "zh": "带中心柱或专用防盗槽型，按受控工具基准检验"
+  },
+  "Thread profile": {
+    "de": "Gewindeprofil",
+    "es": "Perfil de rosca",
+    "it": "Profilo del filetto",
+    "fr": "Profil du filetage",
+    "zh": "螺纹牙型"
+  },
+  "ISO metric fine pitch, 6g": {
+    "de": "Metrisches ISO-Feingewinde, 6g",
+    "es": "Rosca métrica ISO de paso fino, 6g",
+    "it": "Filettatura metrica ISO a passo fine, 6g",
+    "fr": "Filetage métrique ISO à pas fin, 6g",
+    "zh": "ISO 公制细牙，6g"
+  },
+  "Special pitch or profile, with thread gauges made to the drawing": {
+    "de": "Sondersteigung oder Sonderprofil mit zeichnungsgerecht gefertigten Gewindelehren",
+    "es": "Paso o perfil especial, con calibres de rosca fabricados según plano",
+    "it": "Passo o profilo speciale, con calibri di filettatura realizzati a disegno",
+    "fr": "Pas ou profil spécial, avec calibres de filetage fabriqués selon le plan",
+    "zh": "特殊螺距或牙型，按图纸制作螺纹量规"
+  },
+  "Sealing face": {
+    "de": "Dichtfläche",
+    "es": "Superficie de estanqueidad",
+    "it": "Superficie di tenuta",
+    "fr": "Face d’étanchéité",
+    "zh": "密封面"
+  },
+  "Ra 3.2 µm": {
+    "de": "Ra 3.2 µm",
+    "es": "Ra 3.2 µm",
+    "it": "Ra 3.2 µm",
+    "fr": "Ra 3.2 µm",
+    "zh": "Ra 3.2 µm"
+  },
+  "Ra 0.8 µm or finer, flatness 0.02 mm, leak or pressure tested": {
+    "de": "Ra 0.8 µm oder feiner, Ebenheit 0.02 mm, dichtheits- oder druckgeprüft",
+    "es": "Ra 0.8 µm o más fino, planitud 0.02 mm, ensayo de fugas o de presión",
+    "it": "Ra 0.8 µm o inferiore, planarità 0.02 mm, prova di tenuta o di pressione",
+    "fr": "Ra 0.8 µm ou plus fin, planéité 0.02 mm, essai d’étanchéité ou de pression",
+    "zh": "Ra 0.8 µm 或更细，平面度 0.02 mm，并做泄漏或压力试验"
+  },
+  "Load marking and verification": {
+    "de": "Tragfähigkeitskennzeichnung und Nachweis",
+    "es": "Marcado de carga y verificación",
+    "it": "Marcatura del carico e verifica",
+    "fr": "Marquage de charge et vérification",
+    "zh": "载荷标识与验证"
+  },
+  "Working load limit marked to DIN 580": {
+    "de": "Tragfähigkeit nach DIN 580 gekennzeichnet",
+    "es": "Carga de trabajo marcada según DIN 580",
+    "it": "Carico di lavoro marcato secondo DIN 580",
+    "fr": "Charge maximale d’utilisation marquée selon DIN 580",
+    "zh": "按 DIN 580 标示额定载荷"
+  },
+  "Proof load test and traceable marking for every lot": {
+    "de": "Prüflastversuch und rückverfolgbare Kennzeichnung für jedes Los",
+    "es": "Ensayo de carga de prueba y marcado trazable en cada lote",
+    "it": "Prova di carico e marcatura tracciabile per ogni lotto",
+    "fr": "Essai de charge d’épreuve et marquage traçable pour chaque lot",
+    "zh": "每批进行验证载荷试验并做可追溯标识"
+  },
+  "Captive retention": {
+    "de": "Verliersicherung",
+    "es": "Retención imperdible",
+    "it": "Ritenzione imperdibile",
+    "fr": "Retenue imperdable",
+    "zh": "防脱保持"
+  },
+  "Screw retained by an undercut or reduced shank": {
+    "de": "Schraube durch Freistich oder Taillenschaft gehalten",
+    "es": "Tornillo retenido por una garganta o un vástago reducido",
+    "it": "Vite trattenuta da una gola o da un gambo ridotto",
+    "fr": "Vis retenue par une gorge ou une tige réduite",
+    "zh": "通过退刀槽或细杆实现防脱"
+  },
+  "Specified retention force verified for every lot": {
+    "de": "Festgelegte Haltekraft, für jedes Los nachgewiesen",
+    "es": "Fuerza de retención especificada, verificada en cada lote",
+    "it": "Forza di ritenzione specificata, verificata per ogni lotto",
+    "fr": "Force de retenue spécifiée, vérifiée pour chaque lot",
+    "zh": "规定保持力，并每批验证"
+  },
+  "ISO 965-1, ISO 1502": {
+    "de": "ISO 965-1, ISO 1502",
+    "es": "ISO 965-1, ISO 1502",
+    "it": "ISO 965-1, ISO 1502",
+    "fr": "ISO 965-1, ISO 1502",
+    "zh": "ISO 965-1, ISO 1502"
+  },
+  "ISO 898-1": {
+    "de": "ISO 898-1",
+    "es": "ISO 898-1",
+    "it": "ISO 898-1",
+    "fr": "ISO 898-1",
+    "zh": "ISO 898-1"
+  },
+  "ISO 3506-1": {
+    "de": "ISO 3506-1",
+    "es": "ISO 3506-1",
+    "it": "ISO 3506-1",
+    "fr": "ISO 3506-1",
+    "zh": "ISO 3506-1"
+  },
+  "ISO 4042, 10683, 9227": {
+    "de": "ISO 4042, 10683, 9227",
+    "es": "ISO 4042, 10683, 9227",
+    "it": "ISO 4042, 10683, 9227",
+    "fr": "ISO 4042, 10683, 9227",
+    "zh": "ISO 4042, 10683, 9227"
+  },
+  "ISO 4042": {
+    "de": "ISO 4042",
+    "es": "ISO 4042",
+    "it": "ISO 4042",
+    "fr": "ISO 4042",
+    "zh": "ISO 4042"
+  },
+  "ISO 2859-1": {
+    "de": "ISO 2859-1",
+    "es": "ISO 2859-1",
+    "it": "ISO 2859-1",
+    "fr": "ISO 2859-1",
+    "zh": "ISO 2859-1"
+  },
+  "ISO 16232, VDA 19.1": {
+    "de": "ISO 16232, VDA 19.1",
+    "es": "ISO 16232, VDA 19.1",
+    "it": "ISO 16232, VDA 19.1",
+    "fr": "ISO 16232, VDA 19.1",
+    "zh": "ISO 16232, VDA 19.1"
+  },
+  "AIAG PPAP, EN 10204": {
+    "de": "AIAG PPAP, EN 10204",
+    "es": "AIAG PPAP, EN 10204",
+    "it": "AIAG PPAP, EN 10204",
+    "fr": "AIAG PPAP, EN 10204",
+    "zh": "AIAG PPAP, EN 10204"
+  },
+  "ISO 7379, ISO 286-2": {
+    "de": "ISO 7379, ISO 286-2",
+    "es": "ISO 7379, ISO 286-2",
+    "it": "ISO 7379, ISO 286-2",
+    "fr": "ISO 7379, ISO 286-2",
+    "zh": "ISO 7379, ISO 286-2"
+  },
+  "ISO 21920-2": {
+    "de": "ISO 21920-2",
+    "es": "ISO 21920-2",
+    "it": "ISO 21920-2",
+    "fr": "ISO 21920-2",
+    "zh": "ISO 21920-2"
+  },
+  "ISO 1101": {
+    "de": "ISO 1101",
+    "es": "ISO 1101",
+    "it": "ISO 1101",
+    "fr": "ISO 1101",
+    "zh": "ISO 1101"
+  },
+  "ISO 898-5": {
+    "de": "ISO 898-5",
+    "es": "ISO 898-5",
+    "it": "ISO 898-5",
+    "fr": "ISO 898-5",
+    "zh": "ISO 898-5"
+  },
+  "ISO 2702": {
+    "de": "ISO 2702",
+    "es": "ISO 2702",
+    "it": "ISO 2702",
+    "fr": "ISO 2702",
+    "zh": "ISO 2702"
+  },
+  "ISO 10664": {
+    "de": "ISO 10664",
+    "es": "ISO 10664",
+    "it": "ISO 10664",
+    "fr": "ISO 10664",
+    "zh": "ISO 10664"
+  },
+  "ISO 261, ISO 965-1": {
+    "de": "ISO 261, ISO 965-1",
+    "es": "ISO 261, ISO 965-1",
+    "it": "ISO 261, ISO 965-1",
+    "fr": "ISO 261, ISO 965-1",
+    "zh": "ISO 261, ISO 965-1"
+  },
+  "ISO 21920-2, ISO 1101": {
+    "de": "ISO 21920-2, ISO 1101",
+    "es": "ISO 21920-2, ISO 1101",
+    "it": "ISO 21920-2, ISO 1101",
+    "fr": "ISO 21920-2, ISO 1101",
+    "zh": "ISO 21920-2, ISO 1101"
+  },
+  "DIN 580": {
+    "de": "DIN 580",
+    "es": "DIN 580",
+    "it": "DIN 580",
+    "fr": "DIN 580",
+    "zh": "DIN 580"
+  },
+  "—": {
+    "de": "—",
+    "es": "—",
+    "it": "—",
+    "fr": "—",
+    "zh": "—"
+  }
+}

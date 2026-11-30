@@ -319,7 +319,7 @@ Leeres Prüfblatt herunterladen (Englisch) Prüfplanbeispiel herunterladen (Engl
 
 ### Technische Ressourcen für kundenspezifische Metallschrauben
 Source: https://zufek.net/de/resources/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T16:02:53.992Z
 
 DAS WISSENSZENTRUM
 
@@ -327,7 +327,7 @@ DAS WISSENSZENTRUM
 
 Praktische Lektüre für Ingenieure und Beschaffungsteams, die nicht standardmäßige Schraubenanforderungen vorbereiten.
 
-#### Eine klarere Angebotsanfrage. Eine nützlichere Antwort.
+#### Checkliste für Anfragen zu Sonderschrauben. Für ein Angebot, mit dem Sie arbeiten können.
 
 Gehen Sie vor dem Absenden die untenstehende Checkliste durch. Sollte ein Detail noch nicht bekannt sein, sagen Sie uns, was noch geklärt werden muss.
 
@@ -335,7 +335,7 @@ Gehen Sie vor dem Absenden die untenstehende Checkliste durch. Sollte ein Detail
 
 Eine Schritt-für-Schritt-Zeichnungsüberprüfung für kundenspezifische Schraubenanfragen: kontrollierte Definition, Passschnittstellen, kritische Merkmale, Endzustand und Freigabenachweise.
 
-#### Güteklasse, Zustand und Gelenk. Treffen Sie gemeinsam die Wahl.
+#### Werkstoff- und Festigkeitsauswahl für Schrauben. Güte, Zustand und Verbindung gemeinsam betrachten.
 
 Ein Materialname ist der Anfang einer Spezifikation. Ob es geeignet ist, hängt von den erforderlichen Endeigenschaften, der Umgebung und der Montage ab.
 
@@ -905,7 +905,7 @@ Diese Leitfäden unterstützen Spezifikationsdiskussionen. Anwendungsspezifische
 
 ### Über uns — Sonderschrauben seit 2005
 Source: https://zufek.net/de/about/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:57:42.020Z
 
 DONGGUAN ZUFEK PRECISION CO., LTD.
 
@@ -1392,7 +1392,7 @@ Produktionsrouten und -abläufe ↗ Materialfamilien und Ausführungen ↗ Anlei
 
 ### Kundenspezifische Schrauben anhand Ihrer Konstruktionszeichnung – Werkzeuge und Muster
 Source: https://zufek.net/de/products/custom-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 ENTWICKELT RUND UM IHRE technische Zeichnung
 
@@ -1540,9 +1540,47 @@ Stellen Sie die technische Zeichnung, das Material, die Ausführung und die gepl
 
 Die Anfertigung der Muster einschließlich Werkzeugbau dauert üblicherweise etwa 10–15 Tage. Der Termin wird nach Zeichnungsprüfung und Abstimmung der Musterspezifikation bestätigt. Materialverfügbarkeit, Sonderbehandlungen und Prüfanforderungen können den Termin beeinflussen. Der Beginn der vereinbarten Frist ist im Angebot festzuhalten. Musterfreigabe und Liefertermin der Serienfertigung sind getrennte Meilensteine.
 
+#### Referenzwerte für Spezifikationen
+
+Typische und anspruchsvolle Anforderungen, die Zeichnungen für diese Teileart häufig festlegen, mit der maßgeblichen Norm. Es handelt sich um Branchenreferenzwerte, nicht um eine zugesicherte Fähigkeit von ZUFEK: Die für Ihr Teil erreichbaren Werte werden in der Zeichnungsprüfung bestätigt und im Angebot angegeben.
+
+Parameter Typische Anforderung Anspruchsvolle Anforderung (Beispiel) Referenz
+
+Toleranz Außengewinde 6g 4h oder 5h4h, wenn Passung oder Sicherung kritisch ist, geprüft mit Gut-/Ausschuss-Gewinderinglehren ISO 965-1, ISO 1502
+
+Festigkeitsklasse, C- und legierter Stahl 8.8 10.9 oder 12.9, mit Prüfung der Oberflächen- und Kernhärte ISO 898-1
+
+Festigkeitsklasse, nichtrostender Stahl A2-70 A4-80 ISO 3506-1
+
+Korrosionsschutz Galvanisch verzinkt mit Passivierung Zinklamelle, z. B. 720 h neutraler Salzsprühnebel ohne Rotrost ISO 4042, 10683, 9227
+
+Beherrschung der Wasserstoffversprödung Risikobewertung für galvanisch beschichtete Teile Tempern nach dem Beschichten bei Teilen ab 320 HV (Klasse 10.9 und höher) ISO 4042
+
+Maßprüfung Stichprobenplan für kritische Merkmale 100% CCD-Sortierung der vereinbarten kritischen Merkmale mit Messaufzeichnungen ISO 2859-1
+
+Technische Sauberkeit Keine sichtbaren Ölrückstände oder Späne Partikelgrenzwerte nach Größenklassen, Extraktion und Analyse nach ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Freigabedokumente Maßbericht und Werkstoffzeugnis PPAP-Vorlage Stufe 3 mit Zeugnis EN 10204 3.1 AIAG PPAP, EN 10204
+
+#### Einkauf bei ZUFEK
+
+Praktische Bedingungen für ein Angebot über Sonderschrauben. Im Angebot genannte Punkte haben Vorrang vor dieser Übersicht.
+
+Seit 2005
+
+Dalang, Dongguan, China
+
+Kaltumformung, CNC- und Langdrehen
+
+CCD-Bildverarbeitungsprüfung
+
+Projekte in der Bauteil-Lieferkette für Fahrzeuganwendungen
+
+Muster Werkzeug und Muster dauern nach Zeichnungsprüfung und Angebotsbestätigung etwa 10–15 Tage. Wiederholaufträge Die Lieferzeit für Folgeaufträge wird je Teil und Menge angeboten. Die Monatskapazität beträgt über das gesamte Produktspektrum etwa mehrere Millionen Teile. Mindestbestellmenge Hängt vom Fertigungsweg ab: Kaltgeformte Teile erfordern meist größere Lose als gedrehte Teile. Die Menge wird im Angebot bestätigt. Benötigte Unterlagen 2D-Zeichnung (PDF) und 3D-Modell (STEP), Werkstoff und Oberfläche, Muster- und Jahresmenge sowie die kritischen Merkmale, die Sie prüfen werden. Dokumente Nennen Sie die benötigten Dokumente, etwa einen Maßbericht oder ein Werkstoffzeugnis EN 10204 3.1, damit sie im Angebot berücksichtigt werden. Lieferbedingungen Nennen Sie Ihre bevorzugten Incoterms und den Bestimmungsort; das Angebot nennt die vereinbarten Bedingungen.
+
 ### Schulterschrauben nach Zeichnung
 Source: https://zufek.net/de/products/shoulder-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 GÄNGIGE SONDERSCHRAUBEN
 
@@ -1672,6 +1710,34 @@ Geometriereferenz DIN 610 aus Wikimedia Commons. ARFISA Representaciones, SCP ·
 
 Zeichnung und Musterprüfung Qualitätsplanung Erstellen eines maßgeschneiderten Inspektions- und Abnahmeplans für Verbindungselemente
 
+#### Referenzwerte für Spezifikationen
+
+Typische und anspruchsvolle Anforderungen, die Zeichnungen für diese Teileart häufig festlegen, mit der maßgeblichen Norm. Es handelt sich um Branchenreferenzwerte, nicht um eine zugesicherte Fähigkeit von ZUFEK: Die für Ihr Teil erreichbaren Werte werden in der Zeichnungsprüfung bestätigt und im Angebot angegeben.
+
+Parameter Typische Anforderung Anspruchsvolle Anforderung (Beispiel) Referenz
+
+Toleranz Schulterdurchmesser f9 h8, h7 oder g6 bei geschliffener Schulter ISO 7379, ISO 286-2
+
+Oberflächenrauheit der Schulter Ra 1.6–3.2 µm (gedreht) Ra 0.4–0.8 µm (geschliffen) ISO 21920-2
+
+Koaxialität Schulter zu Gewinde Ø0.1 mm Ø0.02–0.05 mm ISO 1101
+
+Toleranz Außengewinde 6g 4h oder 5h4h, wenn Passung oder Sicherung kritisch ist, geprüft mit Gut-/Ausschuss-Gewinderinglehren ISO 965-1, ISO 1502
+
+Festigkeitsklasse, C- und legierter Stahl 8.8 10.9 oder 12.9, mit Prüfung der Oberflächen- und Kernhärte ISO 898-1
+
+Festigkeitsklasse, nichtrostender Stahl A2-70 A4-80 ISO 3506-1
+
+Korrosionsschutz Galvanisch verzinkt mit Passivierung Zinklamelle, z. B. 720 h neutraler Salzsprühnebel ohne Rotrost ISO 4042, 10683, 9227
+
+Beherrschung der Wasserstoffversprödung Risikobewertung für galvanisch beschichtete Teile Tempern nach dem Beschichten bei Teilen ab 320 HV (Klasse 10.9 und höher) ISO 4042
+
+Maßprüfung Stichprobenplan für kritische Merkmale 100% CCD-Sortierung der vereinbarten kritischen Merkmale mit Messaufzeichnungen ISO 2859-1
+
+Technische Sauberkeit Keine sichtbaren Ölrückstände oder Späne Partikelgrenzwerte nach Größenklassen, Extraktion und Analyse nach ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Freigabedokumente Maßbericht und Werkstoffzeugnis PPAP-Vorlage Stufe 3 mit Zeugnis EN 10204 3.1 AIAG PPAP, EN 10204
+
 #### Normbezüge
 
 Sonderteile dieser Familie werden häufig von den folgenden Normen abgeleitet. Sie dienen als gemeinsamer Ausgangspunkt; die freigegebene Zeichnung legt fest, ob und wo das Teil einer Norm folgt.
@@ -1681,6 +1747,22 @@ Norm Inhalt
 ISO 7379 Innensechskant-Passschulterschrauben: ein üblicher Ausgangspunkt für Kopf-, Antriebs- und Schulterproportionen.
 
 Festigkeitsklassen: ISO 898-1 für C- und legierten Stahl, ISO 3506-1 für nichtrostenden Stahl. Beschichtungen werden häufig nach ISO 4042 (galvanisch) oder ISO 10683 (Zinklamelle) spezifiziert.
+
+#### Einkauf bei ZUFEK
+
+Praktische Bedingungen für ein Angebot über Sonderschrauben. Im Angebot genannte Punkte haben Vorrang vor dieser Übersicht.
+
+Seit 2005
+
+Dalang, Dongguan, China
+
+Kaltumformung, CNC- und Langdrehen
+
+CCD-Bildverarbeitungsprüfung
+
+Projekte in der Bauteil-Lieferkette für Fahrzeuganwendungen
+
+Muster Werkzeug und Muster dauern nach Zeichnungsprüfung und Angebotsbestätigung etwa 10–15 Tage. Wiederholaufträge Die Lieferzeit für Folgeaufträge wird je Teil und Menge angeboten. Die Monatskapazität beträgt über das gesamte Produktspektrum etwa mehrere Millionen Teile. Mindestbestellmenge Hängt vom Fertigungsweg ab: Kaltgeformte Teile erfordern meist größere Lose als gedrehte Teile. Die Menge wird im Angebot bestätigt. Benötigte Unterlagen 2D-Zeichnung (PDF) und 3D-Modell (STEP), Werkstoff und Oberfläche, Muster- und Jahresmenge sowie die kritischen Merkmale, die Sie prüfen werden. Dokumente Nennen Sie die benötigten Dokumente, etwa einen Maßbericht oder ein Werkstoffzeugnis EN 10204 3.1, damit sie im Angebot berücksichtigt werden. Lieferbedingungen Nennen Sie Ihre bevorzugten Incoterms und den Bestimmungsort; das Angebot nennt die vereinbarten Bedingungen.
 
 VERBUNDENE SPEZIFIKATIONSTHEMEN
 
@@ -1728,7 +1810,7 @@ Prüfen Sie die gesamte axiale Maßkette einschließlich Scheiben und Sitzfläch
 
 ### Unverlierbare Schrauben zur Konstruktionszeichnung
 Source: https://zufek.net/de/products/captive-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 FÜR DIE AUFBEWAHRUNG ENTWICKELT
 
@@ -1820,6 +1902,46 @@ Stellen Sie die technische Zeichnung, das Material, die Ausführung und die gepl
 
 Die Anfertigung der Muster einschließlich Werkzeugbau dauert üblicherweise etwa 10–15 Tage. Der Termin wird nach Zeichnungsprüfung und Abstimmung der Musterspezifikation bestätigt. Materialverfügbarkeit, Sonderbehandlungen und Prüfanforderungen können den Termin beeinflussen. Der Beginn der vereinbarten Frist ist im Angebot festzuhalten. Musterfreigabe und Liefertermin der Serienfertigung sind getrennte Meilensteine.
 
+#### Referenzwerte für Spezifikationen
+
+Typische und anspruchsvolle Anforderungen, die Zeichnungen für diese Teileart häufig festlegen, mit der maßgeblichen Norm. Es handelt sich um Branchenreferenzwerte, nicht um eine zugesicherte Fähigkeit von ZUFEK: Die für Ihr Teil erreichbaren Werte werden in der Zeichnungsprüfung bestätigt und im Angebot angegeben.
+
+Parameter Typische Anforderung Anspruchsvolle Anforderung (Beispiel) Referenz
+
+Verliersicherung Schraube durch Freistich oder Taillenschaft gehalten Festgelegte Haltekraft, für jedes Los nachgewiesen —
+
+Toleranz Außengewinde 6g 4h oder 5h4h, wenn Passung oder Sicherung kritisch ist, geprüft mit Gut-/Ausschuss-Gewinderinglehren ISO 965-1, ISO 1502
+
+Festigkeitsklasse, C- und legierter Stahl 8.8 10.9 oder 12.9, mit Prüfung der Oberflächen- und Kernhärte ISO 898-1
+
+Festigkeitsklasse, nichtrostender Stahl A2-70 A4-80 ISO 3506-1
+
+Korrosionsschutz Galvanisch verzinkt mit Passivierung Zinklamelle, z. B. 720 h neutraler Salzsprühnebel ohne Rotrost ISO 4042, 10683, 9227
+
+Beherrschung der Wasserstoffversprödung Risikobewertung für galvanisch beschichtete Teile Tempern nach dem Beschichten bei Teilen ab 320 HV (Klasse 10.9 und höher) ISO 4042
+
+Maßprüfung Stichprobenplan für kritische Merkmale 100% CCD-Sortierung der vereinbarten kritischen Merkmale mit Messaufzeichnungen ISO 2859-1
+
+Technische Sauberkeit Keine sichtbaren Ölrückstände oder Späne Partikelgrenzwerte nach Größenklassen, Extraktion und Analyse nach ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Freigabedokumente Maßbericht und Werkstoffzeugnis PPAP-Vorlage Stufe 3 mit Zeugnis EN 10204 3.1 AIAG PPAP, EN 10204
+
+#### Einkauf bei ZUFEK
+
+Praktische Bedingungen für ein Angebot über Sonderschrauben. Im Angebot genannte Punkte haben Vorrang vor dieser Übersicht.
+
+Seit 2005
+
+Dalang, Dongguan, China
+
+Kaltumformung, CNC- und Langdrehen
+
+CCD-Bildverarbeitungsprüfung
+
+Projekte in der Bauteil-Lieferkette für Fahrzeuganwendungen
+
+Muster Werkzeug und Muster dauern nach Zeichnungsprüfung und Angebotsbestätigung etwa 10–15 Tage. Wiederholaufträge Die Lieferzeit für Folgeaufträge wird je Teil und Menge angeboten. Die Monatskapazität beträgt über das gesamte Produktspektrum etwa mehrere Millionen Teile. Mindestbestellmenge Hängt vom Fertigungsweg ab: Kaltgeformte Teile erfordern meist größere Lose als gedrehte Teile. Die Menge wird im Angebot bestätigt. Benötigte Unterlagen 2D-Zeichnung (PDF) und 3D-Modell (STEP), Werkstoff und Oberfläche, Muster- und Jahresmenge sowie die kritischen Merkmale, die Sie prüfen werden. Dokumente Nennen Sie die benötigten Dokumente, etwa einen Maßbericht oder ein Werkstoffzeugnis EN 10204 3.1, damit sie im Angebot berücksichtigt werden. Lieferbedingungen Nennen Sie Ihre bevorzugten Incoterms und den Bestimmungsort; das Angebot nennt die vereinbarten Bedingungen.
+
 VERBUNDENE SPEZIFIKATIONSTHEMEN
 
 #### Verbinden Sie das Teil mit seinen Anforderungen.
@@ -1834,7 +1956,7 @@ Spezialantriebs- und Spezialkopf-Befestigungselemente für Zugangsklappen, Schut
 
 ### Sonderkopfschrauben nach technischer Zeichnung
 Source: https://zufek.net/de/products/special-head-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 ANWENDUNGSSPEZIFISCHE GEOMETRIE
 
@@ -1920,6 +2042,44 @@ Stellen Sie die technische Zeichnung, das Material, die Ausführung und die gepl
 
 Die Anfertigung der Muster einschließlich Werkzeugbau dauert üblicherweise etwa 10–15 Tage. Der Termin wird nach Zeichnungsprüfung und Abstimmung der Musterspezifikation bestätigt. Materialverfügbarkeit, Sonderbehandlungen und Prüfanforderungen können den Termin beeinflussen. Der Beginn der vereinbarten Frist ist im Angebot festzuhalten. Musterfreigabe und Liefertermin der Serienfertigung sind getrennte Meilensteine.
 
+#### Referenzwerte für Spezifikationen
+
+Typische und anspruchsvolle Anforderungen, die Zeichnungen für diese Teileart häufig festlegen, mit der maßgeblichen Norm. Es handelt sich um Branchenreferenzwerte, nicht um eine zugesicherte Fähigkeit von ZUFEK: Die für Ihr Teil erreichbaren Werte werden in der Zeichnungsprüfung bestätigt und im Angebot angegeben.
+
+Parameter Typische Anforderung Anspruchsvolle Anforderung (Beispiel) Referenz
+
+Toleranz Außengewinde 6g 4h oder 5h4h, wenn Passung oder Sicherung kritisch ist, geprüft mit Gut-/Ausschuss-Gewinderinglehren ISO 965-1, ISO 1502
+
+Festigkeitsklasse, C- und legierter Stahl 8.8 10.9 oder 12.9, mit Prüfung der Oberflächen- und Kernhärte ISO 898-1
+
+Festigkeitsklasse, nichtrostender Stahl A2-70 A4-80 ISO 3506-1
+
+Korrosionsschutz Galvanisch verzinkt mit Passivierung Zinklamelle, z. B. 720 h neutraler Salzsprühnebel ohne Rotrost ISO 4042, 10683, 9227
+
+Beherrschung der Wasserstoffversprödung Risikobewertung für galvanisch beschichtete Teile Tempern nach dem Beschichten bei Teilen ab 320 HV (Klasse 10.9 und höher) ISO 4042
+
+Maßprüfung Stichprobenplan für kritische Merkmale 100% CCD-Sortierung der vereinbarten kritischen Merkmale mit Messaufzeichnungen ISO 2859-1
+
+Technische Sauberkeit Keine sichtbaren Ölrückstände oder Späne Partikelgrenzwerte nach Größenklassen, Extraktion und Analyse nach ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Freigabedokumente Maßbericht und Werkstoffzeugnis PPAP-Vorlage Stufe 3 mit Zeugnis EN 10204 3.1 AIAG PPAP, EN 10204
+
+#### Einkauf bei ZUFEK
+
+Praktische Bedingungen für ein Angebot über Sonderschrauben. Im Angebot genannte Punkte haben Vorrang vor dieser Übersicht.
+
+Seit 2005
+
+Dalang, Dongguan, China
+
+Kaltumformung, CNC- und Langdrehen
+
+CCD-Bildverarbeitungsprüfung
+
+Projekte in der Bauteil-Lieferkette für Fahrzeuganwendungen
+
+Muster Werkzeug und Muster dauern nach Zeichnungsprüfung und Angebotsbestätigung etwa 10–15 Tage. Wiederholaufträge Die Lieferzeit für Folgeaufträge wird je Teil und Menge angeboten. Die Monatskapazität beträgt über das gesamte Produktspektrum etwa mehrere Millionen Teile. Mindestbestellmenge Hängt vom Fertigungsweg ab: Kaltgeformte Teile erfordern meist größere Lose als gedrehte Teile. Die Menge wird im Angebot bestätigt. Benötigte Unterlagen 2D-Zeichnung (PDF) und 3D-Modell (STEP), Werkstoff und Oberfläche, Muster- und Jahresmenge sowie die kritischen Merkmale, die Sie prüfen werden. Dokumente Nennen Sie die benötigten Dokumente, etwa einen Maßbericht oder ein Werkstoffzeugnis EN 10204 3.1, damit sie im Angebot berücksichtigt werden. Lieferbedingungen Nennen Sie Ihre bevorzugten Incoterms und den Bestimmungsort; das Angebot nennt die vereinbarten Bedingungen.
+
 VERBUNDENE SPEZIFIKATIONSTHEMEN
 
 #### Verbinden Sie das Teil mit seinen Anforderungen.
@@ -1956,9 +2116,9 @@ BEWERBUNGSVORAUSSETZUNGEN
 
 Spezialantriebs- und Spezialkopf-Befestigungselemente für Zugangsklappen, Schutzgehäuse und wartungsfähige Sicherheitsausrüstung.
 
-### Gängige Sonderschrauben
+### Sonder-Schulterschrauben, Sicherheitsschrauben und Gewindestifte
 Source: https://zufek.net/de/products/core-custom-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 PRODUKTFAMILIENKOLLEKTION
 
@@ -2034,9 +2194,47 @@ Funktion am Gegenstück prüfen.
 
 Anfrage vorbereiten Qualitätsplanung
 
+#### Referenzwerte für Spezifikationen
+
+Typische und anspruchsvolle Anforderungen, die Zeichnungen für diese Teileart häufig festlegen, mit der maßgeblichen Norm. Es handelt sich um Branchenreferenzwerte, nicht um eine zugesicherte Fähigkeit von ZUFEK: Die für Ihr Teil erreichbaren Werte werden in der Zeichnungsprüfung bestätigt und im Angebot angegeben.
+
+Parameter Typische Anforderung Anspruchsvolle Anforderung (Beispiel) Referenz
+
+Toleranz Außengewinde 6g 4h oder 5h4h, wenn Passung oder Sicherung kritisch ist, geprüft mit Gut-/Ausschuss-Gewinderinglehren ISO 965-1, ISO 1502
+
+Festigkeitsklasse, C- und legierter Stahl 8.8 10.9 oder 12.9, mit Prüfung der Oberflächen- und Kernhärte ISO 898-1
+
+Festigkeitsklasse, nichtrostender Stahl A2-70 A4-80 ISO 3506-1
+
+Korrosionsschutz Galvanisch verzinkt mit Passivierung Zinklamelle, z. B. 720 h neutraler Salzsprühnebel ohne Rotrost ISO 4042, 10683, 9227
+
+Beherrschung der Wasserstoffversprödung Risikobewertung für galvanisch beschichtete Teile Tempern nach dem Beschichten bei Teilen ab 320 HV (Klasse 10.9 und höher) ISO 4042
+
+Maßprüfung Stichprobenplan für kritische Merkmale 100% CCD-Sortierung der vereinbarten kritischen Merkmale mit Messaufzeichnungen ISO 2859-1
+
+Technische Sauberkeit Keine sichtbaren Ölrückstände oder Späne Partikelgrenzwerte nach Größenklassen, Extraktion und Analyse nach ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Freigabedokumente Maßbericht und Werkstoffzeugnis PPAP-Vorlage Stufe 3 mit Zeugnis EN 10204 3.1 AIAG PPAP, EN 10204
+
+#### Einkauf bei ZUFEK
+
+Praktische Bedingungen für ein Angebot über Sonderschrauben. Im Angebot genannte Punkte haben Vorrang vor dieser Übersicht.
+
+Seit 2005
+
+Dalang, Dongguan, China
+
+Kaltumformung, CNC- und Langdrehen
+
+CCD-Bildverarbeitungsprüfung
+
+Projekte in der Bauteil-Lieferkette für Fahrzeuganwendungen
+
+Muster Werkzeug und Muster dauern nach Zeichnungsprüfung und Angebotsbestätigung etwa 10–15 Tage. Wiederholaufträge Die Lieferzeit für Folgeaufträge wird je Teil und Menge angeboten. Die Monatskapazität beträgt über das gesamte Produktspektrum etwa mehrere Millionen Teile. Mindestbestellmenge Hängt vom Fertigungsweg ab: Kaltgeformte Teile erfordern meist größere Lose als gedrehte Teile. Die Menge wird im Angebot bestätigt. Benötigte Unterlagen 2D-Zeichnung (PDF) und 3D-Modell (STEP), Werkstoff und Oberfläche, Muster- und Jahresmenge sowie die kritischen Merkmale, die Sie prüfen werden. Dokumente Nennen Sie die benötigten Dokumente, etwa einen Maßbericht oder ein Werkstoffzeugnis EN 10204 3.1, damit sie im Angebot berücksichtigt werden. Lieferbedingungen Nennen Sie Ihre bevorzugten Incoterms und den Bestimmungsort; das Angebot nennt die vereinbarten Bedingungen.
+
 ### Spezialköpfe und Funktionsbolzen
 Source: https://zufek.net/de/products/special-head-bolts/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 PRODUKTFAMILIENKOLLEKTION
 
@@ -2124,9 +2322,47 @@ Sitz und Drehung beim Anziehen prüfen.
 
 Anfrage vorbereiten Qualitätsplanung
 
-### Spezialgewinde und -schäfte
+#### Referenzwerte für Spezifikationen
+
+Typische und anspruchsvolle Anforderungen, die Zeichnungen für diese Teileart häufig festlegen, mit der maßgeblichen Norm. Es handelt sich um Branchenreferenzwerte, nicht um eine zugesicherte Fähigkeit von ZUFEK: Die für Ihr Teil erreichbaren Werte werden in der Zeichnungsprüfung bestätigt und im Angebot angegeben.
+
+Parameter Typische Anforderung Anspruchsvolle Anforderung (Beispiel) Referenz
+
+Toleranz Außengewinde 6g 4h oder 5h4h, wenn Passung oder Sicherung kritisch ist, geprüft mit Gut-/Ausschuss-Gewinderinglehren ISO 965-1, ISO 1502
+
+Festigkeitsklasse, C- und legierter Stahl 8.8 10.9 oder 12.9, mit Prüfung der Oberflächen- und Kernhärte ISO 898-1
+
+Festigkeitsklasse, nichtrostender Stahl A2-70 A4-80 ISO 3506-1
+
+Korrosionsschutz Galvanisch verzinkt mit Passivierung Zinklamelle, z. B. 720 h neutraler Salzsprühnebel ohne Rotrost ISO 4042, 10683, 9227
+
+Beherrschung der Wasserstoffversprödung Risikobewertung für galvanisch beschichtete Teile Tempern nach dem Beschichten bei Teilen ab 320 HV (Klasse 10.9 und höher) ISO 4042
+
+Maßprüfung Stichprobenplan für kritische Merkmale 100% CCD-Sortierung der vereinbarten kritischen Merkmale mit Messaufzeichnungen ISO 2859-1
+
+Technische Sauberkeit Keine sichtbaren Ölrückstände oder Späne Partikelgrenzwerte nach Größenklassen, Extraktion und Analyse nach ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Freigabedokumente Maßbericht und Werkstoffzeugnis PPAP-Vorlage Stufe 3 mit Zeugnis EN 10204 3.1 AIAG PPAP, EN 10204
+
+#### Einkauf bei ZUFEK
+
+Praktische Bedingungen für ein Angebot über Sonderschrauben. Im Angebot genannte Punkte haben Vorrang vor dieser Übersicht.
+
+Seit 2005
+
+Dalang, Dongguan, China
+
+Kaltumformung, CNC- und Langdrehen
+
+CCD-Bildverarbeitungsprüfung
+
+Projekte in der Bauteil-Lieferkette für Fahrzeuganwendungen
+
+Muster Werkzeug und Muster dauern nach Zeichnungsprüfung und Angebotsbestätigung etwa 10–15 Tage. Wiederholaufträge Die Lieferzeit für Folgeaufträge wird je Teil und Menge angeboten. Die Monatskapazität beträgt über das gesamte Produktspektrum etwa mehrere Millionen Teile. Mindestbestellmenge Hängt vom Fertigungsweg ab: Kaltgeformte Teile erfordern meist größere Lose als gedrehte Teile. Die Menge wird im Angebot bestätigt. Benötigte Unterlagen 2D-Zeichnung (PDF) und 3D-Modell (STEP), Werkstoff und Oberfläche, Muster- und Jahresmenge sowie die kritischen Merkmale, die Sie prüfen werden. Dokumente Nennen Sie die benötigten Dokumente, etwa einen Maßbericht oder ein Werkstoffzeugnis EN 10204 3.1, damit sie im Angebot berücksichtigt werden. Lieferbedingungen Nennen Sie Ihre bevorzugten Incoterms und den Bestimmungsort; das Angebot nennt die vereinbarten Bedingungen.
+
+### Sondergewinde- und Schaftschrauben: Feingewinde, konisch
 Source: https://zufek.net/de/products/special-thread-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 PRODUKTFAMILIENKOLLEKTION
 
@@ -2194,9 +2430,49 @@ Fertiggewinde und nutzbaren Eingriff getrennt prüfen.
 
 Anfrage vorbereiten Qualitätsplanung
 
-### Zusammengesetzte Strukturen
+#### Referenzwerte für Spezifikationen
+
+Typische und anspruchsvolle Anforderungen, die Zeichnungen für diese Teileart häufig festlegen, mit der maßgeblichen Norm. Es handelt sich um Branchenreferenzwerte, nicht um eine zugesicherte Fähigkeit von ZUFEK: Die für Ihr Teil erreichbaren Werte werden in der Zeichnungsprüfung bestätigt und im Angebot angegeben.
+
+Parameter Typische Anforderung Anspruchsvolle Anforderung (Beispiel) Referenz
+
+Gewindeprofil Metrisches ISO-Feingewinde, 6g Sondersteigung oder Sonderprofil mit zeichnungsgerecht gefertigten Gewindelehren ISO 261, ISO 965-1
+
+Toleranz Außengewinde 6g 4h oder 5h4h, wenn Passung oder Sicherung kritisch ist, geprüft mit Gut-/Ausschuss-Gewinderinglehren ISO 965-1, ISO 1502
+
+Festigkeitsklasse, C- und legierter Stahl 8.8 10.9 oder 12.9, mit Prüfung der Oberflächen- und Kernhärte ISO 898-1
+
+Festigkeitsklasse, nichtrostender Stahl A2-70 A4-80 ISO 3506-1
+
+Korrosionsschutz Galvanisch verzinkt mit Passivierung Zinklamelle, z. B. 720 h neutraler Salzsprühnebel ohne Rotrost ISO 4042, 10683, 9227
+
+Beherrschung der Wasserstoffversprödung Risikobewertung für galvanisch beschichtete Teile Tempern nach dem Beschichten bei Teilen ab 320 HV (Klasse 10.9 und höher) ISO 4042
+
+Maßprüfung Stichprobenplan für kritische Merkmale 100% CCD-Sortierung der vereinbarten kritischen Merkmale mit Messaufzeichnungen ISO 2859-1
+
+Technische Sauberkeit Keine sichtbaren Ölrückstände oder Späne Partikelgrenzwerte nach Größenklassen, Extraktion und Analyse nach ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Freigabedokumente Maßbericht und Werkstoffzeugnis PPAP-Vorlage Stufe 3 mit Zeugnis EN 10204 3.1 AIAG PPAP, EN 10204
+
+#### Einkauf bei ZUFEK
+
+Praktische Bedingungen für ein Angebot über Sonderschrauben. Im Angebot genannte Punkte haben Vorrang vor dieser Übersicht.
+
+Seit 2005
+
+Dalang, Dongguan, China
+
+Kaltumformung, CNC- und Langdrehen
+
+CCD-Bildverarbeitungsprüfung
+
+Projekte in der Bauteil-Lieferkette für Fahrzeuganwendungen
+
+Muster Werkzeug und Muster dauern nach Zeichnungsprüfung und Angebotsbestätigung etwa 10–15 Tage. Wiederholaufträge Die Lieferzeit für Folgeaufträge wird je Teil und Menge angeboten. Die Monatskapazität beträgt über das gesamte Produktspektrum etwa mehrere Millionen Teile. Mindestbestellmenge Hängt vom Fertigungsweg ab: Kaltgeformte Teile erfordern meist größere Lose als gedrehte Teile. Die Menge wird im Angebot bestätigt. Benötigte Unterlagen 2D-Zeichnung (PDF) und 3D-Modell (STEP), Werkstoff und Oberfläche, Muster- und Jahresmenge sowie die kritischen Merkmale, die Sie prüfen werden. Dokumente Nennen Sie die benötigten Dokumente, etwa einen Maßbericht oder ein Werkstoffzeugnis EN 10204 3.1, damit sie im Angebot berücksichtigt werden. Lieferbedingungen Nennen Sie Ihre bevorzugten Incoterms und den Bestimmungsort; das Angebot nennt die vereinbarten Bedingungen.
+
+### Mehrfunktionsschrauben: Querbohrungen und Einpressteile
 Source: https://zufek.net/de/products/compound-structure-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 PRODUKTFAMILIENKOLLEKTION
 
@@ -2264,9 +2540,47 @@ Lagebeziehung nach der Endbearbeitung prüfen.
 
 Anfrage vorbereiten Qualitätsplanung
 
+#### Referenzwerte für Spezifikationen
+
+Typische und anspruchsvolle Anforderungen, die Zeichnungen für diese Teileart häufig festlegen, mit der maßgeblichen Norm. Es handelt sich um Branchenreferenzwerte, nicht um eine zugesicherte Fähigkeit von ZUFEK: Die für Ihr Teil erreichbaren Werte werden in der Zeichnungsprüfung bestätigt und im Angebot angegeben.
+
+Parameter Typische Anforderung Anspruchsvolle Anforderung (Beispiel) Referenz
+
+Toleranz Außengewinde 6g 4h oder 5h4h, wenn Passung oder Sicherung kritisch ist, geprüft mit Gut-/Ausschuss-Gewinderinglehren ISO 965-1, ISO 1502
+
+Festigkeitsklasse, C- und legierter Stahl 8.8 10.9 oder 12.9, mit Prüfung der Oberflächen- und Kernhärte ISO 898-1
+
+Festigkeitsklasse, nichtrostender Stahl A2-70 A4-80 ISO 3506-1
+
+Korrosionsschutz Galvanisch verzinkt mit Passivierung Zinklamelle, z. B. 720 h neutraler Salzsprühnebel ohne Rotrost ISO 4042, 10683, 9227
+
+Beherrschung der Wasserstoffversprödung Risikobewertung für galvanisch beschichtete Teile Tempern nach dem Beschichten bei Teilen ab 320 HV (Klasse 10.9 und höher) ISO 4042
+
+Maßprüfung Stichprobenplan für kritische Merkmale 100% CCD-Sortierung der vereinbarten kritischen Merkmale mit Messaufzeichnungen ISO 2859-1
+
+Technische Sauberkeit Keine sichtbaren Ölrückstände oder Späne Partikelgrenzwerte nach Größenklassen, Extraktion und Analyse nach ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Freigabedokumente Maßbericht und Werkstoffzeugnis PPAP-Vorlage Stufe 3 mit Zeugnis EN 10204 3.1 AIAG PPAP, EN 10204
+
+#### Einkauf bei ZUFEK
+
+Praktische Bedingungen für ein Angebot über Sonderschrauben. Im Angebot genannte Punkte haben Vorrang vor dieser Übersicht.
+
+Seit 2005
+
+Dalang, Dongguan, China
+
+Kaltumformung, CNC- und Langdrehen
+
+CCD-Bildverarbeitungsprüfung
+
+Projekte in der Bauteil-Lieferkette für Fahrzeuganwendungen
+
+Muster Werkzeug und Muster dauern nach Zeichnungsprüfung und Angebotsbestätigung etwa 10–15 Tage. Wiederholaufträge Die Lieferzeit für Folgeaufträge wird je Teil und Menge angeboten. Die Monatskapazität beträgt über das gesamte Produktspektrum etwa mehrere Millionen Teile. Mindestbestellmenge Hängt vom Fertigungsweg ab: Kaltgeformte Teile erfordern meist größere Lose als gedrehte Teile. Die Menge wird im Angebot bestätigt. Benötigte Unterlagen 2D-Zeichnung (PDF) und 3D-Modell (STEP), Werkstoff und Oberfläche, Muster- und Jahresmenge sowie die kritischen Merkmale, die Sie prüfen werden. Dokumente Nennen Sie die benötigten Dokumente, etwa einen Maßbericht oder ein Werkstoffzeugnis EN 10204 3.1, damit sie im Angebot berücksichtigt werden. Lieferbedingungen Nennen Sie Ihre bevorzugten Incoterms und den Bestimmungsort; das Angebot nennt die vereinbarten Bedingungen.
+
 ### Sicherheits- und manipulationssichere Schrauben gemäß technischer Zeichnung
 Source: https://zufek.net/de/products/security-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 GÄNGIGE SONDERSCHRAUBEN
 
@@ -2398,6 +2712,30 @@ Stellen Sie die Antriebskonstruktionszeichnung oder die passende Werkzeugspezifi
 
 Die Anfertigung der Muster einschließlich Werkzeugbau dauert üblicherweise etwa 10–15 Tage. Der Termin wird nach Zeichnungsprüfung und Abstimmung der Musterspezifikation bestätigt. Materialverfügbarkeit, Sonderbehandlungen und Prüfanforderungen können den Termin beeinflussen. Der Beginn der vereinbarten Frist ist im Angebot festzuhalten. Musterfreigabe und Liefertermin der Serienfertigung sind getrennte Meilensteine.
 
+#### Referenzwerte für Spezifikationen
+
+Typische und anspruchsvolle Anforderungen, die Zeichnungen für diese Teileart häufig festlegen, mit der maßgeblichen Norm. Es handelt sich um Branchenreferenzwerte, nicht um eine zugesicherte Fähigkeit von ZUFEK: Die für Ihr Teil erreichbaren Werte werden in der Zeichnungsprüfung bestätigt und im Angebot angegeben.
+
+Parameter Typische Anforderung Anspruchsvolle Anforderung (Beispiel) Referenz
+
+Antriebsform Innensechsrund nach ISO 10664 Sicherheitsantrieb mit Zapfen oder herstellerspezifisch, geprüft gegen eine gelenkte Werkzeugreferenz ISO 10664
+
+Toleranz Außengewinde 6g 4h oder 5h4h, wenn Passung oder Sicherung kritisch ist, geprüft mit Gut-/Ausschuss-Gewinderinglehren ISO 965-1, ISO 1502
+
+Festigkeitsklasse, C- und legierter Stahl 8.8 10.9 oder 12.9, mit Prüfung der Oberflächen- und Kernhärte ISO 898-1
+
+Festigkeitsklasse, nichtrostender Stahl A2-70 A4-80 ISO 3506-1
+
+Korrosionsschutz Galvanisch verzinkt mit Passivierung Zinklamelle, z. B. 720 h neutraler Salzsprühnebel ohne Rotrost ISO 4042, 10683, 9227
+
+Beherrschung der Wasserstoffversprödung Risikobewertung für galvanisch beschichtete Teile Tempern nach dem Beschichten bei Teilen ab 320 HV (Klasse 10.9 und höher) ISO 4042
+
+Maßprüfung Stichprobenplan für kritische Merkmale 100% CCD-Sortierung der vereinbarten kritischen Merkmale mit Messaufzeichnungen ISO 2859-1
+
+Technische Sauberkeit Keine sichtbaren Ölrückstände oder Späne Partikelgrenzwerte nach Größenklassen, Extraktion und Analyse nach ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Freigabedokumente Maßbericht und Werkstoffzeugnis PPAP-Vorlage Stufe 3 mit Zeugnis EN 10204 3.1 AIAG PPAP, EN 10204
+
 #### Normbezüge
 
 Sonderteile dieser Familie werden häufig von den folgenden Normen abgeleitet. Sie dienen als gemeinsamer Ausgangspunkt; die freigegebene Zeichnung legt fest, ob und wo das Teil einer Norm folgt.
@@ -2407,6 +2745,22 @@ Norm Inhalt
 ISO 10664 Innensechsrund-Antrieb. Varianten mit Zapfen und andere Sicherheitsantriebe werden meist über Zeichnung oder Werkzeugreferenz definiert.
 
 Festigkeitsklassen: ISO 898-1 für C- und legierten Stahl, ISO 3506-1 für nichtrostenden Stahl. Beschichtungen werden häufig nach ISO 4042 (galvanisch) oder ISO 10683 (Zinklamelle) spezifiziert.
+
+#### Einkauf bei ZUFEK
+
+Praktische Bedingungen für ein Angebot über Sonderschrauben. Im Angebot genannte Punkte haben Vorrang vor dieser Übersicht.
+
+Seit 2005
+
+Dalang, Dongguan, China
+
+Kaltumformung, CNC- und Langdrehen
+
+CCD-Bildverarbeitungsprüfung
+
+Projekte in der Bauteil-Lieferkette für Fahrzeuganwendungen
+
+Muster Werkzeug und Muster dauern nach Zeichnungsprüfung und Angebotsbestätigung etwa 10–15 Tage. Wiederholaufträge Die Lieferzeit für Folgeaufträge wird je Teil und Menge angeboten. Die Monatskapazität beträgt über das gesamte Produktspektrum etwa mehrere Millionen Teile. Mindestbestellmenge Hängt vom Fertigungsweg ab: Kaltgeformte Teile erfordern meist größere Lose als gedrehte Teile. Die Menge wird im Angebot bestätigt. Benötigte Unterlagen 2D-Zeichnung (PDF) und 3D-Modell (STEP), Werkstoff und Oberfläche, Muster- und Jahresmenge sowie die kritischen Merkmale, die Sie prüfen werden. Dokumente Nennen Sie die benötigten Dokumente, etwa einen Maßbericht oder ein Werkstoffzeugnis EN 10204 3.1, damit sie im Angebot berücksichtigt werden. Lieferbedingungen Nennen Sie Ihre bevorzugten Incoterms und den Bestimmungsort; das Angebot nennt die vereinbarten Bedingungen.
 
 VERBUNDENE SPEZIFIKATIONSTHEMEN
 
@@ -2422,7 +2776,7 @@ A2/A4 und Festigkeitsklassen wie 70 oder 80 beschreiben fertige Edelstahlschraub
 
 ### Hohlschrauben mit Durchgangsbohrung
 Source: https://zufek.net/de/products/hollow-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 GÄNGIGE SONDERSCHRAUBEN
 
@@ -2536,6 +2890,30 @@ Prüfen Sie die kleinste Restwand an Gewindegrund und Querbohrungen. Planen Sie 
 
 Bohrungsnacharbeit, Reinigung und Prüfung abstimmen Werkzeugbau und Bemusterung dauern typischerweise etwa 10–15 Tage nach technischer Prüfung und Bestätigung. Starttermin, Musterabnahme und Serienlieferplan im Angebot vereinbaren.
 
+#### Referenzwerte für Spezifikationen
+
+Typische und anspruchsvolle Anforderungen, die Zeichnungen für diese Teileart häufig festlegen, mit der maßgeblichen Norm. Es handelt sich um Branchenreferenzwerte, nicht um eine zugesicherte Fähigkeit von ZUFEK: Die für Ihr Teil erreichbaren Werte werden in der Zeichnungsprüfung bestätigt und im Angebot angegeben.
+
+Parameter Typische Anforderung Anspruchsvolle Anforderung (Beispiel) Referenz
+
+Dichtfläche Ra 3.2 µm Ra 0.8 µm oder feiner, Ebenheit 0.02 mm, dichtheits- oder druckgeprüft ISO 21920-2, ISO 1101
+
+Toleranz Außengewinde 6g 4h oder 5h4h, wenn Passung oder Sicherung kritisch ist, geprüft mit Gut-/Ausschuss-Gewinderinglehren ISO 965-1, ISO 1502
+
+Festigkeitsklasse, C- und legierter Stahl 8.8 10.9 oder 12.9, mit Prüfung der Oberflächen- und Kernhärte ISO 898-1
+
+Festigkeitsklasse, nichtrostender Stahl A2-70 A4-80 ISO 3506-1
+
+Korrosionsschutz Galvanisch verzinkt mit Passivierung Zinklamelle, z. B. 720 h neutraler Salzsprühnebel ohne Rotrost ISO 4042, 10683, 9227
+
+Beherrschung der Wasserstoffversprödung Risikobewertung für galvanisch beschichtete Teile Tempern nach dem Beschichten bei Teilen ab 320 HV (Klasse 10.9 und höher) ISO 4042
+
+Maßprüfung Stichprobenplan für kritische Merkmale 100% CCD-Sortierung der vereinbarten kritischen Merkmale mit Messaufzeichnungen ISO 2859-1
+
+Technische Sauberkeit Keine sichtbaren Ölrückstände oder Späne Partikelgrenzwerte nach Größenklassen, Extraktion und Analyse nach ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Freigabedokumente Maßbericht und Werkstoffzeugnis PPAP-Vorlage Stufe 3 mit Zeugnis EN 10204 3.1 AIAG PPAP, EN 10204
+
 #### Normbezüge
 
 Sonderteile dieser Familie werden häufig von den folgenden Normen abgeleitet. Sie dienen als gemeinsamer Ausgangspunkt; die freigegebene Zeichnung legt fest, ob und wo das Teil einer Norm folgt.
@@ -2545,6 +2923,22 @@ Norm Inhalt
 DIN 7643 Hohlschrauben für Ringstutzen in Fluidverbindungen.
 
 Festigkeitsklassen: ISO 898-1 für C- und legierten Stahl, ISO 3506-1 für nichtrostenden Stahl. Beschichtungen werden häufig nach ISO 4042 (galvanisch) oder ISO 10683 (Zinklamelle) spezifiziert.
+
+#### Einkauf bei ZUFEK
+
+Praktische Bedingungen für ein Angebot über Sonderschrauben. Im Angebot genannte Punkte haben Vorrang vor dieser Übersicht.
+
+Seit 2005
+
+Dalang, Dongguan, China
+
+Kaltumformung, CNC- und Langdrehen
+
+CCD-Bildverarbeitungsprüfung
+
+Projekte in der Bauteil-Lieferkette für Fahrzeuganwendungen
+
+Muster Werkzeug und Muster dauern nach Zeichnungsprüfung und Angebotsbestätigung etwa 10–15 Tage. Wiederholaufträge Die Lieferzeit für Folgeaufträge wird je Teil und Menge angeboten. Die Monatskapazität beträgt über das gesamte Produktspektrum etwa mehrere Millionen Teile. Mindestbestellmenge Hängt vom Fertigungsweg ab: Kaltgeformte Teile erfordern meist größere Lose als gedrehte Teile. Die Menge wird im Angebot bestätigt. Benötigte Unterlagen 2D-Zeichnung (PDF) und 3D-Modell (STEP), Werkstoff und Oberfläche, Muster- und Jahresmenge sowie die kritischen Merkmale, die Sie prüfen werden. Dokumente Nennen Sie die benötigten Dokumente, etwa einen Maßbericht oder ein Werkstoffzeugnis EN 10204 3.1, damit sie im Angebot berücksichtigt werden. Lieferbedingungen Nennen Sie Ihre bevorzugten Incoterms und den Bestimmungsort; das Angebot nennt die vereinbarten Bedingungen.
 
 VERBUNDENE SPEZIFIKATIONSTHEMEN
 
@@ -2572,7 +2966,7 @@ Die Kupferfestigkeit variiert erheblich je nach Legierung, Produktform und Härt
 
 ### Kundenspezifische Flanschschrauben nach technischer Zeichnung
 Source: https://zufek.net/de/products/flange-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 GÄNGIGE SONDERSCHRAUBEN
 
@@ -2704,6 +3098,28 @@ Berücksichtigen Sie die Anforderungen an das passende Material und die Lagerfl�
 
 Die Anfertigung der Muster einschließlich Werkzeugbau dauert üblicherweise etwa 10–15 Tage. Der Termin wird nach Zeichnungsprüfung und Abstimmung der Musterspezifikation bestätigt. Materialverfügbarkeit, Sonderbehandlungen und Prüfanforderungen können den Termin beeinflussen. Der Beginn der vereinbarten Frist ist im Angebot festzuhalten. Musterfreigabe und Liefertermin der Serienfertigung sind getrennte Meilensteine.
 
+#### Referenzwerte für Spezifikationen
+
+Typische und anspruchsvolle Anforderungen, die Zeichnungen für diese Teileart häufig festlegen, mit der maßgeblichen Norm. Es handelt sich um Branchenreferenzwerte, nicht um eine zugesicherte Fähigkeit von ZUFEK: Die für Ihr Teil erreichbaren Werte werden in der Zeichnungsprüfung bestätigt und im Angebot angegeben.
+
+Parameter Typische Anforderung Anspruchsvolle Anforderung (Beispiel) Referenz
+
+Toleranz Außengewinde 6g 4h oder 5h4h, wenn Passung oder Sicherung kritisch ist, geprüft mit Gut-/Ausschuss-Gewinderinglehren ISO 965-1, ISO 1502
+
+Festigkeitsklasse, C- und legierter Stahl 8.8 10.9 oder 12.9, mit Prüfung der Oberflächen- und Kernhärte ISO 898-1
+
+Festigkeitsklasse, nichtrostender Stahl A2-70 A4-80 ISO 3506-1
+
+Korrosionsschutz Galvanisch verzinkt mit Passivierung Zinklamelle, z. B. 720 h neutraler Salzsprühnebel ohne Rotrost ISO 4042, 10683, 9227
+
+Beherrschung der Wasserstoffversprödung Risikobewertung für galvanisch beschichtete Teile Tempern nach dem Beschichten bei Teilen ab 320 HV (Klasse 10.9 und höher) ISO 4042
+
+Maßprüfung Stichprobenplan für kritische Merkmale 100% CCD-Sortierung der vereinbarten kritischen Merkmale mit Messaufzeichnungen ISO 2859-1
+
+Technische Sauberkeit Keine sichtbaren Ölrückstände oder Späne Partikelgrenzwerte nach Größenklassen, Extraktion und Analyse nach ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Freigabedokumente Maßbericht und Werkstoffzeugnis PPAP-Vorlage Stufe 3 mit Zeugnis EN 10204 3.1 AIAG PPAP, EN 10204
+
 #### Normbezüge
 
 Sonderteile dieser Familie werden häufig von den folgenden Normen abgeleitet. Sie dienen als gemeinsamer Ausgangspunkt; die freigegebene Zeichnung legt fest, ob und wo das Teil einer Norm folgt.
@@ -2713,6 +3129,22 @@ Norm Inhalt
 ISO 4162 Sechskantschrauben mit Flansch und integrierter Auflagefläche.
 
 Festigkeitsklassen: ISO 898-1 für C- und legierten Stahl, ISO 3506-1 für nichtrostenden Stahl. Beschichtungen werden häufig nach ISO 4042 (galvanisch) oder ISO 10683 (Zinklamelle) spezifiziert.
+
+#### Einkauf bei ZUFEK
+
+Praktische Bedingungen für ein Angebot über Sonderschrauben. Im Angebot genannte Punkte haben Vorrang vor dieser Übersicht.
+
+Seit 2005
+
+Dalang, Dongguan, China
+
+Kaltumformung, CNC- und Langdrehen
+
+CCD-Bildverarbeitungsprüfung
+
+Projekte in der Bauteil-Lieferkette für Fahrzeuganwendungen
+
+Muster Werkzeug und Muster dauern nach Zeichnungsprüfung und Angebotsbestätigung etwa 10–15 Tage. Wiederholaufträge Die Lieferzeit für Folgeaufträge wird je Teil und Menge angeboten. Die Monatskapazität beträgt über das gesamte Produktspektrum etwa mehrere Millionen Teile. Mindestbestellmenge Hängt vom Fertigungsweg ab: Kaltgeformte Teile erfordern meist größere Lose als gedrehte Teile. Die Menge wird im Angebot bestätigt. Benötigte Unterlagen 2D-Zeichnung (PDF) und 3D-Modell (STEP), Werkstoff und Oberfläche, Muster- und Jahresmenge sowie die kritischen Merkmale, die Sie prüfen werden. Dokumente Nennen Sie die benötigten Dokumente, etwa einen Maßbericht oder ein Werkstoffzeugnis EN 10204 3.1, damit sie im Angebot berücksichtigt werden. Lieferbedingungen Nennen Sie Ihre bevorzugten Incoterms und den Bestimmungsort; das Angebot nennt die vereinbarten Bedingungen.
 
 VERBUNDENE SPEZIFIKATIONSTHEMEN
 
@@ -2740,7 +3172,7 @@ Als Kleinbaugruppe wird eine vormontierte Schraube mitgeliefert. Die Unterlegsch
 
 ### Rändel- und Einstellschrauben gemäß technischer Zeichnung
 Source: https://zufek.net/de/products/knurled-thumb-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 GÄNGIGE SONDERSCHRAUBEN
 
@@ -2874,6 +3306,28 @@ Geben Sie den Kopfgriff, den Verstellweg und die erforderliche Verriegelungsmeth
 
 Die Anfertigung der Muster einschließlich Werkzeugbau dauert üblicherweise etwa 10–15 Tage. Der Termin wird nach Zeichnungsprüfung und Abstimmung der Musterspezifikation bestätigt. Materialverfügbarkeit, Sonderbehandlungen und Prüfanforderungen können den Termin beeinflussen. Der Beginn der vereinbarten Frist ist im Angebot festzuhalten. Musterfreigabe und Liefertermin der Serienfertigung sind getrennte Meilensteine.
 
+#### Referenzwerte für Spezifikationen
+
+Typische und anspruchsvolle Anforderungen, die Zeichnungen für diese Teileart häufig festlegen, mit der maßgeblichen Norm. Es handelt sich um Branchenreferenzwerte, nicht um eine zugesicherte Fähigkeit von ZUFEK: Die für Ihr Teil erreichbaren Werte werden in der Zeichnungsprüfung bestätigt und im Angebot angegeben.
+
+Parameter Typische Anforderung Anspruchsvolle Anforderung (Beispiel) Referenz
+
+Toleranz Außengewinde 6g 4h oder 5h4h, wenn Passung oder Sicherung kritisch ist, geprüft mit Gut-/Ausschuss-Gewinderinglehren ISO 965-1, ISO 1502
+
+Festigkeitsklasse, C- und legierter Stahl 8.8 10.9 oder 12.9, mit Prüfung der Oberflächen- und Kernhärte ISO 898-1
+
+Festigkeitsklasse, nichtrostender Stahl A2-70 A4-80 ISO 3506-1
+
+Korrosionsschutz Galvanisch verzinkt mit Passivierung Zinklamelle, z. B. 720 h neutraler Salzsprühnebel ohne Rotrost ISO 4042, 10683, 9227
+
+Beherrschung der Wasserstoffversprödung Risikobewertung für galvanisch beschichtete Teile Tempern nach dem Beschichten bei Teilen ab 320 HV (Klasse 10.9 und höher) ISO 4042
+
+Maßprüfung Stichprobenplan für kritische Merkmale 100% CCD-Sortierung der vereinbarten kritischen Merkmale mit Messaufzeichnungen ISO 2859-1
+
+Technische Sauberkeit Keine sichtbaren Ölrückstände oder Späne Partikelgrenzwerte nach Größenklassen, Extraktion und Analyse nach ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Freigabedokumente Maßbericht und Werkstoffzeugnis PPAP-Vorlage Stufe 3 mit Zeugnis EN 10204 3.1 AIAG PPAP, EN 10204
+
 #### Normbezüge
 
 Sonderteile dieser Familie werden häufig von den folgenden Normen abgeleitet. Sie dienen als gemeinsamer Ausgangspunkt; die freigegebene Zeichnung legt fest, ob und wo das Teil einer Norm folgt.
@@ -2883,6 +3337,22 @@ Norm Inhalt
 DIN 464 / DIN 653 Rändelschrauben, hohe und niedrige Form.
 
 Festigkeitsklassen: ISO 898-1 für C- und legierten Stahl, ISO 3506-1 für nichtrostenden Stahl. Beschichtungen werden häufig nach ISO 4042 (galvanisch) oder ISO 10683 (Zinklamelle) spezifiziert.
+
+#### Einkauf bei ZUFEK
+
+Praktische Bedingungen für ein Angebot über Sonderschrauben. Im Angebot genannte Punkte haben Vorrang vor dieser Übersicht.
+
+Seit 2005
+
+Dalang, Dongguan, China
+
+Kaltumformung, CNC- und Langdrehen
+
+CCD-Bildverarbeitungsprüfung
+
+Projekte in der Bauteil-Lieferkette für Fahrzeuganwendungen
+
+Muster Werkzeug und Muster dauern nach Zeichnungsprüfung und Angebotsbestätigung etwa 10–15 Tage. Wiederholaufträge Die Lieferzeit für Folgeaufträge wird je Teil und Menge angeboten. Die Monatskapazität beträgt über das gesamte Produktspektrum etwa mehrere Millionen Teile. Mindestbestellmenge Hängt vom Fertigungsweg ab: Kaltgeformte Teile erfordern meist größere Lose als gedrehte Teile. Die Menge wird im Angebot bestätigt. Benötigte Unterlagen 2D-Zeichnung (PDF) und 3D-Modell (STEP), Werkstoff und Oberfläche, Muster- und Jahresmenge sowie die kritischen Merkmale, die Sie prüfen werden. Dokumente Nennen Sie die benötigten Dokumente, etwa einen Maßbericht oder ein Werkstoffzeugnis EN 10204 3.1, damit sie im Angebot berücksichtigt werden. Lieferbedingungen Nennen Sie Ihre bevorzugten Incoterms und den Bestimmungsort; das Angebot nennt die vereinbarten Bedingungen.
 
 VERBUNDENE SPEZIFIKATIONSTHEMEN
 
@@ -2910,7 +3380,7 @@ Die Stärke ändert sich mit der Zusammensetzung und dem Temperament. Das folgen
 
 ### Kundenspezifische Stellschrauben und Madenschrauben gemäß technischer Zeichnung
 Source: https://zufek.net/de/products/set-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 GÄNGIGE SONDERSCHRAUBEN
 
@@ -3040,6 +3510,30 @@ Geben Sie Spitzengeometrie, Gegenfläche, Antrieb und erwartete Funktion an. Die
 
 Die Anfertigung der Muster einschließlich Werkzeugbau dauert üblicherweise etwa 10–15 Tage. Der Termin wird nach Zeichnungsprüfung und Abstimmung der Musterspezifikation bestätigt. Materialverfügbarkeit, Sonderbehandlungen und Prüfanforderungen können den Termin beeinflussen. Der Beginn der vereinbarten Frist ist im Angebot festzuhalten. Musterfreigabe und Liefertermin der Serienfertigung sind getrennte Meilensteine.
 
+#### Referenzwerte für Spezifikationen
+
+Typische und anspruchsvolle Anforderungen, die Zeichnungen für diese Teileart häufig festlegen, mit der maßgeblichen Norm. Es handelt sich um Branchenreferenzwerte, nicht um eine zugesicherte Fähigkeit von ZUFEK: Die für Ihr Teil erreichbaren Werte werden in der Zeichnungsprüfung bestätigt und im Angebot angegeben.
+
+Parameter Typische Anforderung Anspruchsvolle Anforderung (Beispiel) Referenz
+
+Festigkeitsklasse, Gewindestifte 33H 45H, mit Prüfung der Kuppenhärte ISO 898-5
+
+Toleranz Außengewinde 6g 4h oder 5h4h, wenn Passung oder Sicherung kritisch ist, geprüft mit Gut-/Ausschuss-Gewinderinglehren ISO 965-1, ISO 1502
+
+Festigkeitsklasse, C- und legierter Stahl 8.8 10.9 oder 12.9, mit Prüfung der Oberflächen- und Kernhärte ISO 898-1
+
+Festigkeitsklasse, nichtrostender Stahl A2-70 A4-80 ISO 3506-1
+
+Korrosionsschutz Galvanisch verzinkt mit Passivierung Zinklamelle, z. B. 720 h neutraler Salzsprühnebel ohne Rotrost ISO 4042, 10683, 9227
+
+Beherrschung der Wasserstoffversprödung Risikobewertung für galvanisch beschichtete Teile Tempern nach dem Beschichten bei Teilen ab 320 HV (Klasse 10.9 und höher) ISO 4042
+
+Maßprüfung Stichprobenplan für kritische Merkmale 100% CCD-Sortierung der vereinbarten kritischen Merkmale mit Messaufzeichnungen ISO 2859-1
+
+Technische Sauberkeit Keine sichtbaren Ölrückstände oder Späne Partikelgrenzwerte nach Größenklassen, Extraktion und Analyse nach ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Freigabedokumente Maßbericht und Werkstoffzeugnis PPAP-Vorlage Stufe 3 mit Zeugnis EN 10204 3.1 AIAG PPAP, EN 10204
+
 #### Normbezüge
 
 Sonderteile dieser Familie werden häufig von den folgenden Normen abgeleitet. Sie dienen als gemeinsamer Ausgangspunkt; die freigegebene Zeichnung legt fest, ob und wo das Teil einer Norm folgt.
@@ -3049,6 +3543,22 @@ Norm Inhalt
 ISO 4026, 4027, 4028, 4029 Gewindestifte mit Innensechskant und Kegelkuppe, Spitze, Zapfen oder Ringschneide.
 
 Festigkeitsklassen: ISO 898-1 für C- und legierten Stahl, ISO 3506-1 für nichtrostenden Stahl. Beschichtungen werden häufig nach ISO 4042 (galvanisch) oder ISO 10683 (Zinklamelle) spezifiziert.
+
+#### Einkauf bei ZUFEK
+
+Praktische Bedingungen für ein Angebot über Sonderschrauben. Im Angebot genannte Punkte haben Vorrang vor dieser Übersicht.
+
+Seit 2005
+
+Dalang, Dongguan, China
+
+Kaltumformung, CNC- und Langdrehen
+
+CCD-Bildverarbeitungsprüfung
+
+Projekte in der Bauteil-Lieferkette für Fahrzeuganwendungen
+
+Muster Werkzeug und Muster dauern nach Zeichnungsprüfung und Angebotsbestätigung etwa 10–15 Tage. Wiederholaufträge Die Lieferzeit für Folgeaufträge wird je Teil und Menge angeboten. Die Monatskapazität beträgt über das gesamte Produktspektrum etwa mehrere Millionen Teile. Mindestbestellmenge Hängt vom Fertigungsweg ab: Kaltgeformte Teile erfordern meist größere Lose als gedrehte Teile. Die Menge wird im Angebot bestätigt. Benötigte Unterlagen 2D-Zeichnung (PDF) und 3D-Modell (STEP), Werkstoff und Oberfläche, Muster- und Jahresmenge sowie die kritischen Merkmale, die Sie prüfen werden. Dokumente Nennen Sie die benötigten Dokumente, etwa einen Maßbericht oder ein Werkstoffzeugnis EN 10204 3.1, damit sie im Angebot berücksichtigt werden. Lieferbedingungen Nennen Sie Ihre bevorzugten Incoterms und den Bestimmungsort; das Angebot nennt die vereinbarten Bedingungen.
 
 VERBUNDENE SPEZIFIKATIONSTHEMEN
 
@@ -3064,7 +3574,7 @@ Geben Sie die Eigenschaftsklasse des fertigen Verbindungselements an, nicht eine
 
 ### Kundenspezifische T-Nut-Schrauben nach technischer Zeichnung
 Source: https://zufek.net/de/products/t-slot-bolts/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 SPEZIELLE KÖPFE UND FUNKTIONSBOLZEN
 
@@ -3160,6 +3670,28 @@ Geben Sie den Schlitzquerschnitt und die Einführmethode an. Wählen Sie nicht n
 
 Die Anfertigung der Muster einschließlich Werkzeugbau dauert üblicherweise etwa 10–15 Tage. Der Termin wird nach Zeichnungsprüfung und Abstimmung der Musterspezifikation bestätigt. Materialverfügbarkeit, Sonderbehandlungen und Prüfanforderungen können den Termin beeinflussen. Der Beginn der vereinbarten Frist ist im Angebot festzuhalten. Musterfreigabe und Liefertermin der Serienfertigung sind getrennte Meilensteine.
 
+#### Referenzwerte für Spezifikationen
+
+Typische und anspruchsvolle Anforderungen, die Zeichnungen für diese Teileart häufig festlegen, mit der maßgeblichen Norm. Es handelt sich um Branchenreferenzwerte, nicht um eine zugesicherte Fähigkeit von ZUFEK: Die für Ihr Teil erreichbaren Werte werden in der Zeichnungsprüfung bestätigt und im Angebot angegeben.
+
+Parameter Typische Anforderung Anspruchsvolle Anforderung (Beispiel) Referenz
+
+Toleranz Außengewinde 6g 4h oder 5h4h, wenn Passung oder Sicherung kritisch ist, geprüft mit Gut-/Ausschuss-Gewinderinglehren ISO 965-1, ISO 1502
+
+Festigkeitsklasse, C- und legierter Stahl 8.8 10.9 oder 12.9, mit Prüfung der Oberflächen- und Kernhärte ISO 898-1
+
+Festigkeitsklasse, nichtrostender Stahl A2-70 A4-80 ISO 3506-1
+
+Korrosionsschutz Galvanisch verzinkt mit Passivierung Zinklamelle, z. B. 720 h neutraler Salzsprühnebel ohne Rotrost ISO 4042, 10683, 9227
+
+Beherrschung der Wasserstoffversprödung Risikobewertung für galvanisch beschichtete Teile Tempern nach dem Beschichten bei Teilen ab 320 HV (Klasse 10.9 und höher) ISO 4042
+
+Maßprüfung Stichprobenplan für kritische Merkmale 100% CCD-Sortierung der vereinbarten kritischen Merkmale mit Messaufzeichnungen ISO 2859-1
+
+Technische Sauberkeit Keine sichtbaren Ölrückstände oder Späne Partikelgrenzwerte nach Größenklassen, Extraktion und Analyse nach ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Freigabedokumente Maßbericht und Werkstoffzeugnis PPAP-Vorlage Stufe 3 mit Zeugnis EN 10204 3.1 AIAG PPAP, EN 10204
+
 #### Normbezüge
 
 Sonderteile dieser Familie werden häufig von den folgenden Normen abgeleitet. Sie dienen als gemeinsamer Ausgangspunkt; die freigegebene Zeichnung legt fest, ob und wo das Teil einer Norm folgt.
@@ -3170,9 +3702,25 @@ DIN 186 / DIN 787 Hammerschrauben mit Vierkant sowie T-Nutenschrauben für Masch
 
 Festigkeitsklassen: ISO 898-1 für C- und legierten Stahl, ISO 3506-1 für nichtrostenden Stahl. Beschichtungen werden häufig nach ISO 4042 (galvanisch) oder ISO 10683 (Zinklamelle) spezifiziert.
 
+#### Einkauf bei ZUFEK
+
+Praktische Bedingungen für ein Angebot über Sonderschrauben. Im Angebot genannte Punkte haben Vorrang vor dieser Übersicht.
+
+Seit 2005
+
+Dalang, Dongguan, China
+
+Kaltumformung, CNC- und Langdrehen
+
+CCD-Bildverarbeitungsprüfung
+
+Projekte in der Bauteil-Lieferkette für Fahrzeuganwendungen
+
+Muster Werkzeug und Muster dauern nach Zeichnungsprüfung und Angebotsbestätigung etwa 10–15 Tage. Wiederholaufträge Die Lieferzeit für Folgeaufträge wird je Teil und Menge angeboten. Die Monatskapazität beträgt über das gesamte Produktspektrum etwa mehrere Millionen Teile. Mindestbestellmenge Hängt vom Fertigungsweg ab: Kaltgeformte Teile erfordern meist größere Lose als gedrehte Teile. Die Menge wird im Angebot bestätigt. Benötigte Unterlagen 2D-Zeichnung (PDF) und 3D-Modell (STEP), Werkstoff und Oberfläche, Muster- und Jahresmenge sowie die kritischen Merkmale, die Sie prüfen werden. Dokumente Nennen Sie die benötigten Dokumente, etwa einen Maßbericht oder ein Werkstoffzeugnis EN 10204 3.1, damit sie im Angebot berücksichtigt werden. Lieferbedingungen Nennen Sie Ihre bevorzugten Incoterms und den Bestimmungsort; das Angebot nennt die vereinbarten Bedingungen.
+
 ### Kundenspezifische Augen- und Gelenkbolzen nach technischer Zeichnung
 Source: https://zufek.net/de/products/eye-bolts/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 SPEZIELLE KÖPFE UND FUNKTIONSBOLZEN
 
@@ -3260,6 +3808,28 @@ Geben Sie die Richtung und den Verwendungszweck der Streitkräfte an. Jede Hebea
 
 Die Anfertigung der Muster einschließlich Werkzeugbau dauert üblicherweise etwa 10–15 Tage. Der Termin wird nach Zeichnungsprüfung und Abstimmung der Musterspezifikation bestätigt. Materialverfügbarkeit, Sonderbehandlungen und Prüfanforderungen können den Termin beeinflussen. Der Beginn der vereinbarten Frist ist im Angebot festzuhalten. Musterfreigabe und Liefertermin der Serienfertigung sind getrennte Meilensteine.
 
+#### Referenzwerte für Spezifikationen
+
+Typische und anspruchsvolle Anforderungen, die Zeichnungen für diese Teileart häufig festlegen, mit der maßgeblichen Norm. Es handelt sich um Branchenreferenzwerte, nicht um eine zugesicherte Fähigkeit von ZUFEK: Die für Ihr Teil erreichbaren Werte werden in der Zeichnungsprüfung bestätigt und im Angebot angegeben.
+
+Parameter Typische Anforderung Anspruchsvolle Anforderung (Beispiel) Referenz
+
+Toleranz Außengewinde 6g 4h oder 5h4h, wenn Passung oder Sicherung kritisch ist, geprüft mit Gut-/Ausschuss-Gewinderinglehren ISO 965-1, ISO 1502
+
+Festigkeitsklasse, C- und legierter Stahl 8.8 10.9 oder 12.9, mit Prüfung der Oberflächen- und Kernhärte ISO 898-1
+
+Festigkeitsklasse, nichtrostender Stahl A2-70 A4-80 ISO 3506-1
+
+Korrosionsschutz Galvanisch verzinkt mit Passivierung Zinklamelle, z. B. 720 h neutraler Salzsprühnebel ohne Rotrost ISO 4042, 10683, 9227
+
+Beherrschung der Wasserstoffversprödung Risikobewertung für galvanisch beschichtete Teile Tempern nach dem Beschichten bei Teilen ab 320 HV (Klasse 10.9 und höher) ISO 4042
+
+Maßprüfung Stichprobenplan für kritische Merkmale 100% CCD-Sortierung der vereinbarten kritischen Merkmale mit Messaufzeichnungen ISO 2859-1
+
+Technische Sauberkeit Keine sichtbaren Ölrückstände oder Späne Partikelgrenzwerte nach Größenklassen, Extraktion und Analyse nach ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Freigabedokumente Maßbericht und Werkstoffzeugnis PPAP-Vorlage Stufe 3 mit Zeugnis EN 10204 3.1 AIAG PPAP, EN 10204
+
 #### Normbezüge
 
 Sonderteile dieser Familie werden häufig von den folgenden Normen abgeleitet. Sie dienen als gemeinsamer Ausgangspunkt; die freigegebene Zeichnung legt fest, ob und wo das Teil einer Norm folgt.
@@ -3270,9 +3840,25 @@ DIN 444 Augenschrauben für Gelenk- und Spannverbindungen; nicht zum Heben besti
 
 Festigkeitsklassen: ISO 898-1 für C- und legierten Stahl, ISO 3506-1 für nichtrostenden Stahl. Beschichtungen werden häufig nach ISO 4042 (galvanisch) oder ISO 10683 (Zinklamelle) spezifiziert.
 
+#### Einkauf bei ZUFEK
+
+Praktische Bedingungen für ein Angebot über Sonderschrauben. Im Angebot genannte Punkte haben Vorrang vor dieser Übersicht.
+
+Seit 2005
+
+Dalang, Dongguan, China
+
+Kaltumformung, CNC- und Langdrehen
+
+CCD-Bildverarbeitungsprüfung
+
+Projekte in der Bauteil-Lieferkette für Fahrzeuganwendungen
+
+Muster Werkzeug und Muster dauern nach Zeichnungsprüfung und Angebotsbestätigung etwa 10–15 Tage. Wiederholaufträge Die Lieferzeit für Folgeaufträge wird je Teil und Menge angeboten. Die Monatskapazität beträgt über das gesamte Produktspektrum etwa mehrere Millionen Teile. Mindestbestellmenge Hängt vom Fertigungsweg ab: Kaltgeformte Teile erfordern meist größere Lose als gedrehte Teile. Die Menge wird im Angebot bestätigt. Benötigte Unterlagen 2D-Zeichnung (PDF) und 3D-Modell (STEP), Werkstoff und Oberfläche, Muster- und Jahresmenge sowie die kritischen Merkmale, die Sie prüfen werden. Dokumente Nennen Sie die benötigten Dokumente, etwa einen Maßbericht oder ein Werkstoffzeugnis EN 10204 3.1, damit sie im Angebot berücksichtigt werden. Lieferbedingungen Nennen Sie Ihre bevorzugten Incoterms und den Bestimmungsort; das Angebot nennt die vereinbarten Bedingungen.
+
 ### Kundenspezifische Designs für Hebeösenschrauben nach technischer Zeichnung
 Source: https://zufek.net/de/products/lifting-eye-bolts/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 SPEZIELLE KÖPFE UND FUNKTIONSBOLZEN
 
@@ -3358,6 +3944,30 @@ Geben Sie den genehmigten Lastfall und die anwendbare Norm an. Bei der benutzerd
 
 Die Anfertigung der Muster einschließlich Werkzeugbau dauert üblicherweise etwa 10–15 Tage. Der Termin wird nach Zeichnungsprüfung und Abstimmung der Musterspezifikation bestätigt. Materialverfügbarkeit, Sonderbehandlungen und Prüfanforderungen können den Termin beeinflussen. Der Beginn der vereinbarten Frist ist im Angebot festzuhalten. Musterfreigabe und Liefertermin der Serienfertigung sind getrennte Meilensteine.
 
+#### Referenzwerte für Spezifikationen
+
+Typische und anspruchsvolle Anforderungen, die Zeichnungen für diese Teileart häufig festlegen, mit der maßgeblichen Norm. Es handelt sich um Branchenreferenzwerte, nicht um eine zugesicherte Fähigkeit von ZUFEK: Die für Ihr Teil erreichbaren Werte werden in der Zeichnungsprüfung bestätigt und im Angebot angegeben.
+
+Parameter Typische Anforderung Anspruchsvolle Anforderung (Beispiel) Referenz
+
+Tragfähigkeitskennzeichnung und Nachweis Tragfähigkeit nach DIN 580 gekennzeichnet Prüflastversuch und rückverfolgbare Kennzeichnung für jedes Los DIN 580
+
+Toleranz Außengewinde 6g 4h oder 5h4h, wenn Passung oder Sicherung kritisch ist, geprüft mit Gut-/Ausschuss-Gewinderinglehren ISO 965-1, ISO 1502
+
+Festigkeitsklasse, C- und legierter Stahl 8.8 10.9 oder 12.9, mit Prüfung der Oberflächen- und Kernhärte ISO 898-1
+
+Festigkeitsklasse, nichtrostender Stahl A2-70 A4-80 ISO 3506-1
+
+Korrosionsschutz Galvanisch verzinkt mit Passivierung Zinklamelle, z. B. 720 h neutraler Salzsprühnebel ohne Rotrost ISO 4042, 10683, 9227
+
+Beherrschung der Wasserstoffversprödung Risikobewertung für galvanisch beschichtete Teile Tempern nach dem Beschichten bei Teilen ab 320 HV (Klasse 10.9 und höher) ISO 4042
+
+Maßprüfung Stichprobenplan für kritische Merkmale 100% CCD-Sortierung der vereinbarten kritischen Merkmale mit Messaufzeichnungen ISO 2859-1
+
+Technische Sauberkeit Keine sichtbaren Ölrückstände oder Späne Partikelgrenzwerte nach Größenklassen, Extraktion und Analyse nach ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Freigabedokumente Maßbericht und Werkstoffzeugnis PPAP-Vorlage Stufe 3 mit Zeugnis EN 10204 3.1 AIAG PPAP, EN 10204
+
 #### Normbezüge
 
 Sonderteile dieser Familie werden häufig von den folgenden Normen abgeleitet. Sie dienen als gemeinsamer Ausgangspunkt; die freigegebene Zeichnung legt fest, ob und wo das Teil einer Norm folgt.
@@ -3368,9 +3978,25 @@ DIN 580 Ringschrauben zum Heben. Für Hebezwecke gelten die einschlägige Norm u
 
 Festigkeitsklassen: ISO 898-1 für C- und legierten Stahl, ISO 3506-1 für nichtrostenden Stahl. Beschichtungen werden häufig nach ISO 4042 (galvanisch) oder ISO 10683 (Zinklamelle) spezifiziert.
 
+#### Einkauf bei ZUFEK
+
+Praktische Bedingungen für ein Angebot über Sonderschrauben. Im Angebot genannte Punkte haben Vorrang vor dieser Übersicht.
+
+Seit 2005
+
+Dalang, Dongguan, China
+
+Kaltumformung, CNC- und Langdrehen
+
+CCD-Bildverarbeitungsprüfung
+
+Projekte in der Bauteil-Lieferkette für Fahrzeuganwendungen
+
+Muster Werkzeug und Muster dauern nach Zeichnungsprüfung und Angebotsbestätigung etwa 10–15 Tage. Wiederholaufträge Die Lieferzeit für Folgeaufträge wird je Teil und Menge angeboten. Die Monatskapazität beträgt über das gesamte Produktspektrum etwa mehrere Millionen Teile. Mindestbestellmenge Hängt vom Fertigungsweg ab: Kaltgeformte Teile erfordern meist größere Lose als gedrehte Teile. Die Menge wird im Angebot bestätigt. Benötigte Unterlagen 2D-Zeichnung (PDF) und 3D-Modell (STEP), Werkstoff und Oberfläche, Muster- und Jahresmenge sowie die kritischen Merkmale, die Sie prüfen werden. Dokumente Nennen Sie die benötigten Dokumente, etwa einen Maßbericht oder ein Werkstoffzeugnis EN 10204 3.1, damit sie im Angebot berücksichtigt werden. Lieferbedingungen Nennen Sie Ihre bevorzugten Incoterms und den Bestimmungsort; das Angebot nennt die vereinbarten Bedingungen.
+
 ### Kundenspezifische U-Bolzen nach technischer Zeichnung
 Source: https://zufek.net/de/products/u-bolts/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 SPEZIELLE KÖPFE UND FUNKTIONSBOLZEN
 
@@ -3456,6 +4082,28 @@ Geben Sie den Klemmquerschnitt und die Lastanforderungen an. Material, Biegeverf
 
 Die Anfertigung der Muster einschließlich Werkzeugbau dauert üblicherweise etwa 10–15 Tage. Der Termin wird nach Zeichnungsprüfung und Abstimmung der Musterspezifikation bestätigt. Materialverfügbarkeit, Sonderbehandlungen und Prüfanforderungen können den Termin beeinflussen. Der Beginn der vereinbarten Frist ist im Angebot festzuhalten. Musterfreigabe und Liefertermin der Serienfertigung sind getrennte Meilensteine.
 
+#### Referenzwerte für Spezifikationen
+
+Typische und anspruchsvolle Anforderungen, die Zeichnungen für diese Teileart häufig festlegen, mit der maßgeblichen Norm. Es handelt sich um Branchenreferenzwerte, nicht um eine zugesicherte Fähigkeit von ZUFEK: Die für Ihr Teil erreichbaren Werte werden in der Zeichnungsprüfung bestätigt und im Angebot angegeben.
+
+Parameter Typische Anforderung Anspruchsvolle Anforderung (Beispiel) Referenz
+
+Toleranz Außengewinde 6g 4h oder 5h4h, wenn Passung oder Sicherung kritisch ist, geprüft mit Gut-/Ausschuss-Gewinderinglehren ISO 965-1, ISO 1502
+
+Festigkeitsklasse, C- und legierter Stahl 8.8 10.9 oder 12.9, mit Prüfung der Oberflächen- und Kernhärte ISO 898-1
+
+Festigkeitsklasse, nichtrostender Stahl A2-70 A4-80 ISO 3506-1
+
+Korrosionsschutz Galvanisch verzinkt mit Passivierung Zinklamelle, z. B. 720 h neutraler Salzsprühnebel ohne Rotrost ISO 4042, 10683, 9227
+
+Beherrschung der Wasserstoffversprödung Risikobewertung für galvanisch beschichtete Teile Tempern nach dem Beschichten bei Teilen ab 320 HV (Klasse 10.9 und höher) ISO 4042
+
+Maßprüfung Stichprobenplan für kritische Merkmale 100% CCD-Sortierung der vereinbarten kritischen Merkmale mit Messaufzeichnungen ISO 2859-1
+
+Technische Sauberkeit Keine sichtbaren Ölrückstände oder Späne Partikelgrenzwerte nach Größenklassen, Extraktion und Analyse nach ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Freigabedokumente Maßbericht und Werkstoffzeugnis PPAP-Vorlage Stufe 3 mit Zeugnis EN 10204 3.1 AIAG PPAP, EN 10204
+
 #### Normbezüge
 
 Sonderteile dieser Familie werden häufig von den folgenden Normen abgeleitet. Sie dienen als gemeinsamer Ausgangspunkt; die freigegebene Zeichnung legt fest, ob und wo das Teil einer Norm folgt.
@@ -3466,9 +4114,25 @@ DIN 3570 U-Bügel zur Rohrbefestigung.
 
 Festigkeitsklassen: ISO 898-1 für C- und legierten Stahl, ISO 3506-1 für nichtrostenden Stahl. Beschichtungen werden häufig nach ISO 4042 (galvanisch) oder ISO 10683 (Zinklamelle) spezifiziert.
 
+#### Einkauf bei ZUFEK
+
+Praktische Bedingungen für ein Angebot über Sonderschrauben. Im Angebot genannte Punkte haben Vorrang vor dieser Übersicht.
+
+Seit 2005
+
+Dalang, Dongguan, China
+
+Kaltumformung, CNC- und Langdrehen
+
+CCD-Bildverarbeitungsprüfung
+
+Projekte in der Bauteil-Lieferkette für Fahrzeuganwendungen
+
+Muster Werkzeug und Muster dauern nach Zeichnungsprüfung und Angebotsbestätigung etwa 10–15 Tage. Wiederholaufträge Die Lieferzeit für Folgeaufträge wird je Teil und Menge angeboten. Die Monatskapazität beträgt über das gesamte Produktspektrum etwa mehrere Millionen Teile. Mindestbestellmenge Hängt vom Fertigungsweg ab: Kaltgeformte Teile erfordern meist größere Lose als gedrehte Teile. Die Menge wird im Angebot bestätigt. Benötigte Unterlagen 2D-Zeichnung (PDF) und 3D-Modell (STEP), Werkstoff und Oberfläche, Muster- und Jahresmenge sowie die kritischen Merkmale, die Sie prüfen werden. Dokumente Nennen Sie die benötigten Dokumente, etwa einen Maßbericht oder ein Werkstoffzeugnis EN 10204 3.1, damit sie im Angebot berücksichtigt werden. Lieferbedingungen Nennen Sie Ihre bevorzugten Incoterms und den Bestimmungsort; das Angebot nennt die vereinbarten Bedingungen.
+
 ### Kundenspezifische Vierkantschrauben nach technischer Zeichnung
 Source: https://zufek.net/de/products/square-head-bolts/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 SPEZIELLE KÖPFE UND FUNKTIONSBOLZEN
 
@@ -3556,6 +4220,28 @@ Zeigen Sie den Schlüsselzugang oder die Haltetasche und die erforderlichen mech
 
 Die Anfertigung der Muster einschließlich Werkzeugbau dauert üblicherweise etwa 10–15 Tage. Der Termin wird nach Zeichnungsprüfung und Abstimmung der Musterspezifikation bestätigt. Materialverfügbarkeit, Sonderbehandlungen und Prüfanforderungen können den Termin beeinflussen. Der Beginn der vereinbarten Frist ist im Angebot festzuhalten. Musterfreigabe und Liefertermin der Serienfertigung sind getrennte Meilensteine.
 
+#### Referenzwerte für Spezifikationen
+
+Typische und anspruchsvolle Anforderungen, die Zeichnungen für diese Teileart häufig festlegen, mit der maßgeblichen Norm. Es handelt sich um Branchenreferenzwerte, nicht um eine zugesicherte Fähigkeit von ZUFEK: Die für Ihr Teil erreichbaren Werte werden in der Zeichnungsprüfung bestätigt und im Angebot angegeben.
+
+Parameter Typische Anforderung Anspruchsvolle Anforderung (Beispiel) Referenz
+
+Toleranz Außengewinde 6g 4h oder 5h4h, wenn Passung oder Sicherung kritisch ist, geprüft mit Gut-/Ausschuss-Gewinderinglehren ISO 965-1, ISO 1502
+
+Festigkeitsklasse, C- und legierter Stahl 8.8 10.9 oder 12.9, mit Prüfung der Oberflächen- und Kernhärte ISO 898-1
+
+Festigkeitsklasse, nichtrostender Stahl A2-70 A4-80 ISO 3506-1
+
+Korrosionsschutz Galvanisch verzinkt mit Passivierung Zinklamelle, z. B. 720 h neutraler Salzsprühnebel ohne Rotrost ISO 4042, 10683, 9227
+
+Beherrschung der Wasserstoffversprödung Risikobewertung für galvanisch beschichtete Teile Tempern nach dem Beschichten bei Teilen ab 320 HV (Klasse 10.9 und höher) ISO 4042
+
+Maßprüfung Stichprobenplan für kritische Merkmale 100% CCD-Sortierung der vereinbarten kritischen Merkmale mit Messaufzeichnungen ISO 2859-1
+
+Technische Sauberkeit Keine sichtbaren Ölrückstände oder Späne Partikelgrenzwerte nach Größenklassen, Extraktion und Analyse nach ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Freigabedokumente Maßbericht und Werkstoffzeugnis PPAP-Vorlage Stufe 3 mit Zeugnis EN 10204 3.1 AIAG PPAP, EN 10204
+
 #### Normbezüge
 
 Sonderteile dieser Familie werden häufig von den folgenden Normen abgeleitet. Sie dienen als gemeinsamer Ausgangspunkt; die freigegebene Zeichnung legt fest, ob und wo das Teil einer Norm folgt.
@@ -3566,9 +4252,25 @@ DIN 478, 479, 480 Vierkantschrauben mit Bund oder Zapfen-Varianten.
 
 Festigkeitsklassen: ISO 898-1 für C- und legierten Stahl, ISO 3506-1 für nichtrostenden Stahl. Beschichtungen werden häufig nach ISO 4042 (galvanisch) oder ISO 10683 (Zinklamelle) spezifiziert.
 
+#### Einkauf bei ZUFEK
+
+Praktische Bedingungen für ein Angebot über Sonderschrauben. Im Angebot genannte Punkte haben Vorrang vor dieser Übersicht.
+
+Seit 2005
+
+Dalang, Dongguan, China
+
+Kaltumformung, CNC- und Langdrehen
+
+CCD-Bildverarbeitungsprüfung
+
+Projekte in der Bauteil-Lieferkette für Fahrzeuganwendungen
+
+Muster Werkzeug und Muster dauern nach Zeichnungsprüfung und Angebotsbestätigung etwa 10–15 Tage. Wiederholaufträge Die Lieferzeit für Folgeaufträge wird je Teil und Menge angeboten. Die Monatskapazität beträgt über das gesamte Produktspektrum etwa mehrere Millionen Teile. Mindestbestellmenge Hängt vom Fertigungsweg ab: Kaltgeformte Teile erfordern meist größere Lose als gedrehte Teile. Die Menge wird im Angebot bestätigt. Benötigte Unterlagen 2D-Zeichnung (PDF) und 3D-Modell (STEP), Werkstoff und Oberfläche, Muster- und Jahresmenge sowie die kritischen Merkmale, die Sie prüfen werden. Dokumente Nennen Sie die benötigten Dokumente, etwa einen Maßbericht oder ein Werkstoffzeugnis EN 10204 3.1, damit sie im Angebot berücksichtigt werden. Lieferbedingungen Nennen Sie Ihre bevorzugten Incoterms und den Bestimmungsort; das Angebot nennt die vereinbarten Bedingungen.
+
 ### Kundenspezifische Schlossschrauben nach technischer Zeichnung
 Source: https://zufek.net/de/products/carriage-bolts/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 SPEZIELLE KÖPFE UND FUNKTIONSBOLZEN
 
@@ -3654,6 +4356,28 @@ Geben Sie die Passlochgeometrie und das Lagermaterial an. Der Nackeneingriff ist
 
 Die Anfertigung der Muster einschließlich Werkzeugbau dauert üblicherweise etwa 10–15 Tage. Der Termin wird nach Zeichnungsprüfung und Abstimmung der Musterspezifikation bestätigt. Materialverfügbarkeit, Sonderbehandlungen und Prüfanforderungen können den Termin beeinflussen. Der Beginn der vereinbarten Frist ist im Angebot festzuhalten. Musterfreigabe und Liefertermin der Serienfertigung sind getrennte Meilensteine.
 
+#### Referenzwerte für Spezifikationen
+
+Typische und anspruchsvolle Anforderungen, die Zeichnungen für diese Teileart häufig festlegen, mit der maßgeblichen Norm. Es handelt sich um Branchenreferenzwerte, nicht um eine zugesicherte Fähigkeit von ZUFEK: Die für Ihr Teil erreichbaren Werte werden in der Zeichnungsprüfung bestätigt und im Angebot angegeben.
+
+Parameter Typische Anforderung Anspruchsvolle Anforderung (Beispiel) Referenz
+
+Toleranz Außengewinde 6g 4h oder 5h4h, wenn Passung oder Sicherung kritisch ist, geprüft mit Gut-/Ausschuss-Gewinderinglehren ISO 965-1, ISO 1502
+
+Festigkeitsklasse, C- und legierter Stahl 8.8 10.9 oder 12.9, mit Prüfung der Oberflächen- und Kernhärte ISO 898-1
+
+Festigkeitsklasse, nichtrostender Stahl A2-70 A4-80 ISO 3506-1
+
+Korrosionsschutz Galvanisch verzinkt mit Passivierung Zinklamelle, z. B. 720 h neutraler Salzsprühnebel ohne Rotrost ISO 4042, 10683, 9227
+
+Beherrschung der Wasserstoffversprödung Risikobewertung für galvanisch beschichtete Teile Tempern nach dem Beschichten bei Teilen ab 320 HV (Klasse 10.9 und höher) ISO 4042
+
+Maßprüfung Stichprobenplan für kritische Merkmale 100% CCD-Sortierung der vereinbarten kritischen Merkmale mit Messaufzeichnungen ISO 2859-1
+
+Technische Sauberkeit Keine sichtbaren Ölrückstände oder Späne Partikelgrenzwerte nach Größenklassen, Extraktion und Analyse nach ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Freigabedokumente Maßbericht und Werkstoffzeugnis PPAP-Vorlage Stufe 3 mit Zeugnis EN 10204 3.1 AIAG PPAP, EN 10204
+
 #### Normbezüge
 
 Sonderteile dieser Familie werden häufig von den folgenden Normen abgeleitet. Sie dienen als gemeinsamer Ausgangspunkt; die freigegebene Zeichnung legt fest, ob und wo das Teil einer Norm folgt.
@@ -3664,9 +4388,25 @@ DIN 603 / ISO 8677 Flachrundschrauben mit Vierkantansatz.
 
 Festigkeitsklassen: ISO 898-1 für C- und legierten Stahl, ISO 3506-1 für nichtrostenden Stahl. Beschichtungen werden häufig nach ISO 4042 (galvanisch) oder ISO 10683 (Zinklamelle) spezifiziert.
 
+#### Einkauf bei ZUFEK
+
+Praktische Bedingungen für ein Angebot über Sonderschrauben. Im Angebot genannte Punkte haben Vorrang vor dieser Übersicht.
+
+Seit 2005
+
+Dalang, Dongguan, China
+
+Kaltumformung, CNC- und Langdrehen
+
+CCD-Bildverarbeitungsprüfung
+
+Projekte in der Bauteil-Lieferkette für Fahrzeuganwendungen
+
+Muster Werkzeug und Muster dauern nach Zeichnungsprüfung und Angebotsbestätigung etwa 10–15 Tage. Wiederholaufträge Die Lieferzeit für Folgeaufträge wird je Teil und Menge angeboten. Die Monatskapazität beträgt über das gesamte Produktspektrum etwa mehrere Millionen Teile. Mindestbestellmenge Hängt vom Fertigungsweg ab: Kaltgeformte Teile erfordern meist größere Lose als gedrehte Teile. Die Menge wird im Angebot bestätigt. Benötigte Unterlagen 2D-Zeichnung (PDF) und 3D-Modell (STEP), Werkstoff und Oberfläche, Muster- und Jahresmenge sowie die kritischen Merkmale, die Sie prüfen werden. Dokumente Nennen Sie die benötigten Dokumente, etwa einen Maßbericht oder ein Werkstoffzeugnis EN 10204 3.1, damit sie im Angebot berücksichtigt werden. Lieferbedingungen Nennen Sie Ihre bevorzugten Incoterms und den Bestimmungsort; das Angebot nennt die vereinbarten Bedingungen.
+
 ### Exzenter- und Winkelkopfschrauben gemäß technischer Zeichnung
 Source: https://zufek.net/de/products/eccentric-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 SPEZIELLE KÖPFE UND FUNKTIONSBOLZEN
 
@@ -3762,9 +4502,51 @@ Stellen Sie eine Baugruppenansicht, ein Bezugsschema und den erforderlichen Eins
 
 Die Anfertigung der Muster einschließlich Werkzeugbau dauert üblicherweise etwa 10–15 Tage. Der Termin wird nach Zeichnungsprüfung und Abstimmung der Musterspezifikation bestätigt. Materialverfügbarkeit, Sonderbehandlungen und Prüfanforderungen können den Termin beeinflussen. Der Beginn der vereinbarten Frist ist im Angebot festzuhalten. Musterfreigabe und Liefertermin der Serienfertigung sind getrennte Meilensteine.
 
+#### Referenzwerte für Spezifikationen
+
+Typische und anspruchsvolle Anforderungen, die Zeichnungen für diese Teileart häufig festlegen, mit der maßgeblichen Norm. Es handelt sich um Branchenreferenzwerte, nicht um eine zugesicherte Fähigkeit von ZUFEK: Die für Ihr Teil erreichbaren Werte werden in der Zeichnungsprüfung bestätigt und im Angebot angegeben.
+
+Parameter Typische Anforderung Anspruchsvolle Anforderung (Beispiel) Referenz
+
+Oberflächenrauheit der Schulter Ra 1.6–3.2 µm (gedreht) Ra 0.4–0.8 µm (geschliffen) ISO 21920-2
+
+Koaxialität Schulter zu Gewinde Ø0.1 mm Ø0.02–0.05 mm ISO 1101
+
+Toleranz Außengewinde 6g 4h oder 5h4h, wenn Passung oder Sicherung kritisch ist, geprüft mit Gut-/Ausschuss-Gewinderinglehren ISO 965-1, ISO 1502
+
+Festigkeitsklasse, C- und legierter Stahl 8.8 10.9 oder 12.9, mit Prüfung der Oberflächen- und Kernhärte ISO 898-1
+
+Festigkeitsklasse, nichtrostender Stahl A2-70 A4-80 ISO 3506-1
+
+Korrosionsschutz Galvanisch verzinkt mit Passivierung Zinklamelle, z. B. 720 h neutraler Salzsprühnebel ohne Rotrost ISO 4042, 10683, 9227
+
+Beherrschung der Wasserstoffversprödung Risikobewertung für galvanisch beschichtete Teile Tempern nach dem Beschichten bei Teilen ab 320 HV (Klasse 10.9 und höher) ISO 4042
+
+Maßprüfung Stichprobenplan für kritische Merkmale 100% CCD-Sortierung der vereinbarten kritischen Merkmale mit Messaufzeichnungen ISO 2859-1
+
+Technische Sauberkeit Keine sichtbaren Ölrückstände oder Späne Partikelgrenzwerte nach Größenklassen, Extraktion und Analyse nach ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Freigabedokumente Maßbericht und Werkstoffzeugnis PPAP-Vorlage Stufe 3 mit Zeugnis EN 10204 3.1 AIAG PPAP, EN 10204
+
+#### Einkauf bei ZUFEK
+
+Praktische Bedingungen für ein Angebot über Sonderschrauben. Im Angebot genannte Punkte haben Vorrang vor dieser Übersicht.
+
+Seit 2005
+
+Dalang, Dongguan, China
+
+Kaltumformung, CNC- und Langdrehen
+
+CCD-Bildverarbeitungsprüfung
+
+Projekte in der Bauteil-Lieferkette für Fahrzeuganwendungen
+
+Muster Werkzeug und Muster dauern nach Zeichnungsprüfung und Angebotsbestätigung etwa 10–15 Tage. Wiederholaufträge Die Lieferzeit für Folgeaufträge wird je Teil und Menge angeboten. Die Monatskapazität beträgt über das gesamte Produktspektrum etwa mehrere Millionen Teile. Mindestbestellmenge Hängt vom Fertigungsweg ab: Kaltgeformte Teile erfordern meist größere Lose als gedrehte Teile. Die Menge wird im Angebot bestätigt. Benötigte Unterlagen 2D-Zeichnung (PDF) und 3D-Modell (STEP), Werkstoff und Oberfläche, Muster- und Jahresmenge sowie die kritischen Merkmale, die Sie prüfen werden. Dokumente Nennen Sie die benötigten Dokumente, etwa einen Maßbericht oder ein Werkstoffzeugnis EN 10204 3.1, damit sie im Angebot berücksichtigt werden. Lieferbedingungen Nennen Sie Ihre bevorzugten Incoterms und den Bestimmungsort; das Angebot nennt die vereinbarten Bedingungen.
+
 ### Kundenspezifische Doppelbolzen nach technischer Zeichnung
 Source: https://zufek.net/de/products/double-ended-studs/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 SPEZIELLE KÖPFE UND FUNKTIONSBOLZEN
 
@@ -3860,6 +4642,28 @@ Geben Sie beide Gegengewinde, den Schultersitz und die Montagereihenfolge an. Id
 
 Die Anfertigung der Muster einschließlich Werkzeugbau dauert üblicherweise etwa 10–15 Tage. Der Termin wird nach Zeichnungsprüfung und Abstimmung der Musterspezifikation bestätigt. Materialverfügbarkeit, Sonderbehandlungen und Prüfanforderungen können den Termin beeinflussen. Der Beginn der vereinbarten Frist ist im Angebot festzuhalten. Musterfreigabe und Liefertermin der Serienfertigung sind getrennte Meilensteine.
 
+#### Referenzwerte für Spezifikationen
+
+Typische und anspruchsvolle Anforderungen, die Zeichnungen für diese Teileart häufig festlegen, mit der maßgeblichen Norm. Es handelt sich um Branchenreferenzwerte, nicht um eine zugesicherte Fähigkeit von ZUFEK: Die für Ihr Teil erreichbaren Werte werden in der Zeichnungsprüfung bestätigt und im Angebot angegeben.
+
+Parameter Typische Anforderung Anspruchsvolle Anforderung (Beispiel) Referenz
+
+Toleranz Außengewinde 6g 4h oder 5h4h, wenn Passung oder Sicherung kritisch ist, geprüft mit Gut-/Ausschuss-Gewinderinglehren ISO 965-1, ISO 1502
+
+Festigkeitsklasse, C- und legierter Stahl 8.8 10.9 oder 12.9, mit Prüfung der Oberflächen- und Kernhärte ISO 898-1
+
+Festigkeitsklasse, nichtrostender Stahl A2-70 A4-80 ISO 3506-1
+
+Korrosionsschutz Galvanisch verzinkt mit Passivierung Zinklamelle, z. B. 720 h neutraler Salzsprühnebel ohne Rotrost ISO 4042, 10683, 9227
+
+Beherrschung der Wasserstoffversprödung Risikobewertung für galvanisch beschichtete Teile Tempern nach dem Beschichten bei Teilen ab 320 HV (Klasse 10.9 und höher) ISO 4042
+
+Maßprüfung Stichprobenplan für kritische Merkmale 100% CCD-Sortierung der vereinbarten kritischen Merkmale mit Messaufzeichnungen ISO 2859-1
+
+Technische Sauberkeit Keine sichtbaren Ölrückstände oder Späne Partikelgrenzwerte nach Größenklassen, Extraktion und Analyse nach ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Freigabedokumente Maßbericht und Werkstoffzeugnis PPAP-Vorlage Stufe 3 mit Zeugnis EN 10204 3.1 AIAG PPAP, EN 10204
+
 #### Normbezüge
 
 Sonderteile dieser Familie werden häufig von den folgenden Normen abgeleitet. Sie dienen als gemeinsamer Ausgangspunkt; die freigegebene Zeichnung legt fest, ob und wo das Teil einer Norm folgt.
@@ -3869,6 +4673,22 @@ Norm Inhalt
 DIN 835, 938, 939, 940 Stiftschrauben mit Einschraubenden von 2d, 1d, 1,25d und 2,5d.
 
 Festigkeitsklassen: ISO 898-1 für C- und legierten Stahl, ISO 3506-1 für nichtrostenden Stahl. Beschichtungen werden häufig nach ISO 4042 (galvanisch) oder ISO 10683 (Zinklamelle) spezifiziert.
+
+#### Einkauf bei ZUFEK
+
+Praktische Bedingungen für ein Angebot über Sonderschrauben. Im Angebot genannte Punkte haben Vorrang vor dieser Übersicht.
+
+Seit 2005
+
+Dalang, Dongguan, China
+
+Kaltumformung, CNC- und Langdrehen
+
+CCD-Bildverarbeitungsprüfung
+
+Projekte in der Bauteil-Lieferkette für Fahrzeuganwendungen
+
+Muster Werkzeug und Muster dauern nach Zeichnungsprüfung und Angebotsbestätigung etwa 10–15 Tage. Wiederholaufträge Die Lieferzeit für Folgeaufträge wird je Teil und Menge angeboten. Die Monatskapazität beträgt über das gesamte Produktspektrum etwa mehrere Millionen Teile. Mindestbestellmenge Hängt vom Fertigungsweg ab: Kaltgeformte Teile erfordern meist größere Lose als gedrehte Teile. Die Menge wird im Angebot bestätigt. Benötigte Unterlagen 2D-Zeichnung (PDF) und 3D-Modell (STEP), Werkstoff und Oberfläche, Muster- und Jahresmenge sowie die kritischen Merkmale, die Sie prüfen werden. Dokumente Nennen Sie die benötigten Dokumente, etwa einen Maßbericht oder ein Werkstoffzeugnis EN 10204 3.1, damit sie im Angebot berücksichtigt werden. Lieferbedingungen Nennen Sie Ihre bevorzugten Incoterms und den Bestimmungsort; das Angebot nennt die vereinbarten Bedingungen.
 
 VERBUNDENE SPEZIFIKATIONSTHEMEN
 
@@ -3890,7 +4710,7 @@ Die Kupferfestigkeit variiert erheblich je nach Legierung, Produktform und Härt
 
 ### Schrauben mit feiner und extrafeiner Steigung nach technischer Zeichnung
 Source: https://zufek.net/de/products/fine-thread-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 SPEZIELLE GEWINDE UND SCHÄFTE
 
@@ -3978,6 +4798,30 @@ Eine feine Steigung allein garantiert keinen Widerstand gegen Lockerung. Geben S
 
 Die Anfertigung der Muster einschließlich Werkzeugbau dauert üblicherweise etwa 10–15 Tage. Der Termin wird nach Zeichnungsprüfung und Abstimmung der Musterspezifikation bestätigt. Materialverfügbarkeit, Sonderbehandlungen und Prüfanforderungen können den Termin beeinflussen. Der Beginn der vereinbarten Frist ist im Angebot festzuhalten. Musterfreigabe und Liefertermin der Serienfertigung sind getrennte Meilensteine.
 
+#### Referenzwerte für Spezifikationen
+
+Typische und anspruchsvolle Anforderungen, die Zeichnungen für diese Teileart häufig festlegen, mit der maßgeblichen Norm. Es handelt sich um Branchenreferenzwerte, nicht um eine zugesicherte Fähigkeit von ZUFEK: Die für Ihr Teil erreichbaren Werte werden in der Zeichnungsprüfung bestätigt und im Angebot angegeben.
+
+Parameter Typische Anforderung Anspruchsvolle Anforderung (Beispiel) Referenz
+
+Gewindeprofil Metrisches ISO-Feingewinde, 6g Sondersteigung oder Sonderprofil mit zeichnungsgerecht gefertigten Gewindelehren ISO 261, ISO 965-1
+
+Toleranz Außengewinde 6g 4h oder 5h4h, wenn Passung oder Sicherung kritisch ist, geprüft mit Gut-/Ausschuss-Gewinderinglehren ISO 965-1, ISO 1502
+
+Festigkeitsklasse, C- und legierter Stahl 8.8 10.9 oder 12.9, mit Prüfung der Oberflächen- und Kernhärte ISO 898-1
+
+Festigkeitsklasse, nichtrostender Stahl A2-70 A4-80 ISO 3506-1
+
+Korrosionsschutz Galvanisch verzinkt mit Passivierung Zinklamelle, z. B. 720 h neutraler Salzsprühnebel ohne Rotrost ISO 4042, 10683, 9227
+
+Beherrschung der Wasserstoffversprödung Risikobewertung für galvanisch beschichtete Teile Tempern nach dem Beschichten bei Teilen ab 320 HV (Klasse 10.9 und höher) ISO 4042
+
+Maßprüfung Stichprobenplan für kritische Merkmale 100% CCD-Sortierung der vereinbarten kritischen Merkmale mit Messaufzeichnungen ISO 2859-1
+
+Technische Sauberkeit Keine sichtbaren Ölrückstände oder Späne Partikelgrenzwerte nach Größenklassen, Extraktion und Analyse nach ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Freigabedokumente Maßbericht und Werkstoffzeugnis PPAP-Vorlage Stufe 3 mit Zeugnis EN 10204 3.1 AIAG PPAP, EN 10204
+
 #### Normbezüge
 
 Sonderteile dieser Familie werden häufig von den folgenden Normen abgeleitet. Sie dienen als gemeinsamer Ausgangspunkt; die freigegebene Zeichnung legt fest, ob und wo das Teil einer Norm folgt.
@@ -3987,6 +4831,22 @@ Norm Inhalt
 ISO 261 / ISO 262 Metrisches ISO-Gewinde: Gesamtübersicht und ausgewählte Größen einschließlich Feingewinde.
 
 Festigkeitsklassen: ISO 898-1 für C- und legierten Stahl, ISO 3506-1 für nichtrostenden Stahl. Beschichtungen werden häufig nach ISO 4042 (galvanisch) oder ISO 10683 (Zinklamelle) spezifiziert.
+
+#### Einkauf bei ZUFEK
+
+Praktische Bedingungen für ein Angebot über Sonderschrauben. Im Angebot genannte Punkte haben Vorrang vor dieser Übersicht.
+
+Seit 2005
+
+Dalang, Dongguan, China
+
+Kaltumformung, CNC- und Langdrehen
+
+CCD-Bildverarbeitungsprüfung
+
+Projekte in der Bauteil-Lieferkette für Fahrzeuganwendungen
+
+Muster Werkzeug und Muster dauern nach Zeichnungsprüfung und Angebotsbestätigung etwa 10–15 Tage. Wiederholaufträge Die Lieferzeit für Folgeaufträge wird je Teil und Menge angeboten. Die Monatskapazität beträgt über das gesamte Produktspektrum etwa mehrere Millionen Teile. Mindestbestellmenge Hängt vom Fertigungsweg ab: Kaltgeformte Teile erfordern meist größere Lose als gedrehte Teile. Die Menge wird im Angebot bestätigt. Benötigte Unterlagen 2D-Zeichnung (PDF) und 3D-Modell (STEP), Werkstoff und Oberfläche, Muster- und Jahresmenge sowie die kritischen Merkmale, die Sie prüfen werden. Dokumente Nennen Sie die benötigten Dokumente, etwa einen Maßbericht oder ein Werkstoffzeugnis EN 10204 3.1, damit sie im Angebot berücksichtigt werden. Lieferbedingungen Nennen Sie Ihre bevorzugten Incoterms und den Bestimmungsort; das Angebot nennt die vereinbarten Bedingungen.
 
 VERBUNDENE SPEZIFIKATIONSTHEMEN
 
@@ -4008,7 +4868,7 @@ Kommerziell reine Güteklasse 2 und Ti-6Al-4V sind unterschiedliche Materialien.
 
 ### Spezielle und zusammengesetzte Gewindeprofile gemäß technischer Zeichnung
 Source: https://zufek.net/de/products/special-thread-profiles/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 SPEZIELLE GEWINDE UND SCHÄFTE
 
@@ -4096,6 +4956,46 @@ Die Selbsthemmung hängt von der Geometrie, der Reibung und den Betriebsbedingun
 
 Die Anfertigung der Muster einschließlich Werkzeugbau dauert üblicherweise etwa 10–15 Tage. Der Termin wird nach Zeichnungsprüfung und Abstimmung der Musterspezifikation bestätigt. Materialverfügbarkeit, Sonderbehandlungen und Prüfanforderungen können den Termin beeinflussen. Der Beginn der vereinbarten Frist ist im Angebot festzuhalten. Musterfreigabe und Liefertermin der Serienfertigung sind getrennte Meilensteine.
 
+#### Referenzwerte für Spezifikationen
+
+Typische und anspruchsvolle Anforderungen, die Zeichnungen für diese Teileart häufig festlegen, mit der maßgeblichen Norm. Es handelt sich um Branchenreferenzwerte, nicht um eine zugesicherte Fähigkeit von ZUFEK: Die für Ihr Teil erreichbaren Werte werden in der Zeichnungsprüfung bestätigt und im Angebot angegeben.
+
+Parameter Typische Anforderung Anspruchsvolle Anforderung (Beispiel) Referenz
+
+Gewindeprofil Metrisches ISO-Feingewinde, 6g Sondersteigung oder Sonderprofil mit zeichnungsgerecht gefertigten Gewindelehren ISO 261, ISO 965-1
+
+Toleranz Außengewinde 6g 4h oder 5h4h, wenn Passung oder Sicherung kritisch ist, geprüft mit Gut-/Ausschuss-Gewinderinglehren ISO 965-1, ISO 1502
+
+Festigkeitsklasse, C- und legierter Stahl 8.8 10.9 oder 12.9, mit Prüfung der Oberflächen- und Kernhärte ISO 898-1
+
+Festigkeitsklasse, nichtrostender Stahl A2-70 A4-80 ISO 3506-1
+
+Korrosionsschutz Galvanisch verzinkt mit Passivierung Zinklamelle, z. B. 720 h neutraler Salzsprühnebel ohne Rotrost ISO 4042, 10683, 9227
+
+Beherrschung der Wasserstoffversprödung Risikobewertung für galvanisch beschichtete Teile Tempern nach dem Beschichten bei Teilen ab 320 HV (Klasse 10.9 und höher) ISO 4042
+
+Maßprüfung Stichprobenplan für kritische Merkmale 100% CCD-Sortierung der vereinbarten kritischen Merkmale mit Messaufzeichnungen ISO 2859-1
+
+Technische Sauberkeit Keine sichtbaren Ölrückstände oder Späne Partikelgrenzwerte nach Größenklassen, Extraktion und Analyse nach ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Freigabedokumente Maßbericht und Werkstoffzeugnis PPAP-Vorlage Stufe 3 mit Zeugnis EN 10204 3.1 AIAG PPAP, EN 10204
+
+#### Einkauf bei ZUFEK
+
+Praktische Bedingungen für ein Angebot über Sonderschrauben. Im Angebot genannte Punkte haben Vorrang vor dieser Übersicht.
+
+Seit 2005
+
+Dalang, Dongguan, China
+
+Kaltumformung, CNC- und Langdrehen
+
+CCD-Bildverarbeitungsprüfung
+
+Projekte in der Bauteil-Lieferkette für Fahrzeuganwendungen
+
+Muster Werkzeug und Muster dauern nach Zeichnungsprüfung und Angebotsbestätigung etwa 10–15 Tage. Wiederholaufträge Die Lieferzeit für Folgeaufträge wird je Teil und Menge angeboten. Die Monatskapazität beträgt über das gesamte Produktspektrum etwa mehrere Millionen Teile. Mindestbestellmenge Hängt vom Fertigungsweg ab: Kaltgeformte Teile erfordern meist größere Lose als gedrehte Teile. Die Menge wird im Angebot bestätigt. Benötigte Unterlagen 2D-Zeichnung (PDF) und 3D-Modell (STEP), Werkstoff und Oberfläche, Muster- und Jahresmenge sowie die kritischen Merkmale, die Sie prüfen werden. Dokumente Nennen Sie die benötigten Dokumente, etwa einen Maßbericht oder ein Werkstoffzeugnis EN 10204 3.1, damit sie im Angebot berücksichtigt werden. Lieferbedingungen Nennen Sie Ihre bevorzugten Incoterms und den Bestimmungsort; das Angebot nennt die vereinbarten Bedingungen.
+
 VERBUNDENE SPEZIFIKATIONSTHEMEN
 
 #### Verbinden Sie das Teil mit seinen Anforderungen.
@@ -4110,7 +5010,7 @@ Die Stärke ändert sich mit der Zusammensetzung und dem Temperament. Das folgen
 
 ### Selbstschneidende Schrauben mit modifizierter Spitze gemäß technischer Zeichnung
 Source: https://zufek.net/de/products/modified-tip-self-tapping-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 SPEZIELLE GEWINDE UND SCHÄFTE
 
@@ -4196,6 +5096,30 @@ Schneidspitzen können Späne erzeugen. Die Kontrolle von Trümmern und Durchbr�
 
 Die Anfertigung der Muster einschließlich Werkzeugbau dauert üblicherweise etwa 10–15 Tage. Der Termin wird nach Zeichnungsprüfung und Abstimmung der Musterspezifikation bestätigt. Materialverfügbarkeit, Sonderbehandlungen und Prüfanforderungen können den Termin beeinflussen. Der Beginn der vereinbarten Frist ist im Angebot festzuhalten. Musterfreigabe und Liefertermin der Serienfertigung sind getrennte Meilensteine.
 
+#### Referenzwerte für Spezifikationen
+
+Typische und anspruchsvolle Anforderungen, die Zeichnungen für diese Teileart häufig festlegen, mit der maßgeblichen Norm. Es handelt sich um Branchenreferenzwerte, nicht um eine zugesicherte Fähigkeit von ZUFEK: Die für Ihr Teil erreichbaren Werte werden in der Zeichnungsprüfung bestätigt und im Angebot angegeben.
+
+Parameter Typische Anforderung Anspruchsvolle Anforderung (Beispiel) Referenz
+
+Einsatzhärtung und Drehmomentprüfungen Einsatzgehärtet nach ISO 2702 Einsatzhärtetiefe, Oberflächen- und Kernhärte je Los aufgezeichnet, mit Eindreh- und Bruchdrehmomentprüfung ISO 2702
+
+Toleranz Außengewinde 6g 4h oder 5h4h, wenn Passung oder Sicherung kritisch ist, geprüft mit Gut-/Ausschuss-Gewinderinglehren ISO 965-1, ISO 1502
+
+Festigkeitsklasse, C- und legierter Stahl 8.8 10.9 oder 12.9, mit Prüfung der Oberflächen- und Kernhärte ISO 898-1
+
+Festigkeitsklasse, nichtrostender Stahl A2-70 A4-80 ISO 3506-1
+
+Korrosionsschutz Galvanisch verzinkt mit Passivierung Zinklamelle, z. B. 720 h neutraler Salzsprühnebel ohne Rotrost ISO 4042, 10683, 9227
+
+Beherrschung der Wasserstoffversprödung Risikobewertung für galvanisch beschichtete Teile Tempern nach dem Beschichten bei Teilen ab 320 HV (Klasse 10.9 und höher) ISO 4042
+
+Maßprüfung Stichprobenplan für kritische Merkmale 100% CCD-Sortierung der vereinbarten kritischen Merkmale mit Messaufzeichnungen ISO 2859-1
+
+Technische Sauberkeit Keine sichtbaren Ölrückstände oder Späne Partikelgrenzwerte nach Größenklassen, Extraktion und Analyse nach ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Freigabedokumente Maßbericht und Werkstoffzeugnis PPAP-Vorlage Stufe 3 mit Zeugnis EN 10204 3.1 AIAG PPAP, EN 10204
+
 #### Normbezüge
 
 Sonderteile dieser Familie werden häufig von den folgenden Normen abgeleitet. Sie dienen als gemeinsamer Ausgangspunkt; die freigegebene Zeichnung legt fest, ob und wo das Teil einer Norm folgt.
@@ -4205,6 +5129,22 @@ Norm Inhalt
 ISO 1478 Gewindeprofil für Blechschrauben. Genormte Kopf- und Antriebsvarianten regeln Normen wie ISO 7049.
 
 Festigkeitsklassen: ISO 898-1 für C- und legierten Stahl, ISO 3506-1 für nichtrostenden Stahl. Beschichtungen werden häufig nach ISO 4042 (galvanisch) oder ISO 10683 (Zinklamelle) spezifiziert.
+
+#### Einkauf bei ZUFEK
+
+Praktische Bedingungen für ein Angebot über Sonderschrauben. Im Angebot genannte Punkte haben Vorrang vor dieser Übersicht.
+
+Seit 2005
+
+Dalang, Dongguan, China
+
+Kaltumformung, CNC- und Langdrehen
+
+CCD-Bildverarbeitungsprüfung
+
+Projekte in der Bauteil-Lieferkette für Fahrzeuganwendungen
+
+Muster Werkzeug und Muster dauern nach Zeichnungsprüfung und Angebotsbestätigung etwa 10–15 Tage. Wiederholaufträge Die Lieferzeit für Folgeaufträge wird je Teil und Menge angeboten. Die Monatskapazität beträgt über das gesamte Produktspektrum etwa mehrere Millionen Teile. Mindestbestellmenge Hängt vom Fertigungsweg ab: Kaltgeformte Teile erfordern meist größere Lose als gedrehte Teile. Die Menge wird im Angebot bestätigt. Benötigte Unterlagen 2D-Zeichnung (PDF) und 3D-Modell (STEP), Werkstoff und Oberfläche, Muster- und Jahresmenge sowie die kritischen Merkmale, die Sie prüfen werden. Dokumente Nennen Sie die benötigten Dokumente, etwa einen Maßbericht oder ein Werkstoffzeugnis EN 10204 3.1, damit sie im Angebot berücksichtigt werden. Lieferbedingungen Nennen Sie Ihre bevorzugten Incoterms und den Bestimmungsort; das Angebot nennt die vereinbarten Bedingungen.
 
 VERBUNDENE SPEZIFIKATIONSTHEMEN
 
@@ -4220,7 +5160,7 @@ WERKSTOFF UND ENDZUSTAND
 
 ### Schrauben mit reduziertem und variablem Schaft gemäß technischer Zeichnung
 Source: https://zufek.net/de/products/reduced-shank-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 SPEZIELLE GEWINDE UND SCHÄFTE
 
@@ -4306,9 +5246,49 @@ Ein reduzierter Schaft verhindert nicht automatisch eine Rissbildung. Stellen Si
 
 Die Anfertigung der Muster einschließlich Werkzeugbau dauert üblicherweise etwa 10–15 Tage. Der Termin wird nach Zeichnungsprüfung und Abstimmung der Musterspezifikation bestätigt. Materialverfügbarkeit, Sonderbehandlungen und Prüfanforderungen können den Termin beeinflussen. Der Beginn der vereinbarten Frist ist im Angebot festzuhalten. Musterfreigabe und Liefertermin der Serienfertigung sind getrennte Meilensteine.
 
+#### Referenzwerte für Spezifikationen
+
+Typische und anspruchsvolle Anforderungen, die Zeichnungen für diese Teileart häufig festlegen, mit der maßgeblichen Norm. Es handelt sich um Branchenreferenzwerte, nicht um eine zugesicherte Fähigkeit von ZUFEK: Die für Ihr Teil erreichbaren Werte werden in der Zeichnungsprüfung bestätigt und im Angebot angegeben.
+
+Parameter Typische Anforderung Anspruchsvolle Anforderung (Beispiel) Referenz
+
+Koaxialität Schulter zu Gewinde Ø0.1 mm Ø0.02–0.05 mm ISO 1101
+
+Toleranz Außengewinde 6g 4h oder 5h4h, wenn Passung oder Sicherung kritisch ist, geprüft mit Gut-/Ausschuss-Gewinderinglehren ISO 965-1, ISO 1502
+
+Festigkeitsklasse, C- und legierter Stahl 8.8 10.9 oder 12.9, mit Prüfung der Oberflächen- und Kernhärte ISO 898-1
+
+Festigkeitsklasse, nichtrostender Stahl A2-70 A4-80 ISO 3506-1
+
+Korrosionsschutz Galvanisch verzinkt mit Passivierung Zinklamelle, z. B. 720 h neutraler Salzsprühnebel ohne Rotrost ISO 4042, 10683, 9227
+
+Beherrschung der Wasserstoffversprödung Risikobewertung für galvanisch beschichtete Teile Tempern nach dem Beschichten bei Teilen ab 320 HV (Klasse 10.9 und höher) ISO 4042
+
+Maßprüfung Stichprobenplan für kritische Merkmale 100% CCD-Sortierung der vereinbarten kritischen Merkmale mit Messaufzeichnungen ISO 2859-1
+
+Technische Sauberkeit Keine sichtbaren Ölrückstände oder Späne Partikelgrenzwerte nach Größenklassen, Extraktion und Analyse nach ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Freigabedokumente Maßbericht und Werkstoffzeugnis PPAP-Vorlage Stufe 3 mit Zeugnis EN 10204 3.1 AIAG PPAP, EN 10204
+
+#### Einkauf bei ZUFEK
+
+Praktische Bedingungen für ein Angebot über Sonderschrauben. Im Angebot genannte Punkte haben Vorrang vor dieser Übersicht.
+
+Seit 2005
+
+Dalang, Dongguan, China
+
+Kaltumformung, CNC- und Langdrehen
+
+CCD-Bildverarbeitungsprüfung
+
+Projekte in der Bauteil-Lieferkette für Fahrzeuganwendungen
+
+Muster Werkzeug und Muster dauern nach Zeichnungsprüfung und Angebotsbestätigung etwa 10–15 Tage. Wiederholaufträge Die Lieferzeit für Folgeaufträge wird je Teil und Menge angeboten. Die Monatskapazität beträgt über das gesamte Produktspektrum etwa mehrere Millionen Teile. Mindestbestellmenge Hängt vom Fertigungsweg ab: Kaltgeformte Teile erfordern meist größere Lose als gedrehte Teile. Die Menge wird im Angebot bestätigt. Benötigte Unterlagen 2D-Zeichnung (PDF) und 3D-Modell (STEP), Werkstoff und Oberfläche, Muster- und Jahresmenge sowie die kritischen Merkmale, die Sie prüfen werden. Dokumente Nennen Sie die benötigten Dokumente, etwa einen Maßbericht oder ein Werkstoffzeugnis EN 10204 3.1, damit sie im Angebot berücksichtigt werden. Lieferbedingungen Nennen Sie Ihre bevorzugten Incoterms und den Bestimmungsort; das Angebot nennt die vereinbarten Bedingungen.
+
 ### Schrauben mit konischem Schaft und Kegel gemäß technischer Zeichnung
 Source: https://zufek.net/de/products/tapered-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 SPEZIELLE GEWINDE UND SCHÄFTE
 
@@ -4396,9 +5376,47 @@ Die Dichtungsleistung erfordert ein abgestimmtes Design und eine entsprechende �
 
 Die Anfertigung der Muster einschließlich Werkzeugbau dauert üblicherweise etwa 10–15 Tage. Der Termin wird nach Zeichnungsprüfung und Abstimmung der Musterspezifikation bestätigt. Materialverfügbarkeit, Sonderbehandlungen und Prüfanforderungen können den Termin beeinflussen. Der Beginn der vereinbarten Frist ist im Angebot festzuhalten. Musterfreigabe und Liefertermin der Serienfertigung sind getrennte Meilensteine.
 
+#### Referenzwerte für Spezifikationen
+
+Typische und anspruchsvolle Anforderungen, die Zeichnungen für diese Teileart häufig festlegen, mit der maßgeblichen Norm. Es handelt sich um Branchenreferenzwerte, nicht um eine zugesicherte Fähigkeit von ZUFEK: Die für Ihr Teil erreichbaren Werte werden in der Zeichnungsprüfung bestätigt und im Angebot angegeben.
+
+Parameter Typische Anforderung Anspruchsvolle Anforderung (Beispiel) Referenz
+
+Toleranz Außengewinde 6g 4h oder 5h4h, wenn Passung oder Sicherung kritisch ist, geprüft mit Gut-/Ausschuss-Gewinderinglehren ISO 965-1, ISO 1502
+
+Festigkeitsklasse, C- und legierter Stahl 8.8 10.9 oder 12.9, mit Prüfung der Oberflächen- und Kernhärte ISO 898-1
+
+Festigkeitsklasse, nichtrostender Stahl A2-70 A4-80 ISO 3506-1
+
+Korrosionsschutz Galvanisch verzinkt mit Passivierung Zinklamelle, z. B. 720 h neutraler Salzsprühnebel ohne Rotrost ISO 4042, 10683, 9227
+
+Beherrschung der Wasserstoffversprödung Risikobewertung für galvanisch beschichtete Teile Tempern nach dem Beschichten bei Teilen ab 320 HV (Klasse 10.9 und höher) ISO 4042
+
+Maßprüfung Stichprobenplan für kritische Merkmale 100% CCD-Sortierung der vereinbarten kritischen Merkmale mit Messaufzeichnungen ISO 2859-1
+
+Technische Sauberkeit Keine sichtbaren Ölrückstände oder Späne Partikelgrenzwerte nach Größenklassen, Extraktion und Analyse nach ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Freigabedokumente Maßbericht und Werkstoffzeugnis PPAP-Vorlage Stufe 3 mit Zeugnis EN 10204 3.1 AIAG PPAP, EN 10204
+
+#### Einkauf bei ZUFEK
+
+Praktische Bedingungen für ein Angebot über Sonderschrauben. Im Angebot genannte Punkte haben Vorrang vor dieser Übersicht.
+
+Seit 2005
+
+Dalang, Dongguan, China
+
+Kaltumformung, CNC- und Langdrehen
+
+CCD-Bildverarbeitungsprüfung
+
+Projekte in der Bauteil-Lieferkette für Fahrzeuganwendungen
+
+Muster Werkzeug und Muster dauern nach Zeichnungsprüfung und Angebotsbestätigung etwa 10–15 Tage. Wiederholaufträge Die Lieferzeit für Folgeaufträge wird je Teil und Menge angeboten. Die Monatskapazität beträgt über das gesamte Produktspektrum etwa mehrere Millionen Teile. Mindestbestellmenge Hängt vom Fertigungsweg ab: Kaltgeformte Teile erfordern meist größere Lose als gedrehte Teile. Die Menge wird im Angebot bestätigt. Benötigte Unterlagen 2D-Zeichnung (PDF) und 3D-Modell (STEP), Werkstoff und Oberfläche, Muster- und Jahresmenge sowie die kritischen Merkmale, die Sie prüfen werden. Dokumente Nennen Sie die benötigten Dokumente, etwa einen Maßbericht oder ein Werkstoffzeugnis EN 10204 3.1, damit sie im Angebot berücksichtigt werden. Lieferbedingungen Nennen Sie Ihre bevorzugten Incoterms und den Bestimmungsort; das Angebot nennt die vereinbarten Bedingungen.
+
 ### Schrauben mit integrierten Fixierstiften gemäß technischer Zeichnung
 Source: https://zufek.net/de/products/locating-pin-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 VERBINDUNGSSTRUKTUREN
 
@@ -4486,9 +5504,53 @@ Geben Sie das passende Loch und die Montagerichtung an. Bestätigen Sie, welche 
 
 Die Anfertigung der Muster einschließlich Werkzeugbau dauert üblicherweise etwa 10–15 Tage. Der Termin wird nach Zeichnungsprüfung und Abstimmung der Musterspezifikation bestätigt. Materialverfügbarkeit, Sonderbehandlungen und Prüfanforderungen können den Termin beeinflussen. Der Beginn der vereinbarten Frist ist im Angebot festzuhalten. Musterfreigabe und Liefertermin der Serienfertigung sind getrennte Meilensteine.
 
+#### Referenzwerte für Spezifikationen
+
+Typische und anspruchsvolle Anforderungen, die Zeichnungen für diese Teileart häufig festlegen, mit der maßgeblichen Norm. Es handelt sich um Branchenreferenzwerte, nicht um eine zugesicherte Fähigkeit von ZUFEK: Die für Ihr Teil erreichbaren Werte werden in der Zeichnungsprüfung bestätigt und im Angebot angegeben.
+
+Parameter Typische Anforderung Anspruchsvolle Anforderung (Beispiel) Referenz
+
+Toleranz Schulterdurchmesser f9 h8, h7 oder g6 bei geschliffener Schulter ISO 7379, ISO 286-2
+
+Oberflächenrauheit der Schulter Ra 1.6–3.2 µm (gedreht) Ra 0.4–0.8 µm (geschliffen) ISO 21920-2
+
+Koaxialität Schulter zu Gewinde Ø0.1 mm Ø0.02–0.05 mm ISO 1101
+
+Toleranz Außengewinde 6g 4h oder 5h4h, wenn Passung oder Sicherung kritisch ist, geprüft mit Gut-/Ausschuss-Gewinderinglehren ISO 965-1, ISO 1502
+
+Festigkeitsklasse, C- und legierter Stahl 8.8 10.9 oder 12.9, mit Prüfung der Oberflächen- und Kernhärte ISO 898-1
+
+Festigkeitsklasse, nichtrostender Stahl A2-70 A4-80 ISO 3506-1
+
+Korrosionsschutz Galvanisch verzinkt mit Passivierung Zinklamelle, z. B. 720 h neutraler Salzsprühnebel ohne Rotrost ISO 4042, 10683, 9227
+
+Beherrschung der Wasserstoffversprödung Risikobewertung für galvanisch beschichtete Teile Tempern nach dem Beschichten bei Teilen ab 320 HV (Klasse 10.9 und höher) ISO 4042
+
+Maßprüfung Stichprobenplan für kritische Merkmale 100% CCD-Sortierung der vereinbarten kritischen Merkmale mit Messaufzeichnungen ISO 2859-1
+
+Technische Sauberkeit Keine sichtbaren Ölrückstände oder Späne Partikelgrenzwerte nach Größenklassen, Extraktion und Analyse nach ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Freigabedokumente Maßbericht und Werkstoffzeugnis PPAP-Vorlage Stufe 3 mit Zeugnis EN 10204 3.1 AIAG PPAP, EN 10204
+
+#### Einkauf bei ZUFEK
+
+Praktische Bedingungen für ein Angebot über Sonderschrauben. Im Angebot genannte Punkte haben Vorrang vor dieser Übersicht.
+
+Seit 2005
+
+Dalang, Dongguan, China
+
+Kaltumformung, CNC- und Langdrehen
+
+CCD-Bildverarbeitungsprüfung
+
+Projekte in der Bauteil-Lieferkette für Fahrzeuganwendungen
+
+Muster Werkzeug und Muster dauern nach Zeichnungsprüfung und Angebotsbestätigung etwa 10–15 Tage. Wiederholaufträge Die Lieferzeit für Folgeaufträge wird je Teil und Menge angeboten. Die Monatskapazität beträgt über das gesamte Produktspektrum etwa mehrere Millionen Teile. Mindestbestellmenge Hängt vom Fertigungsweg ab: Kaltgeformte Teile erfordern meist größere Lose als gedrehte Teile. Die Menge wird im Angebot bestätigt. Benötigte Unterlagen 2D-Zeichnung (PDF) und 3D-Modell (STEP), Werkstoff und Oberfläche, Muster- und Jahresmenge sowie die kritischen Merkmale, die Sie prüfen werden. Dokumente Nennen Sie die benötigten Dokumente, etwa einen Maßbericht oder ein Werkstoffzeugnis EN 10204 3.1, damit sie im Angebot berücksichtigt werden. Lieferbedingungen Nennen Sie Ihre bevorzugten Incoterms und den Bestimmungsort; das Angebot nennt die vereinbarten Bedingungen.
+
 ### Doppelseitige Schulterschrauben gemäß technischer Zeichnung
 Source: https://zufek.net/de/products/double-ended-shoulder-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 VERBINDUNGSSTRUKTUREN
 
@@ -4574,9 +5636,53 @@ Fügen Sie beide passenden Komponenten bei und erklären Sie, welches Ende zuers
 
 Die Anfertigung der Muster einschließlich Werkzeugbau dauert üblicherweise etwa 10–15 Tage. Der Termin wird nach Zeichnungsprüfung und Abstimmung der Musterspezifikation bestätigt. Materialverfügbarkeit, Sonderbehandlungen und Prüfanforderungen können den Termin beeinflussen. Der Beginn der vereinbarten Frist ist im Angebot festzuhalten. Musterfreigabe und Liefertermin der Serienfertigung sind getrennte Meilensteine.
 
+#### Referenzwerte für Spezifikationen
+
+Typische und anspruchsvolle Anforderungen, die Zeichnungen für diese Teileart häufig festlegen, mit der maßgeblichen Norm. Es handelt sich um Branchenreferenzwerte, nicht um eine zugesicherte Fähigkeit von ZUFEK: Die für Ihr Teil erreichbaren Werte werden in der Zeichnungsprüfung bestätigt und im Angebot angegeben.
+
+Parameter Typische Anforderung Anspruchsvolle Anforderung (Beispiel) Referenz
+
+Toleranz Schulterdurchmesser f9 h8, h7 oder g6 bei geschliffener Schulter ISO 7379, ISO 286-2
+
+Oberflächenrauheit der Schulter Ra 1.6–3.2 µm (gedreht) Ra 0.4–0.8 µm (geschliffen) ISO 21920-2
+
+Koaxialität Schulter zu Gewinde Ø0.1 mm Ø0.02–0.05 mm ISO 1101
+
+Toleranz Außengewinde 6g 4h oder 5h4h, wenn Passung oder Sicherung kritisch ist, geprüft mit Gut-/Ausschuss-Gewinderinglehren ISO 965-1, ISO 1502
+
+Festigkeitsklasse, C- und legierter Stahl 8.8 10.9 oder 12.9, mit Prüfung der Oberflächen- und Kernhärte ISO 898-1
+
+Festigkeitsklasse, nichtrostender Stahl A2-70 A4-80 ISO 3506-1
+
+Korrosionsschutz Galvanisch verzinkt mit Passivierung Zinklamelle, z. B. 720 h neutraler Salzsprühnebel ohne Rotrost ISO 4042, 10683, 9227
+
+Beherrschung der Wasserstoffversprödung Risikobewertung für galvanisch beschichtete Teile Tempern nach dem Beschichten bei Teilen ab 320 HV (Klasse 10.9 und höher) ISO 4042
+
+Maßprüfung Stichprobenplan für kritische Merkmale 100% CCD-Sortierung der vereinbarten kritischen Merkmale mit Messaufzeichnungen ISO 2859-1
+
+Technische Sauberkeit Keine sichtbaren Ölrückstände oder Späne Partikelgrenzwerte nach Größenklassen, Extraktion und Analyse nach ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Freigabedokumente Maßbericht und Werkstoffzeugnis PPAP-Vorlage Stufe 3 mit Zeugnis EN 10204 3.1 AIAG PPAP, EN 10204
+
+#### Einkauf bei ZUFEK
+
+Praktische Bedingungen für ein Angebot über Sonderschrauben. Im Angebot genannte Punkte haben Vorrang vor dieser Übersicht.
+
+Seit 2005
+
+Dalang, Dongguan, China
+
+Kaltumformung, CNC- und Langdrehen
+
+CCD-Bildverarbeitungsprüfung
+
+Projekte in der Bauteil-Lieferkette für Fahrzeuganwendungen
+
+Muster Werkzeug und Muster dauern nach Zeichnungsprüfung und Angebotsbestätigung etwa 10–15 Tage. Wiederholaufträge Die Lieferzeit für Folgeaufträge wird je Teil und Menge angeboten. Die Monatskapazität beträgt über das gesamte Produktspektrum etwa mehrere Millionen Teile. Mindestbestellmenge Hängt vom Fertigungsweg ab: Kaltgeformte Teile erfordern meist größere Lose als gedrehte Teile. Die Menge wird im Angebot bestätigt. Benötigte Unterlagen 2D-Zeichnung (PDF) und 3D-Modell (STEP), Werkstoff und Oberfläche, Muster- und Jahresmenge sowie die kritischen Merkmale, die Sie prüfen werden. Dokumente Nennen Sie die benötigten Dokumente, etwa einen Maßbericht oder ein Werkstoffzeugnis EN 10204 3.1, damit sie im Angebot berücksichtigt werden. Lieferbedingungen Nennen Sie Ihre bevorzugten Incoterms und den Bestimmungsort; das Angebot nennt die vereinbarten Bedingungen.
+
 ### Kreuzgebohrte Schrauben und Kopflochschrauben gemäß technischer Zeichnung
 Source: https://zufek.net/de/products/cross-drilled-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 VERBINDUNGSSTRUKTUREN
 
@@ -4664,9 +5770,47 @@ Geben Sie die vorgesehene Rückhaltemethode und die Belastungsanforderungen an. 
 
 Die Anfertigung der Muster einschließlich Werkzeugbau dauert üblicherweise etwa 10–15 Tage. Der Termin wird nach Zeichnungsprüfung und Abstimmung der Musterspezifikation bestätigt. Materialverfügbarkeit, Sonderbehandlungen und Prüfanforderungen können den Termin beeinflussen. Der Beginn der vereinbarten Frist ist im Angebot festzuhalten. Musterfreigabe und Liefertermin der Serienfertigung sind getrennte Meilensteine.
 
+#### Referenzwerte für Spezifikationen
+
+Typische und anspruchsvolle Anforderungen, die Zeichnungen für diese Teileart häufig festlegen, mit der maßgeblichen Norm. Es handelt sich um Branchenreferenzwerte, nicht um eine zugesicherte Fähigkeit von ZUFEK: Die für Ihr Teil erreichbaren Werte werden in der Zeichnungsprüfung bestätigt und im Angebot angegeben.
+
+Parameter Typische Anforderung Anspruchsvolle Anforderung (Beispiel) Referenz
+
+Toleranz Außengewinde 6g 4h oder 5h4h, wenn Passung oder Sicherung kritisch ist, geprüft mit Gut-/Ausschuss-Gewinderinglehren ISO 965-1, ISO 1502
+
+Festigkeitsklasse, C- und legierter Stahl 8.8 10.9 oder 12.9, mit Prüfung der Oberflächen- und Kernhärte ISO 898-1
+
+Festigkeitsklasse, nichtrostender Stahl A2-70 A4-80 ISO 3506-1
+
+Korrosionsschutz Galvanisch verzinkt mit Passivierung Zinklamelle, z. B. 720 h neutraler Salzsprühnebel ohne Rotrost ISO 4042, 10683, 9227
+
+Beherrschung der Wasserstoffversprödung Risikobewertung für galvanisch beschichtete Teile Tempern nach dem Beschichten bei Teilen ab 320 HV (Klasse 10.9 und höher) ISO 4042
+
+Maßprüfung Stichprobenplan für kritische Merkmale 100% CCD-Sortierung der vereinbarten kritischen Merkmale mit Messaufzeichnungen ISO 2859-1
+
+Technische Sauberkeit Keine sichtbaren Ölrückstände oder Späne Partikelgrenzwerte nach Größenklassen, Extraktion und Analyse nach ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Freigabedokumente Maßbericht und Werkstoffzeugnis PPAP-Vorlage Stufe 3 mit Zeugnis EN 10204 3.1 AIAG PPAP, EN 10204
+
+#### Einkauf bei ZUFEK
+
+Praktische Bedingungen für ein Angebot über Sonderschrauben. Im Angebot genannte Punkte haben Vorrang vor dieser Übersicht.
+
+Seit 2005
+
+Dalang, Dongguan, China
+
+Kaltumformung, CNC- und Langdrehen
+
+CCD-Bildverarbeitungsprüfung
+
+Projekte in der Bauteil-Lieferkette für Fahrzeuganwendungen
+
+Muster Werkzeug und Muster dauern nach Zeichnungsprüfung und Angebotsbestätigung etwa 10–15 Tage. Wiederholaufträge Die Lieferzeit für Folgeaufträge wird je Teil und Menge angeboten. Die Monatskapazität beträgt über das gesamte Produktspektrum etwa mehrere Millionen Teile. Mindestbestellmenge Hängt vom Fertigungsweg ab: Kaltgeformte Teile erfordern meist größere Lose als gedrehte Teile. Die Menge wird im Angebot bestätigt. Benötigte Unterlagen 2D-Zeichnung (PDF) und 3D-Modell (STEP), Werkstoff und Oberfläche, Muster- und Jahresmenge sowie die kritischen Merkmale, die Sie prüfen werden. Dokumente Nennen Sie die benötigten Dokumente, etwa einen Maßbericht oder ein Werkstoffzeugnis EN 10204 3.1, damit sie im Angebot berücksichtigt werden. Lieferbedingungen Nennen Sie Ihre bevorzugten Incoterms und den Bestimmungsort; das Angebot nennt die vereinbarten Bedingungen.
+
 ### Mehrstufige und mehrschultrige Schrauben gemäß technischer Zeichnung
 Source: https://zufek.net/de/products/multi-step-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 VERBINDUNGSSTRUKTUREN
 
@@ -4754,9 +5898,53 @@ Verwenden Sie eine datumsbasierte Konstruktionszeichnung und identifizieren Sie 
 
 Die Anfertigung der Muster einschließlich Werkzeugbau dauert üblicherweise etwa 10–15 Tage. Der Termin wird nach Zeichnungsprüfung und Abstimmung der Musterspezifikation bestätigt. Materialverfügbarkeit, Sonderbehandlungen und Prüfanforderungen können den Termin beeinflussen. Der Beginn der vereinbarten Frist ist im Angebot festzuhalten. Musterfreigabe und Liefertermin der Serienfertigung sind getrennte Meilensteine.
 
+#### Referenzwerte für Spezifikationen
+
+Typische und anspruchsvolle Anforderungen, die Zeichnungen für diese Teileart häufig festlegen, mit der maßgeblichen Norm. Es handelt sich um Branchenreferenzwerte, nicht um eine zugesicherte Fähigkeit von ZUFEK: Die für Ihr Teil erreichbaren Werte werden in der Zeichnungsprüfung bestätigt und im Angebot angegeben.
+
+Parameter Typische Anforderung Anspruchsvolle Anforderung (Beispiel) Referenz
+
+Toleranz Schulterdurchmesser f9 h8, h7 oder g6 bei geschliffener Schulter ISO 7379, ISO 286-2
+
+Oberflächenrauheit der Schulter Ra 1.6–3.2 µm (gedreht) Ra 0.4–0.8 µm (geschliffen) ISO 21920-2
+
+Koaxialität Schulter zu Gewinde Ø0.1 mm Ø0.02–0.05 mm ISO 1101
+
+Toleranz Außengewinde 6g 4h oder 5h4h, wenn Passung oder Sicherung kritisch ist, geprüft mit Gut-/Ausschuss-Gewinderinglehren ISO 965-1, ISO 1502
+
+Festigkeitsklasse, C- und legierter Stahl 8.8 10.9 oder 12.9, mit Prüfung der Oberflächen- und Kernhärte ISO 898-1
+
+Festigkeitsklasse, nichtrostender Stahl A2-70 A4-80 ISO 3506-1
+
+Korrosionsschutz Galvanisch verzinkt mit Passivierung Zinklamelle, z. B. 720 h neutraler Salzsprühnebel ohne Rotrost ISO 4042, 10683, 9227
+
+Beherrschung der Wasserstoffversprödung Risikobewertung für galvanisch beschichtete Teile Tempern nach dem Beschichten bei Teilen ab 320 HV (Klasse 10.9 und höher) ISO 4042
+
+Maßprüfung Stichprobenplan für kritische Merkmale 100% CCD-Sortierung der vereinbarten kritischen Merkmale mit Messaufzeichnungen ISO 2859-1
+
+Technische Sauberkeit Keine sichtbaren Ölrückstände oder Späne Partikelgrenzwerte nach Größenklassen, Extraktion und Analyse nach ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Freigabedokumente Maßbericht und Werkstoffzeugnis PPAP-Vorlage Stufe 3 mit Zeugnis EN 10204 3.1 AIAG PPAP, EN 10204
+
+#### Einkauf bei ZUFEK
+
+Praktische Bedingungen für ein Angebot über Sonderschrauben. Im Angebot genannte Punkte haben Vorrang vor dieser Übersicht.
+
+Seit 2005
+
+Dalang, Dongguan, China
+
+Kaltumformung, CNC- und Langdrehen
+
+CCD-Bildverarbeitungsprüfung
+
+Projekte in der Bauteil-Lieferkette für Fahrzeuganwendungen
+
+Muster Werkzeug und Muster dauern nach Zeichnungsprüfung und Angebotsbestätigung etwa 10–15 Tage. Wiederholaufträge Die Lieferzeit für Folgeaufträge wird je Teil und Menge angeboten. Die Monatskapazität beträgt über das gesamte Produktspektrum etwa mehrere Millionen Teile. Mindestbestellmenge Hängt vom Fertigungsweg ab: Kaltgeformte Teile erfordern meist größere Lose als gedrehte Teile. Die Menge wird im Angebot bestätigt. Benötigte Unterlagen 2D-Zeichnung (PDF) und 3D-Modell (STEP), Werkstoff und Oberfläche, Muster- und Jahresmenge sowie die kritischen Merkmale, die Sie prüfen werden. Dokumente Nennen Sie die benötigten Dokumente, etwa einen Maßbericht oder ein Werkstoffzeugnis EN 10204 3.1, damit sie im Angebot berücksichtigt werden. Lieferbedingungen Nennen Sie Ihre bevorzugten Incoterms und den Bestimmungsort; das Angebot nennt die vereinbarten Bedingungen.
+
 ### Kundenspezifische Clinch-Schrauben und -Bolzen nach technischer Zeichnung
 Source: https://zufek.net/de/products/custom-clinch-fasteners/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 VERBINDUNGSSTRUKTUREN
 
@@ -4842,16 +6030,54 @@ Bereitstellung der Panel-Spezifikation und Abnahmetests. Gehen Sie nicht davon a
 
 Die Anfertigung der Muster einschließlich Werkzeugbau dauert üblicherweise etwa 10–15 Tage. Der Termin wird nach Zeichnungsprüfung und Abstimmung der Musterspezifikation bestätigt. Materialverfügbarkeit, Sonderbehandlungen und Prüfanforderungen können den Termin beeinflussen. Der Beginn der vereinbarten Frist ist im Angebot festzuhalten. Musterfreigabe und Liefertermin der Serienfertigung sind getrennte Meilensteine.
 
+#### Referenzwerte für Spezifikationen
+
+Typische und anspruchsvolle Anforderungen, die Zeichnungen für diese Teileart häufig festlegen, mit der maßgeblichen Norm. Es handelt sich um Branchenreferenzwerte, nicht um eine zugesicherte Fähigkeit von ZUFEK: Die für Ihr Teil erreichbaren Werte werden in der Zeichnungsprüfung bestätigt und im Angebot angegeben.
+
+Parameter Typische Anforderung Anspruchsvolle Anforderung (Beispiel) Referenz
+
+Toleranz Außengewinde 6g 4h oder 5h4h, wenn Passung oder Sicherung kritisch ist, geprüft mit Gut-/Ausschuss-Gewinderinglehren ISO 965-1, ISO 1502
+
+Festigkeitsklasse, C- und legierter Stahl 8.8 10.9 oder 12.9, mit Prüfung der Oberflächen- und Kernhärte ISO 898-1
+
+Festigkeitsklasse, nichtrostender Stahl A2-70 A4-80 ISO 3506-1
+
+Korrosionsschutz Galvanisch verzinkt mit Passivierung Zinklamelle, z. B. 720 h neutraler Salzsprühnebel ohne Rotrost ISO 4042, 10683, 9227
+
+Beherrschung der Wasserstoffversprödung Risikobewertung für galvanisch beschichtete Teile Tempern nach dem Beschichten bei Teilen ab 320 HV (Klasse 10.9 und höher) ISO 4042
+
+Maßprüfung Stichprobenplan für kritische Merkmale 100% CCD-Sortierung der vereinbarten kritischen Merkmale mit Messaufzeichnungen ISO 2859-1
+
+Technische Sauberkeit Keine sichtbaren Ölrückstände oder Späne Partikelgrenzwerte nach Größenklassen, Extraktion und Analyse nach ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Freigabedokumente Maßbericht und Werkstoffzeugnis PPAP-Vorlage Stufe 3 mit Zeugnis EN 10204 3.1 AIAG PPAP, EN 10204
+
+#### Einkauf bei ZUFEK
+
+Praktische Bedingungen für ein Angebot über Sonderschrauben. Im Angebot genannte Punkte haben Vorrang vor dieser Übersicht.
+
+Seit 2005
+
+Dalang, Dongguan, China
+
+Kaltumformung, CNC- und Langdrehen
+
+CCD-Bildverarbeitungsprüfung
+
+Projekte in der Bauteil-Lieferkette für Fahrzeuganwendungen
+
+Muster Werkzeug und Muster dauern nach Zeichnungsprüfung und Angebotsbestätigung etwa 10–15 Tage. Wiederholaufträge Die Lieferzeit für Folgeaufträge wird je Teil und Menge angeboten. Die Monatskapazität beträgt über das gesamte Produktspektrum etwa mehrere Millionen Teile. Mindestbestellmenge Hängt vom Fertigungsweg ab: Kaltgeformte Teile erfordern meist größere Lose als gedrehte Teile. Die Menge wird im Angebot bestätigt. Benötigte Unterlagen 2D-Zeichnung (PDF) und 3D-Modell (STEP), Werkstoff und Oberfläche, Muster- und Jahresmenge sowie die kritischen Merkmale, die Sie prüfen werden. Dokumente Nennen Sie die benötigten Dokumente, etwa einen Maßbericht oder ein Werkstoffzeugnis EN 10204 3.1, damit sie im Angebot berücksichtigt werden. Lieferbedingungen Nennen Sie Ihre bevorzugten Incoterms und den Bestimmungsort; das Angebot nennt die vereinbarten Bedingungen.
+
 
 ## Technische Leitfäden
 
 ### Checkliste für individuelle Schraubenanfragen
 Source: https://zufek.net/de/guides/rfq-checklist/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T16:02:53.992Z
 
 DRUCKBARES ARBEITSBLATT FÜR BESCHAFFUNG
 
-### Eine klarere Angebotsanfrage. Eine nützlichere Antwort.
+### Checkliste für Anfragen zu Sonderschrauben. Für ein Angebot, mit dem Sie arbeiten können.
 
 Gehen Sie vor dem Absenden die untenstehende Checkliste durch. Sollte ein Detail noch nicht bekannt sein, sagen Sie uns, was noch geklärt werden muss.
 
@@ -4893,13 +6119,13 @@ Senden Sie eine überarbeitete technische Zeichnung, eine Mustermenge, das erwar
 
 Bereiten Sie die RFQ-Checkliste vor ↗ Vergleichen Sie komplette Fertigungswege ↗
 
-### Spezielle Anleitung für Schraubenantrieb und Sicherheitsaussparung
+### Sonderantriebe für Schrauben: Pentalobe, Y-Typ, mit Zapfen
 Source: https://zufek.net/de/guides/drive-types/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T16:02:53.992Z
 
 ANLEITUNG ZUR ANTRIEBSSCHNITTSTELLE
 
-### Die richtige Aussparung. Das passende Werkzeug.
+### Sonderantriebe für Schrauben. Antriebsprofil und Werkzeug festlegen.
 
 Geben Sie die tatsächliche Schnittstelle und den verfügbaren Assembly-Zugriff an. Ein Laufwerksname oder eine visuelle Ähnlichkeit stellen keine vollständige Tool-Fit-Definition dar.
 
@@ -4945,11 +6171,11 @@ Sicherheits- und manipulationshemmende Schrauben ↗ Rändel- und Einstellschrau
 
 ### Benutzerdefinierter Arbeitsablauf zur Auswahl von Schraubenmaterial und -stärke
 Source: https://zufek.net/de/guides/material-strength-selection/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T16:02:53.992Z
 
 WORKFLOW FÜR DIE MATERIALAUSWAHL
 
-### Güteklasse, Zustand und Gelenk. Treffen Sie gemeinsam die Wahl.
+### Werkstoff- und Festigkeitsauswahl für Schrauben. Güte, Zustand und Verbindung gemeinsam betrachten.
 
 Ein Materialname ist der Anfang einer Spezifikation. Ob es geeignet ist, hängt von den erforderlichen Endeigenschaften, der Umgebung und der Montage ab.
 
@@ -5053,7 +6279,7 @@ NASA Fastener Design Manual, 1990: allgemeiner Designhintergrund
 
 #### Erkunden Sie weiter
 
-Eine klarere Angebotsanfrage. Eine nützlichere Antwort. Schulter- und Passschrauben Erstellen eines maßgeschneiderten Inspektions- und Abnahmeplans für Verbindungselemente
+Checkliste für Anfragen zu Sonderschrauben. Für ein Angebot, mit dem Sie arbeiten können. Schulter- und Passschrauben Erstellen eines maßgeschneiderten Inspektions- und Abnahmeplans für Verbindungselemente
 
 ### Auswahl eines Herstellungswegs für eine kundenspezifische Schraube
 Source: https://zufek.net/de/guides/manufacturing-route-selection/
@@ -5323,11 +6549,11 @@ NASA Fastener Design Manual, 1990: allgemeiner Designhintergrund
 
 #### Erkunden Sie weiter
 
-Eine klarere Angebotsanfrage. Eine nützlichere Antwort. Auswahl eines Herstellungswegs für eine kundenspezifische Schraube Erstellen eines maßgeschneiderten Inspektions- und Abnahmeplans für Verbindungselemente
+Checkliste für Anfragen zu Sonderschrauben. Für ein Angebot, mit dem Sie arbeiten können. Auswahl eines Herstellungswegs für eine kundenspezifische Schraube Erstellen eines maßgeschneiderten Inspektions- und Abnahmeplans für Verbindungselemente
 
 ### Technische Leitfäden
 Source: https://zufek.net/de/guides/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T16:02:53.992Z
 
 TECHNISCHE EINBLICKE
 
@@ -5335,7 +6561,7 @@ TECHNISCHE EINBLICKE
 
 Leitfäden zu Zeichnungen, Werkstoffauswahl und Antrieben für Anfragen zu Sonderschrauben.
 
-#### Eine klarere Angebotsanfrage. Eine nützlichere Antwort.
+#### Checkliste für Anfragen zu Sonderschrauben. Für ein Angebot, mit dem Sie arbeiten können.
 
 Gehen Sie vor dem Absenden die untenstehende Checkliste durch. Sollte ein Detail noch nicht bekannt sein, sagen Sie uns, was noch geklärt werden muss.
 
@@ -5343,11 +6569,11 @@ Gehen Sie vor dem Absenden die untenstehende Checkliste durch. Sollte ein Detail
 
 Eine Schritt-für-Schritt-Zeichnungsüberprüfung für kundenspezifische Schraubenanfragen: kontrollierte Definition, Passschnittstellen, kritische Merkmale, Endzustand und Freigabenachweise.
 
-#### Güteklasse, Zustand und Gelenk. Treffen Sie gemeinsam die Wahl.
+#### Werkstoff- und Festigkeitsauswahl für Schrauben. Güte, Zustand und Verbindung gemeinsam betrachten.
 
 Ein Materialname ist der Anfang einer Spezifikation. Ob es geeignet ist, hängt von den erforderlichen Endeigenschaften, der Umgebung und der Montage ab.
 
-#### Die richtige Aussparung. Das passende Werkzeug.
+#### Sonderantriebe für Schrauben. Antriebsprofil und Werkzeug festlegen.
 
 Geben Sie die tatsächliche Schnittstelle und den verfügbaren Assembly-Zugriff an. Ein Laufwerksname oder eine visuelle Ähnlichkeit stellen keine vollständige Tool-Fit-Definition dar.
 
@@ -13522,4 +14748,4 @@ IEA Global Critical Minerals Outlook 2026
 
 #### Erkunden Sie weiter
 
-Benennen Sie das Material. Definieren Sie seine Leistung. Güteklasse, Zustand und Gelenk. Treffen Sie gemeinsam die Wahl. Auswahl eines Herstellungswegs für eine kundenspezifische Schraube Angeben einer Oberflächenbehandlung für Verbindungselemente, ohne die Schnittstelle undefiniert zu lassen
+Benennen Sie das Material. Definieren Sie seine Leistung. Werkstoff- und Festigkeitsauswahl für Schrauben. Güte, Zustand und Verbindung gemeinsam betrachten. Auswahl eines Herstellungswegs für eine kundenspezifische Schraube Angeben einer Oberflächenbehandlung für Verbindungselemente, ohne die Schnittstelle undefiniert zu lassen

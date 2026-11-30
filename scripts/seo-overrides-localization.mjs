@@ -5,6 +5,23 @@ const review={};
 const put=(source,de,es,it,fr,zh)=>{review[source]={de,es,it,fr,zh};};
 const t=seoTitles,d=seoDescriptions;
 
+// Descriptive guide headings (replace slogan H1s). Each half and the joined form are keyed separately.
+const h1=(a,b,ta,tb)=>{put(a,...ta);put(b,...tb);put(a+' '+b,...ta.map((x,i)=>x+' '+tb[i]));};
+h1('Special screw drive types.','Specify the recess and the tool.',
+ ['Sonderantriebe für Schrauben.','Accionamientos especiales para tornillos.','Impronte speciali per viti.','Empreintes de vis spéciales.','特殊螺丝驱动槽型。'],
+ ['Antriebsprofil und Werkzeug festlegen.','Defina el perfil y la herramienta.','Definire impronta e utensile.','Définissez l’empreinte et l’outil.','同时明确槽型与配套工具。']);
+h1('Custom screw RFQ checklist.','Get a quotation you can use.',
+ ['Checkliste für Anfragen zu Sonderschrauben.','Lista de verificación para solicitar tornillos especiales.','Checklist per richieste di viti speciali.','Liste de contrôle pour une demande de vis spéciales.','非标螺丝询价清单。'],
+ ['Für ein Angebot, mit dem Sie arbeiten können.','Para recibir una oferta que pueda utilizar.','Per ricevere un preventivo utilizzabile.','Pour obtenir un devis exploitable.','拿到真正可用的报价。']);
+h1('Screw material and strength selection.','Grade, condition and joint together.',
+ ['Werkstoff- und Festigkeitsauswahl für Schrauben.','Selección de material y resistencia de tornillos.','Scelta di materiale e resistenza delle viti.','Choix du matériau et de la résistance des vis.','螺丝材料与强度选择。'],
+ ['Güte, Zustand und Verbindung gemeinsam betrachten.','Calidad, estado y unión, juntos.','Grado, stato e giunzione insieme.','Nuance, état et assemblage ensemble.','牌号、状态与连接一并考虑。']);
+
+put(t['/guides/drive-types/'],'Sonderantriebe für Schrauben: Pentalobe, Y-Typ, mit Zapfen','Accionamientos especiales: Pentalobe, tipo Y, con pivote','Impronte speciali per viti: Pentalobe, tipo Y, con perno','Empreintes de vis spéciales : Pentalobe, type Y, à téton','特殊螺丝驱动槽型：五角梅花、Y 型、带中心柱');
+put(t['/products/core-custom-screws/'],'Sonder-Schulterschrauben, Sicherheitsschrauben und Gewindestifte','Tornillos con hombro, de seguridad y prisioneros a medida','Viti a spallamento, di sicurezza e grani su disegno','Vis à épaulement, de sécurité et sans tête sur plan','定制台阶螺丝、防盗螺丝与紧定螺丝');
+put(t['/products/compound-structure-screws/'],'Mehrfunktionsschrauben: Querbohrungen und Einpressteile','Tornillos multifunción: taladros transversales y a presión','Viti multifunzione: fori trasversali e parti a pressione','Vis multifonctions : perçages transversaux et emmanchement','多功能组合螺丝：横孔与压入结构');
+put(t['/products/special-thread-screws/'],'Sondergewinde- und Schaftschrauben: Feingewinde, konisch','Tornillos de rosca y vástago especiales: paso fino, cónicos','Viti con filetto e gambo speciali: passo fine, coniche','Vis à filetage et tige spéciaux : pas fin, coniques','特殊螺纹与杆部螺丝：细牙、锥形');
+
 put(t['/applications/automation-pivot-fixture/'],'Automatisierungsvorrichtung: Designstudie Schulterschraube','Utillaje de automatización: estudio de tornillo con hombro','Attrezzatura di automazione: studio vite a spallamento','Outillage d’automatisation : étude de vis à épaulement','自动化治具台阶螺丝设计示例');
 put(t['/applications/automotive-module-enclosure/'],'Fahrzeug-Modulgehäuse: Designstudie Flanschschraube','Carcasa de módulo automotriz: estudio de tornillo con brida','Involucro modulo auto: studio vite flangiata','Boîtier de module automobile : étude de vis à embase','汽车模块壳体法兰螺丝设计示例');
 put(t['/blog/clinch-stud-panel-requirements/'],'Einpressbolzen: auch das Blech spezifizieren','Espárragos de inserción: especifique también la chapa','Prigionieri a pressione: specificare anche la lamiera','Goujons à sertir : spécifier aussi la tôle','压铆螺柱：同时明确板材要求');

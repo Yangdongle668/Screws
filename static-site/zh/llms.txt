@@ -52,10 +52,10 @@ HTML pages are the primary source. This directory lists current indexable public
 - [台阶螺丝／塞打螺丝定制](https://zufek.net/zh/products/shoulder-screws/): 按图定制台阶螺丝，明确肩轴直径、长度、配合孔和有效螺纹。通过轴向间隙算例、材料选择及检验说明，准备更完整的询价资料。
 - [防脱螺丝定制｜按图加工](https://zufek.net/zh/products/captive-screws/): 以固定为导向的螺钉设计。共享配合组件，以便可以一起检查固定功能。将您的工程图纸发送给 ZUFEK 进行审核。
 - [异形头螺丝定制｜按图加工](https://zufek.net/zh/products/special-head-screws/): 可满足访问、间隙和装配要求的替代头和驱动器几何形状。将您的工程图纸发送给 ZUFEK 进行审核。
-- [主力非标螺丝](https://zufek.net/zh/products/core-custom-screws/): 台肩式、安全式、中空式、法兰式、手动调节式和紧定螺钉设计满足日常工程要求。探索工程图定义的 ZUFEK 紧固件系列。
+- [定制台阶螺丝、防盗螺丝与紧定螺丝](https://zufek.net/zh/products/core-custom-screws/): 台肩式、安全式、中空式、法兰式、手动调节式和紧定螺钉设计满足日常工程要求。探索工程图定义的 ZUFEK 紧固件系列。
 - [特殊头和功能螺栓](https://zufek.net/zh/products/special-head-bolts/): T 型头、孔眼、环形、U 型弯头、方头和其他围绕安装和调节而成型的几何形状。探索工程图定义的 ZUFEK 紧固件系列。
-- [特殊螺纹和刀杆](https://zufek.net/zh/products/special-thread-screws/): 细牙距、特殊轮廓、改进的尖端以及工程图纸定义的阶梯式或锥形柄。探索工程图定义的 ZUFEK 紧固件系列。
-- [复合结构](https://zufek.net/zh/products/compound-structure-screws/): 一个定制零件中具有多个定位特征、交叉孔、压入特征和混合螺纹部分。探索工程图定义的 ZUFEK 紧固件系列。
+- [特殊螺纹与杆部螺丝：细牙、锥形](https://zufek.net/zh/products/special-thread-screws/): 细牙距、特殊轮廓、改进的尖端以及工程图纸定义的阶梯式或锥形柄。探索工程图定义的 ZUFEK 紧固件系列。
+- [多功能组合螺丝：横孔与压入结构](https://zufek.net/zh/products/compound-structure-screws/): 一个定制零件中具有多个定位特征、交叉孔、压入特征和混合螺纹部分。探索工程图定义的 ZUFEK 紧固件系列。
 - [防盗防拆螺丝定制｜按图加工](https://zufek.net/zh/products/security-screws/): 通过特殊槽型限制使用普通工具随意拆卸，同时保留配套工具的安装和维护通道。
 - [空心通孔螺丝定制](https://zufek.net/zh/products/hollow-screws/): 按孔道用途确定中空螺丝的孔径、剩余壁厚、去毛刺和验收要求。提交图纸及应用说明，评估走线、流通或密封连接的制造方案。
 - [非标一体法兰螺丝定制｜按图加工](https://zufek.net/zh/products/flange-screws/): 将承压法兰与螺丝做成一体，按图确定接触面积，减少单独装配垫片的操作。
@@ -178,7 +178,7 @@ HTML pages are the primary source. This directory lists current indexable public
 ## 工程指南
 
 - [定制螺丝询价清单](https://zufek.net/zh/guides/rfq-checklist/): 使用 ZUFEK 定制螺钉询价清单准备您的工程图纸、材料、表面处理、数量和检验要求。
-- [特殊驱动槽与防拆槽型选型指南](https://zufek.net/zh/guides/drive-types/): 比较插销式六瓣、Y 型、五瓣、扳手、三角形、方形和组合螺丝传动规格要求。
+- [特殊螺丝驱动槽型：五角梅花、Y 型、带中心柱](https://zufek.net/zh/guides/drive-types/): 比较插销式六瓣、Y 型、五瓣、扳手、三角形、方形和组合螺丝传动规格要求。
 - [定制螺杆材料和强度选择工作流程](https://zufek.net/zh/guides/material-strength-selection/): 在选择定制螺钉材料之前，比较材料等级、成品强度、暴露、配合接口和检查证据。
 - [非标紧固件图纸评审清单](https://zufek.net/zh/guides/drawing-review-release-checklist/): 定制螺钉询价的逐步图纸审查：受控定义、配合接口、关键特征、最终条件和放行证据。
 - [非标螺丝加工工艺路线选择指南](https://zufek.net/zh/guides/manufacturing-route-selection/): 使用几何形状、数量、模具、二次加工和最终验收来比较冷镦、CNC车削、混合和热锻造工艺路线。

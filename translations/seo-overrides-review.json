@@ -1,4 +1,95 @@
 {
+  "Special screw drive types.": {
+    "de": "Sonderantriebe für Schrauben.",
+    "es": "Accionamientos especiales para tornillos.",
+    "it": "Impronte speciali per viti.",
+    "fr": "Empreintes de vis spéciales.",
+    "zh": "特殊螺丝驱动槽型。"
+  },
+  "Specify the recess and the tool.": {
+    "de": "Antriebsprofil und Werkzeug festlegen.",
+    "es": "Defina el perfil y la herramienta.",
+    "it": "Definire impronta e utensile.",
+    "fr": "Définissez l’empreinte et l’outil.",
+    "zh": "同时明确槽型与配套工具。"
+  },
+  "Special screw drive types. Specify the recess and the tool.": {
+    "de": "Sonderantriebe für Schrauben. Antriebsprofil und Werkzeug festlegen.",
+    "es": "Accionamientos especiales para tornillos. Defina el perfil y la herramienta.",
+    "it": "Impronte speciali per viti. Definire impronta e utensile.",
+    "fr": "Empreintes de vis spéciales. Définissez l’empreinte et l’outil.",
+    "zh": "特殊螺丝驱动槽型。 同时明确槽型与配套工具。"
+  },
+  "Custom screw RFQ checklist.": {
+    "de": "Checkliste für Anfragen zu Sonderschrauben.",
+    "es": "Lista de verificación para solicitar tornillos especiales.",
+    "it": "Checklist per richieste di viti speciali.",
+    "fr": "Liste de contrôle pour une demande de vis spéciales.",
+    "zh": "非标螺丝询价清单。"
+  },
+  "Get a quotation you can use.": {
+    "de": "Für ein Angebot, mit dem Sie arbeiten können.",
+    "es": "Para recibir una oferta que pueda utilizar.",
+    "it": "Per ricevere un preventivo utilizzabile.",
+    "fr": "Pour obtenir un devis exploitable.",
+    "zh": "拿到真正可用的报价。"
+  },
+  "Custom screw RFQ checklist. Get a quotation you can use.": {
+    "de": "Checkliste für Anfragen zu Sonderschrauben. Für ein Angebot, mit dem Sie arbeiten können.",
+    "es": "Lista de verificación para solicitar tornillos especiales. Para recibir una oferta que pueda utilizar.",
+    "it": "Checklist per richieste di viti speciali. Per ricevere un preventivo utilizzabile.",
+    "fr": "Liste de contrôle pour une demande de vis spéciales. Pour obtenir un devis exploitable.",
+    "zh": "非标螺丝询价清单。 拿到真正可用的报价。"
+  },
+  "Screw material and strength selection.": {
+    "de": "Werkstoff- und Festigkeitsauswahl für Schrauben.",
+    "es": "Selección de material y resistencia de tornillos.",
+    "it": "Scelta di materiale e resistenza delle viti.",
+    "fr": "Choix du matériau et de la résistance des vis.",
+    "zh": "螺丝材料与强度选择。"
+  },
+  "Grade, condition and joint together.": {
+    "de": "Güte, Zustand und Verbindung gemeinsam betrachten.",
+    "es": "Calidad, estado y unión, juntos.",
+    "it": "Grado, stato e giunzione insieme.",
+    "fr": "Nuance, état et assemblage ensemble.",
+    "zh": "牌号、状态与连接一并考虑。"
+  },
+  "Screw material and strength selection. Grade, condition and joint together.": {
+    "de": "Werkstoff- und Festigkeitsauswahl für Schrauben. Güte, Zustand und Verbindung gemeinsam betrachten.",
+    "es": "Selección de material y resistencia de tornillos. Calidad, estado y unión, juntos.",
+    "it": "Scelta di materiale e resistenza delle viti. Grado, stato e giunzione insieme.",
+    "fr": "Choix du matériau et de la résistance des vis. Nuance, état et assemblage ensemble.",
+    "zh": "螺丝材料与强度选择。 牌号、状态与连接一并考虑。"
+  },
+  "Special Screw Drive Types: Pentalobe, Y-Type, Pin-In": {
+    "de": "Sonderantriebe für Schrauben: Pentalobe, Y-Typ, mit Zapfen",
+    "es": "Accionamientos especiales: Pentalobe, tipo Y, con pivote",
+    "it": "Impronte speciali per viti: Pentalobe, tipo Y, con perno",
+    "fr": "Empreintes de vis spéciales : Pentalobe, type Y, à téton",
+    "zh": "特殊螺丝驱动槽型：五角梅花、Y 型、带中心柱"
+  },
+  "Custom Shoulder, Security & Set Screws to Drawing": {
+    "de": "Sonder-Schulterschrauben, Sicherheitsschrauben und Gewindestifte",
+    "es": "Tornillos con hombro, de seguridad y prisioneros a medida",
+    "it": "Viti a spallamento, di sicurezza e grani su disegno",
+    "fr": "Vis à épaulement, de sécurité et sans tête sur plan",
+    "zh": "定制台阶螺丝、防盗螺丝与紧定螺丝"
+  },
+  "Multi-Feature Custom Screws: Cross Holes & Press-In": {
+    "de": "Mehrfunktionsschrauben: Querbohrungen und Einpressteile",
+    "es": "Tornillos multifunción: taladros transversales y a presión",
+    "it": "Viti multifunzione: fori trasversali e parti a pressione",
+    "fr": "Vis multifonctions : perçages transversaux et emmanchement",
+    "zh": "多功能组合螺丝：横孔与压入结构"
+  },
+  "Special Thread & Shank Screws: Fine Pitch, Tapered": {
+    "de": "Sondergewinde- und Schaftschrauben: Feingewinde, konisch",
+    "es": "Tornillos de rosca y vástago especiales: paso fino, cónicos",
+    "it": "Viti con filetto e gambo speciali: passo fine, coniche",
+    "fr": "Vis à filetage et tige spéciaux : pas fin, coniques",
+    "zh": "特殊螺纹与杆部螺丝：细牙、锥形"
+  },
   "Automation Fixture Shoulder Screw Design Study": {
     "de": "Automatisierungsvorrichtung: Designstudie Schulterschraube",
     "es": "Utillaje de automatización: estudio de tornillo con hombro",
@@ -271,6 +362,34 @@
     "it": "Checklist revisione disegni per fissaggi speciali | ZUFEK",
     "fr": "Check-list de revue de plan pour fixations spéciales | ZUFEK",
     "zh": "非标紧固件图纸评审清单 | ZUFEK"
+  },
+  "Special Screw Drive Types: Pentalobe, Y-Type, Pin-In | ZUFEK": {
+    "de": "Sonderantriebe für Schrauben: Pentalobe, Y-Typ, mit Zapfen | ZUFEK",
+    "es": "Accionamientos especiales: Pentalobe, tipo Y, con pivote | ZUFEK",
+    "it": "Impronte speciali per viti: Pentalobe, tipo Y, con perno | ZUFEK",
+    "fr": "Empreintes de vis spéciales : Pentalobe, type Y, à téton | ZUFEK",
+    "zh": "特殊螺丝驱动槽型：五角梅花、Y 型、带中心柱 | ZUFEK"
+  },
+  "Custom Shoulder, Security & Set Screws to Drawing | ZUFEK": {
+    "de": "Sonder-Schulterschrauben, Sicherheitsschrauben und Gewindestifte | ZUFEK",
+    "es": "Tornillos con hombro, de seguridad y prisioneros a medida | ZUFEK",
+    "it": "Viti a spallamento, di sicurezza e grani su disegno | ZUFEK",
+    "fr": "Vis à épaulement, de sécurité et sans tête sur plan | ZUFEK",
+    "zh": "定制台阶螺丝、防盗螺丝与紧定螺丝 | ZUFEK"
+  },
+  "Multi-Feature Custom Screws: Cross Holes & Press-In | ZUFEK": {
+    "de": "Mehrfunktionsschrauben: Querbohrungen und Einpressteile | ZUFEK",
+    "es": "Tornillos multifunción: taladros transversales y a presión | ZUFEK",
+    "it": "Viti multifunzione: fori trasversali e parti a pressione | ZUFEK",
+    "fr": "Vis multifonctions : perçages transversaux et emmanchement | ZUFEK",
+    "zh": "多功能组合螺丝：横孔与压入结构 | ZUFEK"
+  },
+  "Special Thread & Shank Screws: Fine Pitch, Tapered | ZUFEK": {
+    "de": "Sondergewinde- und Schaftschrauben: Feingewinde, konisch | ZUFEK",
+    "es": "Tornillos de rosca y vástago especiales: paso fino, cónicos | ZUFEK",
+    "it": "Viti con filetto e gambo speciali: passo fine, coniche | ZUFEK",
+    "fr": "Vis à filetage et tige spéciaux : pas fin, coniques | ZUFEK",
+    "zh": "特殊螺纹与杆部螺丝：细牙、锥形 | ZUFEK"
   },
   "Prototype to Repeat Production: Screw Handover Guide | ZUFEK": {
     "de": "Vom Prototyp zur Serie: Leitfaden zur Schraubenübergabe | ZUFEK",

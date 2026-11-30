@@ -319,7 +319,7 @@ Download the blank inspection worksheet (English) Download the worked inspection
 
 ### Technical Resources for Custom Metal Screws
 Source: https://zufek.net/resources/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T16:02:53.992Z
 
 THE KNOWLEDGE CENTER
 
@@ -327,7 +327,7 @@ THE KNOWLEDGE CENTER
 
 Practical reading for engineers and sourcing teams preparing non-standard screw requirements.
 
-#### A clearer RFQ. A more useful reply.
+#### Custom screw RFQ checklist. Get a quotation you can use.
 
 Work through the checklist below before submitting. If a detail is not yet known, tell us what still needs to be resolved.
 
@@ -335,7 +335,7 @@ Work through the checklist below before submitting. If a detail is not yet known
 
 A step-by-step drawing review for custom screw RFQs: controlled definition, mating interfaces, critical features, final condition and release evidence.
 
-#### Grade, condition and joint. Make the choice together.
+#### Screw material and strength selection. Grade, condition and joint together.
 
 A material name is the beginning of a specification. The required finished properties, environment and assembly determine whether it is suitable.
 
@@ -1392,7 +1392,7 @@ Manufacturing routes & operations ↗ Material families & finishes ↗ Drive int
 
 ### Custom Screws from Your Drawing — Tooling & Samples
 Source: https://zufek.net/products/custom-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 BUILT AROUND YOUR DRAWING
 
@@ -1540,9 +1540,47 @@ Provide the drawing, material, finish and intended assembly. Identify the drawin
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
 
+#### Specification reference values
+
+Typical and demanding requirements that drawings for this type of part commonly specify, with the governing standard. These are industry reference values, not a guaranteed ZUFEK capability: the achievable values for your part are confirmed in drawing review and stated in the quotation.
+
+Parameter Typical requirement Demanding requirement (example) Reference
+
+External thread tolerance 6g 4h or 5h4h where the fit or locking is critical, checked with GO/NO-GO ring gauges ISO 965-1, ISO 1502
+
+Property class, carbon and alloy steel 8.8 10.9 or 12.9, with surface and core hardness checks ISO 898-1
+
+Property class, stainless steel A2-70 A4-80 ISO 3506-1
+
+Corrosion protection Electroplated zinc with passivation Zinc flake, e.g. 720 h neutral salt spray without red rust ISO 4042, 10683, 9227
+
+Hydrogen embrittlement control Risk review for electroplated parts Baking after plating for parts of 320 HV and above (class 10.9 and higher) ISO 4042
+
+Dimensional inspection Sampling plan on critical features 100% CCD vision sorting of the agreed critical features, with measurement records ISO 2859-1
+
+Technical cleanliness No visible oil residue or chips Particle limits by size class, extraction and analysis to ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Approval documents Dimensional report and material certificate PPAP submission level 3 with an EN 10204 3.1 certificate AIAG PPAP, EN 10204
+
+#### Buying from ZUFEK
+
+Practical terms for a custom screw quotation. Items marked in the quotation take precedence over this summary.
+
+Since 2005
+
+Dalang, Dongguan, China
+
+Cold heading, CNC and Swiss-type turning
+
+CCD vision inspection
+
+Component supply-chain projects for vehicle applications
+
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+
 ### Custom Shoulder Screws to Drawing
 Source: https://zufek.net/products/shoulder-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 CORE CUSTOM SCREWS
 
@@ -1672,6 +1710,34 @@ DIN 610 geometry reference from Wikimedia Commons. ARFISA Representaciones, SCP 
 
 Drawing and sample checks Quality planning Building a custom fastener inspection and acceptance plan
 
+#### Specification reference values
+
+Typical and demanding requirements that drawings for this type of part commonly specify, with the governing standard. These are industry reference values, not a guaranteed ZUFEK capability: the achievable values for your part are confirmed in drawing review and stated in the quotation.
+
+Parameter Typical requirement Demanding requirement (example) Reference
+
+Shoulder diameter tolerance f9 h8, h7 or g6 on a ground shoulder ISO 7379, ISO 286-2
+
+Shoulder surface roughness Ra 1.6–3.2 µm (turned) Ra 0.4–0.8 µm (ground) ISO 21920-2
+
+Coaxiality of shoulder to thread Ø0.1 mm Ø0.02–0.05 mm ISO 1101
+
+External thread tolerance 6g 4h or 5h4h where the fit or locking is critical, checked with GO/NO-GO ring gauges ISO 965-1, ISO 1502
+
+Property class, carbon and alloy steel 8.8 10.9 or 12.9, with surface and core hardness checks ISO 898-1
+
+Property class, stainless steel A2-70 A4-80 ISO 3506-1
+
+Corrosion protection Electroplated zinc with passivation Zinc flake, e.g. 720 h neutral salt spray without red rust ISO 4042, 10683, 9227
+
+Hydrogen embrittlement control Risk review for electroplated parts Baking after plating for parts of 320 HV and above (class 10.9 and higher) ISO 4042
+
+Dimensional inspection Sampling plan on critical features 100% CCD vision sorting of the agreed critical features, with measurement records ISO 2859-1
+
+Technical cleanliness No visible oil residue or chips Particle limits by size class, extraction and analysis to ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Approval documents Dimensional report and material certificate PPAP submission level 3 with an EN 10204 3.1 certificate AIAG PPAP, EN 10204
+
 #### Standard references
 
 Custom parts in this family are often derived from the standards below. Use them as a shared starting point; the approved drawing states whether and where the part follows a standard.
@@ -1681,6 +1747,22 @@ Standard Scope
 ISO 7379 Hexagon socket shoulder screws: a common starting point for head, socket and shoulder proportions.
 
 Property classes: ISO 898-1 for carbon and alloy steel, ISO 3506-1 for stainless steel. Coatings are commonly specified to ISO 4042 (electroplating) or ISO 10683 (zinc flake).
+
+#### Buying from ZUFEK
+
+Practical terms for a custom screw quotation. Items marked in the quotation take precedence over this summary.
+
+Since 2005
+
+Dalang, Dongguan, China
+
+Cold heading, CNC and Swiss-type turning
+
+CCD vision inspection
+
+Component supply-chain projects for vehicle applications
+
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 CONNECTED SPECIFICATION TOPICS
 
@@ -1728,7 +1810,7 @@ Review the complete axial stack, including washers and the mating seat. The shou
 
 ### Captive Screws to Drawing
 Source: https://zufek.net/products/captive-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 DESIGNED FOR RETENTION
 
@@ -1820,6 +1902,46 @@ Provide the drawing, material, finish and intended assembly. Identify the drawin
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
 
+#### Specification reference values
+
+Typical and demanding requirements that drawings for this type of part commonly specify, with the governing standard. These are industry reference values, not a guaranteed ZUFEK capability: the achievable values for your part are confirmed in drawing review and stated in the quotation.
+
+Parameter Typical requirement Demanding requirement (example) Reference
+
+Captive retention Screw retained by an undercut or reduced shank Specified retention force verified for every lot —
+
+External thread tolerance 6g 4h or 5h4h where the fit or locking is critical, checked with GO/NO-GO ring gauges ISO 965-1, ISO 1502
+
+Property class, carbon and alloy steel 8.8 10.9 or 12.9, with surface and core hardness checks ISO 898-1
+
+Property class, stainless steel A2-70 A4-80 ISO 3506-1
+
+Corrosion protection Electroplated zinc with passivation Zinc flake, e.g. 720 h neutral salt spray without red rust ISO 4042, 10683, 9227
+
+Hydrogen embrittlement control Risk review for electroplated parts Baking after plating for parts of 320 HV and above (class 10.9 and higher) ISO 4042
+
+Dimensional inspection Sampling plan on critical features 100% CCD vision sorting of the agreed critical features, with measurement records ISO 2859-1
+
+Technical cleanliness No visible oil residue or chips Particle limits by size class, extraction and analysis to ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Approval documents Dimensional report and material certificate PPAP submission level 3 with an EN 10204 3.1 certificate AIAG PPAP, EN 10204
+
+#### Buying from ZUFEK
+
+Practical terms for a custom screw quotation. Items marked in the quotation take precedence over this summary.
+
+Since 2005
+
+Dalang, Dongguan, China
+
+Cold heading, CNC and Swiss-type turning
+
+CCD vision inspection
+
+Component supply-chain projects for vehicle applications
+
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+
 CONNECTED SPECIFICATION TOPICS
 
 #### Connect the part to its requirements.
@@ -1834,7 +1956,7 @@ Special-drive and custom-head fasteners for access panels, protective housings a
 
 ### Special Head Screws to Drawing
 Source: https://zufek.net/products/special-head-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 APPLICATION-SPECIFIC GEOMETRY
 
@@ -1920,6 +2042,44 @@ Provide the drawing, material, finish and intended assembly. Identify the drawin
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
 
+#### Specification reference values
+
+Typical and demanding requirements that drawings for this type of part commonly specify, with the governing standard. These are industry reference values, not a guaranteed ZUFEK capability: the achievable values for your part are confirmed in drawing review and stated in the quotation.
+
+Parameter Typical requirement Demanding requirement (example) Reference
+
+External thread tolerance 6g 4h or 5h4h where the fit or locking is critical, checked with GO/NO-GO ring gauges ISO 965-1, ISO 1502
+
+Property class, carbon and alloy steel 8.8 10.9 or 12.9, with surface and core hardness checks ISO 898-1
+
+Property class, stainless steel A2-70 A4-80 ISO 3506-1
+
+Corrosion protection Electroplated zinc with passivation Zinc flake, e.g. 720 h neutral salt spray without red rust ISO 4042, 10683, 9227
+
+Hydrogen embrittlement control Risk review for electroplated parts Baking after plating for parts of 320 HV and above (class 10.9 and higher) ISO 4042
+
+Dimensional inspection Sampling plan on critical features 100% CCD vision sorting of the agreed critical features, with measurement records ISO 2859-1
+
+Technical cleanliness No visible oil residue or chips Particle limits by size class, extraction and analysis to ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Approval documents Dimensional report and material certificate PPAP submission level 3 with an EN 10204 3.1 certificate AIAG PPAP, EN 10204
+
+#### Buying from ZUFEK
+
+Practical terms for a custom screw quotation. Items marked in the quotation take precedence over this summary.
+
+Since 2005
+
+Dalang, Dongguan, China
+
+Cold heading, CNC and Swiss-type turning
+
+CCD vision inspection
+
+Component supply-chain projects for vehicle applications
+
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+
 CONNECTED SPECIFICATION TOPICS
 
 #### Connect the part to its requirements.
@@ -1956,9 +2116,9 @@ APPLICATION REQUIREMENTS
 
 Special-drive and custom-head fasteners for access panels, protective housings and serviceable security equipment.
 
-### Core Custom Screws
+### Custom Shoulder, Security & Set Screws to Drawing
 Source: https://zufek.net/products/core-custom-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 PRODUCT FAMILY COLLECTION
 
@@ -2034,9 +2194,47 @@ Verify that function with the mating part.
 
 Prepare the RFQ Quality planning
 
+#### Specification reference values
+
+Typical and demanding requirements that drawings for this type of part commonly specify, with the governing standard. These are industry reference values, not a guaranteed ZUFEK capability: the achievable values for your part are confirmed in drawing review and stated in the quotation.
+
+Parameter Typical requirement Demanding requirement (example) Reference
+
+External thread tolerance 6g 4h or 5h4h where the fit or locking is critical, checked with GO/NO-GO ring gauges ISO 965-1, ISO 1502
+
+Property class, carbon and alloy steel 8.8 10.9 or 12.9, with surface and core hardness checks ISO 898-1
+
+Property class, stainless steel A2-70 A4-80 ISO 3506-1
+
+Corrosion protection Electroplated zinc with passivation Zinc flake, e.g. 720 h neutral salt spray without red rust ISO 4042, 10683, 9227
+
+Hydrogen embrittlement control Risk review for electroplated parts Baking after plating for parts of 320 HV and above (class 10.9 and higher) ISO 4042
+
+Dimensional inspection Sampling plan on critical features 100% CCD vision sorting of the agreed critical features, with measurement records ISO 2859-1
+
+Technical cleanliness No visible oil residue or chips Particle limits by size class, extraction and analysis to ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Approval documents Dimensional report and material certificate PPAP submission level 3 with an EN 10204 3.1 certificate AIAG PPAP, EN 10204
+
+#### Buying from ZUFEK
+
+Practical terms for a custom screw quotation. Items marked in the quotation take precedence over this summary.
+
+Since 2005
+
+Dalang, Dongguan, China
+
+Cold heading, CNC and Swiss-type turning
+
+CCD vision inspection
+
+Component supply-chain projects for vehicle applications
+
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+
 ### Special Heads & Functional Bolts
 Source: https://zufek.net/products/special-head-bolts/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 PRODUCT FAMILY COLLECTION
 
@@ -2124,9 +2322,47 @@ Check seating and rotation during tightening.
 
 Prepare the RFQ Quality planning
 
-### Special Threads & Shanks
+#### Specification reference values
+
+Typical and demanding requirements that drawings for this type of part commonly specify, with the governing standard. These are industry reference values, not a guaranteed ZUFEK capability: the achievable values for your part are confirmed in drawing review and stated in the quotation.
+
+Parameter Typical requirement Demanding requirement (example) Reference
+
+External thread tolerance 6g 4h or 5h4h where the fit or locking is critical, checked with GO/NO-GO ring gauges ISO 965-1, ISO 1502
+
+Property class, carbon and alloy steel 8.8 10.9 or 12.9, with surface and core hardness checks ISO 898-1
+
+Property class, stainless steel A2-70 A4-80 ISO 3506-1
+
+Corrosion protection Electroplated zinc with passivation Zinc flake, e.g. 720 h neutral salt spray without red rust ISO 4042, 10683, 9227
+
+Hydrogen embrittlement control Risk review for electroplated parts Baking after plating for parts of 320 HV and above (class 10.9 and higher) ISO 4042
+
+Dimensional inspection Sampling plan on critical features 100% CCD vision sorting of the agreed critical features, with measurement records ISO 2859-1
+
+Technical cleanliness No visible oil residue or chips Particle limits by size class, extraction and analysis to ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Approval documents Dimensional report and material certificate PPAP submission level 3 with an EN 10204 3.1 certificate AIAG PPAP, EN 10204
+
+#### Buying from ZUFEK
+
+Practical terms for a custom screw quotation. Items marked in the quotation take precedence over this summary.
+
+Since 2005
+
+Dalang, Dongguan, China
+
+Cold heading, CNC and Swiss-type turning
+
+CCD vision inspection
+
+Component supply-chain projects for vehicle applications
+
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+
+### Special Thread & Shank Screws: Fine Pitch, Tapered
 Source: https://zufek.net/products/special-thread-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 PRODUCT FAMILY COLLECTION
 
@@ -2194,9 +2430,49 @@ Verify the finished thread and usable engagement separately.
 
 Prepare the RFQ Quality planning
 
-### Compound Structures
+#### Specification reference values
+
+Typical and demanding requirements that drawings for this type of part commonly specify, with the governing standard. These are industry reference values, not a guaranteed ZUFEK capability: the achievable values for your part are confirmed in drawing review and stated in the quotation.
+
+Parameter Typical requirement Demanding requirement (example) Reference
+
+Thread profile ISO metric fine pitch, 6g Special pitch or profile, with thread gauges made to the drawing ISO 261, ISO 965-1
+
+External thread tolerance 6g 4h or 5h4h where the fit or locking is critical, checked with GO/NO-GO ring gauges ISO 965-1, ISO 1502
+
+Property class, carbon and alloy steel 8.8 10.9 or 12.9, with surface and core hardness checks ISO 898-1
+
+Property class, stainless steel A2-70 A4-80 ISO 3506-1
+
+Corrosion protection Electroplated zinc with passivation Zinc flake, e.g. 720 h neutral salt spray without red rust ISO 4042, 10683, 9227
+
+Hydrogen embrittlement control Risk review for electroplated parts Baking after plating for parts of 320 HV and above (class 10.9 and higher) ISO 4042
+
+Dimensional inspection Sampling plan on critical features 100% CCD vision sorting of the agreed critical features, with measurement records ISO 2859-1
+
+Technical cleanliness No visible oil residue or chips Particle limits by size class, extraction and analysis to ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Approval documents Dimensional report and material certificate PPAP submission level 3 with an EN 10204 3.1 certificate AIAG PPAP, EN 10204
+
+#### Buying from ZUFEK
+
+Practical terms for a custom screw quotation. Items marked in the quotation take precedence over this summary.
+
+Since 2005
+
+Dalang, Dongguan, China
+
+Cold heading, CNC and Swiss-type turning
+
+CCD vision inspection
+
+Component supply-chain projects for vehicle applications
+
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+
+### Multi-Feature Custom Screws: Cross Holes & Press-In
 Source: https://zufek.net/products/compound-structure-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 PRODUCT FAMILY COLLECTION
 
@@ -2264,9 +2540,47 @@ Check their relationship after finishing.
 
 Prepare the RFQ Quality planning
 
+#### Specification reference values
+
+Typical and demanding requirements that drawings for this type of part commonly specify, with the governing standard. These are industry reference values, not a guaranteed ZUFEK capability: the achievable values for your part are confirmed in drawing review and stated in the quotation.
+
+Parameter Typical requirement Demanding requirement (example) Reference
+
+External thread tolerance 6g 4h or 5h4h where the fit or locking is critical, checked with GO/NO-GO ring gauges ISO 965-1, ISO 1502
+
+Property class, carbon and alloy steel 8.8 10.9 or 12.9, with surface and core hardness checks ISO 898-1
+
+Property class, stainless steel A2-70 A4-80 ISO 3506-1
+
+Corrosion protection Electroplated zinc with passivation Zinc flake, e.g. 720 h neutral salt spray without red rust ISO 4042, 10683, 9227
+
+Hydrogen embrittlement control Risk review for electroplated parts Baking after plating for parts of 320 HV and above (class 10.9 and higher) ISO 4042
+
+Dimensional inspection Sampling plan on critical features 100% CCD vision sorting of the agreed critical features, with measurement records ISO 2859-1
+
+Technical cleanliness No visible oil residue or chips Particle limits by size class, extraction and analysis to ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Approval documents Dimensional report and material certificate PPAP submission level 3 with an EN 10204 3.1 certificate AIAG PPAP, EN 10204
+
+#### Buying from ZUFEK
+
+Practical terms for a custom screw quotation. Items marked in the quotation take precedence over this summary.
+
+Since 2005
+
+Dalang, Dongguan, China
+
+Cold heading, CNC and Swiss-type turning
+
+CCD vision inspection
+
+Component supply-chain projects for vehicle applications
+
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+
 ### Security & Tamper-Resistant Screws to Drawing
 Source: https://zufek.net/products/security-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 CORE CUSTOM SCREWS
 
@@ -2398,6 +2712,30 @@ Provide the drive drawing or matching tool specification. Tamper resistance depe
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
 
+#### Specification reference values
+
+Typical and demanding requirements that drawings for this type of part commonly specify, with the governing standard. These are industry reference values, not a guaranteed ZUFEK capability: the achievable values for your part are confirmed in drawing review and stated in the quotation.
+
+Parameter Typical requirement Demanding requirement (example) Reference
+
+Drive feature Hexalobular drive to ISO 10664 Pin-in or proprietary security drive gauged to a controlled tool reference ISO 10664
+
+External thread tolerance 6g 4h or 5h4h where the fit or locking is critical, checked with GO/NO-GO ring gauges ISO 965-1, ISO 1502
+
+Property class, carbon and alloy steel 8.8 10.9 or 12.9, with surface and core hardness checks ISO 898-1
+
+Property class, stainless steel A2-70 A4-80 ISO 3506-1
+
+Corrosion protection Electroplated zinc with passivation Zinc flake, e.g. 720 h neutral salt spray without red rust ISO 4042, 10683, 9227
+
+Hydrogen embrittlement control Risk review for electroplated parts Baking after plating for parts of 320 HV and above (class 10.9 and higher) ISO 4042
+
+Dimensional inspection Sampling plan on critical features 100% CCD vision sorting of the agreed critical features, with measurement records ISO 2859-1
+
+Technical cleanliness No visible oil residue or chips Particle limits by size class, extraction and analysis to ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Approval documents Dimensional report and material certificate PPAP submission level 3 with an EN 10204 3.1 certificate AIAG PPAP, EN 10204
+
 #### Standard references
 
 Custom parts in this family are often derived from the standards below. Use them as a shared starting point; the approved drawing states whether and where the part follows a standard.
@@ -2407,6 +2745,22 @@ Standard Scope
 ISO 10664 Hexalobular internal driving feature. Pin-in and other security variants are usually defined by the drawing or a tool reference.
 
 Property classes: ISO 898-1 for carbon and alloy steel, ISO 3506-1 for stainless steel. Coatings are commonly specified to ISO 4042 (electroplating) or ISO 10683 (zinc flake).
+
+#### Buying from ZUFEK
+
+Practical terms for a custom screw quotation. Items marked in the quotation take precedence over this summary.
+
+Since 2005
+
+Dalang, Dongguan, China
+
+Cold heading, CNC and Swiss-type turning
+
+CCD vision inspection
+
+Component supply-chain projects for vehicle applications
+
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 CONNECTED SPECIFICATION TOPICS
 
@@ -2422,7 +2776,7 @@ A2/A4 groups and classes such as 70 or 80 describe finished stainless fasteners 
 
 ### Custom Hollow & Through-Hole Screws
 Source: https://zufek.net/products/hollow-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 CORE CUSTOM SCREWS
 
@@ -2536,6 +2890,30 @@ Review the smallest remaining wall at the thread root and at intersecting holes.
 
 Connect bore finishing, cleaning and inspection Tooling and sampling typically take approximately 10–15 days after technical review and confirmation. Confirm the starting milestone, sample acceptance and repeat-production schedule in the quotation.
 
+#### Specification reference values
+
+Typical and demanding requirements that drawings for this type of part commonly specify, with the governing standard. These are industry reference values, not a guaranteed ZUFEK capability: the achievable values for your part are confirmed in drawing review and stated in the quotation.
+
+Parameter Typical requirement Demanding requirement (example) Reference
+
+Sealing face Ra 3.2 µm Ra 0.8 µm or finer, flatness 0.02 mm, leak or pressure tested ISO 21920-2, ISO 1101
+
+External thread tolerance 6g 4h or 5h4h where the fit or locking is critical, checked with GO/NO-GO ring gauges ISO 965-1, ISO 1502
+
+Property class, carbon and alloy steel 8.8 10.9 or 12.9, with surface and core hardness checks ISO 898-1
+
+Property class, stainless steel A2-70 A4-80 ISO 3506-1
+
+Corrosion protection Electroplated zinc with passivation Zinc flake, e.g. 720 h neutral salt spray without red rust ISO 4042, 10683, 9227
+
+Hydrogen embrittlement control Risk review for electroplated parts Baking after plating for parts of 320 HV and above (class 10.9 and higher) ISO 4042
+
+Dimensional inspection Sampling plan on critical features 100% CCD vision sorting of the agreed critical features, with measurement records ISO 2859-1
+
+Technical cleanliness No visible oil residue or chips Particle limits by size class, extraction and analysis to ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Approval documents Dimensional report and material certificate PPAP submission level 3 with an EN 10204 3.1 certificate AIAG PPAP, EN 10204
+
 #### Standard references
 
 Custom parts in this family are often derived from the standards below. Use them as a shared starting point; the approved drawing states whether and where the part follows a standard.
@@ -2545,6 +2923,22 @@ Standard Scope
 DIN 7643 Banjo bolts for pipe unions in fluid connections.
 
 Property classes: ISO 898-1 for carbon and alloy steel, ISO 3506-1 for stainless steel. Coatings are commonly specified to ISO 4042 (electroplating) or ISO 10683 (zinc flake).
+
+#### Buying from ZUFEK
+
+Practical terms for a custom screw quotation. Items marked in the quotation take precedence over this summary.
+
+Since 2005
+
+Dalang, Dongguan, China
+
+Cold heading, CNC and Swiss-type turning
+
+CCD vision inspection
+
+Component supply-chain projects for vehicle applications
+
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 CONNECTED SPECIFICATION TOPICS
 
@@ -2572,7 +2966,7 @@ Copper strength varies substantially with alloy, product form and temper. The fo
 
 ### Custom Flange Screws to Drawing
 Source: https://zufek.net/products/flange-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 CORE CUSTOM SCREWS
 
@@ -2704,6 +3098,28 @@ Include the mating material and bearing-face requirements. A larger flange does 
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
 
+#### Specification reference values
+
+Typical and demanding requirements that drawings for this type of part commonly specify, with the governing standard. These are industry reference values, not a guaranteed ZUFEK capability: the achievable values for your part are confirmed in drawing review and stated in the quotation.
+
+Parameter Typical requirement Demanding requirement (example) Reference
+
+External thread tolerance 6g 4h or 5h4h where the fit or locking is critical, checked with GO/NO-GO ring gauges ISO 965-1, ISO 1502
+
+Property class, carbon and alloy steel 8.8 10.9 or 12.9, with surface and core hardness checks ISO 898-1
+
+Property class, stainless steel A2-70 A4-80 ISO 3506-1
+
+Corrosion protection Electroplated zinc with passivation Zinc flake, e.g. 720 h neutral salt spray without red rust ISO 4042, 10683, 9227
+
+Hydrogen embrittlement control Risk review for electroplated parts Baking after plating for parts of 320 HV and above (class 10.9 and higher) ISO 4042
+
+Dimensional inspection Sampling plan on critical features 100% CCD vision sorting of the agreed critical features, with measurement records ISO 2859-1
+
+Technical cleanliness No visible oil residue or chips Particle limits by size class, extraction and analysis to ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Approval documents Dimensional report and material certificate PPAP submission level 3 with an EN 10204 3.1 certificate AIAG PPAP, EN 10204
+
 #### Standard references
 
 Custom parts in this family are often derived from the standards below. Use them as a shared starting point; the approved drawing states whether and where the part follows a standard.
@@ -2713,6 +3129,22 @@ Standard Scope
 ISO 4162 Hexagon flange bolts with an integral bearing face.
 
 Property classes: ISO 898-1 for carbon and alloy steel, ISO 3506-1 for stainless steel. Coatings are commonly specified to ISO 4042 (electroplating) or ISO 10683 (zinc flake).
+
+#### Buying from ZUFEK
+
+Practical terms for a custom screw quotation. Items marked in the quotation take precedence over this summary.
+
+Since 2005
+
+Dalang, Dongguan, China
+
+Cold heading, CNC and Swiss-type turning
+
+CCD vision inspection
+
+Component supply-chain projects for vehicle applications
+
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 CONNECTED SPECIFICATION TOPICS
 
@@ -2740,7 +3172,7 @@ A preassembled screw is supplied as a small assembly. The washer, retention meth
 
 ### Knurled Thumb & Adjustment Screws to Drawing
 Source: https://zufek.net/products/knurled-thumb-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 CORE CUSTOM SCREWS
 
@@ -2874,6 +3306,28 @@ Specify head grip, adjustment travel and any required locking method. Hand grip 
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
 
+#### Specification reference values
+
+Typical and demanding requirements that drawings for this type of part commonly specify, with the governing standard. These are industry reference values, not a guaranteed ZUFEK capability: the achievable values for your part are confirmed in drawing review and stated in the quotation.
+
+Parameter Typical requirement Demanding requirement (example) Reference
+
+External thread tolerance 6g 4h or 5h4h where the fit or locking is critical, checked with GO/NO-GO ring gauges ISO 965-1, ISO 1502
+
+Property class, carbon and alloy steel 8.8 10.9 or 12.9, with surface and core hardness checks ISO 898-1
+
+Property class, stainless steel A2-70 A4-80 ISO 3506-1
+
+Corrosion protection Electroplated zinc with passivation Zinc flake, e.g. 720 h neutral salt spray without red rust ISO 4042, 10683, 9227
+
+Hydrogen embrittlement control Risk review for electroplated parts Baking after plating for parts of 320 HV and above (class 10.9 and higher) ISO 4042
+
+Dimensional inspection Sampling plan on critical features 100% CCD vision sorting of the agreed critical features, with measurement records ISO 2859-1
+
+Technical cleanliness No visible oil residue or chips Particle limits by size class, extraction and analysis to ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Approval documents Dimensional report and material certificate PPAP submission level 3 with an EN 10204 3.1 certificate AIAG PPAP, EN 10204
+
 #### Standard references
 
 Custom parts in this family are often derived from the standards below. Use them as a shared starting point; the approved drawing states whether and where the part follows a standard.
@@ -2883,6 +3337,22 @@ Standard Scope
 DIN 464 / DIN 653 Knurled thumb screws, high and low head types.
 
 Property classes: ISO 898-1 for carbon and alloy steel, ISO 3506-1 for stainless steel. Coatings are commonly specified to ISO 4042 (electroplating) or ISO 10683 (zinc flake).
+
+#### Buying from ZUFEK
+
+Practical terms for a custom screw quotation. Items marked in the quotation take precedence over this summary.
+
+Since 2005
+
+Dalang, Dongguan, China
+
+Cold heading, CNC and Swiss-type turning
+
+CCD vision inspection
+
+Component supply-chain projects for vehicle applications
+
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 CONNECTED SPECIFICATION TOPICS
 
@@ -2910,7 +3380,7 @@ Strength changes with composition and temper. The example below is published typ
 
 ### Custom Set Screws & Grub Screws to Drawing
 Source: https://zufek.net/products/set-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 CORE CUSTOM SCREWS
 
@@ -3040,6 +3510,30 @@ State tip geometry, mating surface, drive and expected function. Clamping perfor
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
 
+#### Specification reference values
+
+Typical and demanding requirements that drawings for this type of part commonly specify, with the governing standard. These are industry reference values, not a guaranteed ZUFEK capability: the achievable values for your part are confirmed in drawing review and stated in the quotation.
+
+Parameter Typical requirement Demanding requirement (example) Reference
+
+Property class, set screws 33H 45H, with point hardness checked ISO 898-5
+
+External thread tolerance 6g 4h or 5h4h where the fit or locking is critical, checked with GO/NO-GO ring gauges ISO 965-1, ISO 1502
+
+Property class, carbon and alloy steel 8.8 10.9 or 12.9, with surface and core hardness checks ISO 898-1
+
+Property class, stainless steel A2-70 A4-80 ISO 3506-1
+
+Corrosion protection Electroplated zinc with passivation Zinc flake, e.g. 720 h neutral salt spray without red rust ISO 4042, 10683, 9227
+
+Hydrogen embrittlement control Risk review for electroplated parts Baking after plating for parts of 320 HV and above (class 10.9 and higher) ISO 4042
+
+Dimensional inspection Sampling plan on critical features 100% CCD vision sorting of the agreed critical features, with measurement records ISO 2859-1
+
+Technical cleanliness No visible oil residue or chips Particle limits by size class, extraction and analysis to ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Approval documents Dimensional report and material certificate PPAP submission level 3 with an EN 10204 3.1 certificate AIAG PPAP, EN 10204
+
 #### Standard references
 
 Custom parts in this family are often derived from the standards below. Use them as a shared starting point; the approved drawing states whether and where the part follows a standard.
@@ -3049,6 +3543,22 @@ Standard Scope
 ISO 4026, 4027, 4028, 4029 Hexagon socket set screws with flat, cone, dog and cup points.
 
 Property classes: ISO 898-1 for carbon and alloy steel, ISO 3506-1 for stainless steel. Coatings are commonly specified to ISO 4042 (electroplating) or ISO 10683 (zinc flake).
+
+#### Buying from ZUFEK
+
+Practical terms for a custom screw quotation. Items marked in the quotation take precedence over this summary.
+
+Since 2005
+
+Dalang, Dongguan, China
+
+Cold heading, CNC and Swiss-type turning
+
+CCD vision inspection
+
+Component supply-chain projects for vehicle applications
+
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 CONNECTED SPECIFICATION TOPICS
 
@@ -3064,7 +3574,7 @@ Specify the finished fastener property class, not a strength inferred from the r
 
 ### Custom T-Slot Bolts to Drawing
 Source: https://zufek.net/products/t-slot-bolts/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 SPECIAL HEADS & FUNCTIONAL BOLTS
 
@@ -3160,6 +3670,28 @@ Provide slot cross-section and insertion method; do not select from head appeara
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
 
+#### Specification reference values
+
+Typical and demanding requirements that drawings for this type of part commonly specify, with the governing standard. These are industry reference values, not a guaranteed ZUFEK capability: the achievable values for your part are confirmed in drawing review and stated in the quotation.
+
+Parameter Typical requirement Demanding requirement (example) Reference
+
+External thread tolerance 6g 4h or 5h4h where the fit or locking is critical, checked with GO/NO-GO ring gauges ISO 965-1, ISO 1502
+
+Property class, carbon and alloy steel 8.8 10.9 or 12.9, with surface and core hardness checks ISO 898-1
+
+Property class, stainless steel A2-70 A4-80 ISO 3506-1
+
+Corrosion protection Electroplated zinc with passivation Zinc flake, e.g. 720 h neutral salt spray without red rust ISO 4042, 10683, 9227
+
+Hydrogen embrittlement control Risk review for electroplated parts Baking after plating for parts of 320 HV and above (class 10.9 and higher) ISO 4042
+
+Dimensional inspection Sampling plan on critical features 100% CCD vision sorting of the agreed critical features, with measurement records ISO 2859-1
+
+Technical cleanliness No visible oil residue or chips Particle limits by size class, extraction and analysis to ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Approval documents Dimensional report and material certificate PPAP submission level 3 with an EN 10204 3.1 certificate AIAG PPAP, EN 10204
+
 #### Standard references
 
 Custom parts in this family are often derived from the standards below. Use them as a shared starting point; the approved drawing states whether and where the part follows a standard.
@@ -3170,9 +3702,25 @@ DIN 186 / DIN 787 T-head bolts with square neck, and T-slot bolts for machine ta
 
 Property classes: ISO 898-1 for carbon and alloy steel, ISO 3506-1 for stainless steel. Coatings are commonly specified to ISO 4042 (electroplating) or ISO 10683 (zinc flake).
 
+#### Buying from ZUFEK
+
+Practical terms for a custom screw quotation. Items marked in the quotation take precedence over this summary.
+
+Since 2005
+
+Dalang, Dongguan, China
+
+Cold heading, CNC and Swiss-type turning
+
+CCD vision inspection
+
+Component supply-chain projects for vehicle applications
+
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+
 ### Custom Eye & Articulating Bolts to Drawing
 Source: https://zufek.net/products/eye-bolts/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 SPECIAL HEADS & FUNCTIONAL BOLTS
 
@@ -3260,6 +3808,28 @@ State force direction and intended use. Any lifting application needs an approve
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
 
+#### Specification reference values
+
+Typical and demanding requirements that drawings for this type of part commonly specify, with the governing standard. These are industry reference values, not a guaranteed ZUFEK capability: the achievable values for your part are confirmed in drawing review and stated in the quotation.
+
+Parameter Typical requirement Demanding requirement (example) Reference
+
+External thread tolerance 6g 4h or 5h4h where the fit or locking is critical, checked with GO/NO-GO ring gauges ISO 965-1, ISO 1502
+
+Property class, carbon and alloy steel 8.8 10.9 or 12.9, with surface and core hardness checks ISO 898-1
+
+Property class, stainless steel A2-70 A4-80 ISO 3506-1
+
+Corrosion protection Electroplated zinc with passivation Zinc flake, e.g. 720 h neutral salt spray without red rust ISO 4042, 10683, 9227
+
+Hydrogen embrittlement control Risk review for electroplated parts Baking after plating for parts of 320 HV and above (class 10.9 and higher) ISO 4042
+
+Dimensional inspection Sampling plan on critical features 100% CCD vision sorting of the agreed critical features, with measurement records ISO 2859-1
+
+Technical cleanliness No visible oil residue or chips Particle limits by size class, extraction and analysis to ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Approval documents Dimensional report and material certificate PPAP submission level 3 with an EN 10204 3.1 certificate AIAG PPAP, EN 10204
+
 #### Standard references
 
 Custom parts in this family are often derived from the standards below. Use them as a shared starting point; the approved drawing states whether and where the part follows a standard.
@@ -3270,9 +3840,25 @@ DIN 444 Eye bolts for articulating and clamping connections; not intended for li
 
 Property classes: ISO 898-1 for carbon and alloy steel, ISO 3506-1 for stainless steel. Coatings are commonly specified to ISO 4042 (electroplating) or ISO 10683 (zinc flake).
 
+#### Buying from ZUFEK
+
+Practical terms for a custom screw quotation. Items marked in the quotation take precedence over this summary.
+
+Since 2005
+
+Dalang, Dongguan, China
+
+Cold heading, CNC and Swiss-type turning
+
+CCD vision inspection
+
+Component supply-chain projects for vehicle applications
+
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+
 ### Custom Lifting Eye Bolt Designs to Drawing
 Source: https://zufek.net/products/lifting-eye-bolts/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 SPECIAL HEADS & FUNCTIONAL BOLTS
 
@@ -3358,6 +3944,30 @@ Supply the approved load case and applicable standard. Custom geometry is not a 
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
 
+#### Specification reference values
+
+Typical and demanding requirements that drawings for this type of part commonly specify, with the governing standard. These are industry reference values, not a guaranteed ZUFEK capability: the achievable values for your part are confirmed in drawing review and stated in the quotation.
+
+Parameter Typical requirement Demanding requirement (example) Reference
+
+Load marking and verification Working load limit marked to DIN 580 Proof load test and traceable marking for every lot DIN 580
+
+External thread tolerance 6g 4h or 5h4h where the fit or locking is critical, checked with GO/NO-GO ring gauges ISO 965-1, ISO 1502
+
+Property class, carbon and alloy steel 8.8 10.9 or 12.9, with surface and core hardness checks ISO 898-1
+
+Property class, stainless steel A2-70 A4-80 ISO 3506-1
+
+Corrosion protection Electroplated zinc with passivation Zinc flake, e.g. 720 h neutral salt spray without red rust ISO 4042, 10683, 9227
+
+Hydrogen embrittlement control Risk review for electroplated parts Baking after plating for parts of 320 HV and above (class 10.9 and higher) ISO 4042
+
+Dimensional inspection Sampling plan on critical features 100% CCD vision sorting of the agreed critical features, with measurement records ISO 2859-1
+
+Technical cleanliness No visible oil residue or chips Particle limits by size class, extraction and analysis to ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Approval documents Dimensional report and material certificate PPAP submission level 3 with an EN 10204 3.1 certificate AIAG PPAP, EN 10204
+
 #### Standard references
 
 Custom parts in this family are often derived from the standards below. Use them as a shared starting point; the approved drawing states whether and where the part follows a standard.
@@ -3368,9 +3978,25 @@ DIN 580 Lifting eye bolts. Lifting use must meet the applicable standard and loc
 
 Property classes: ISO 898-1 for carbon and alloy steel, ISO 3506-1 for stainless steel. Coatings are commonly specified to ISO 4042 (electroplating) or ISO 10683 (zinc flake).
 
+#### Buying from ZUFEK
+
+Practical terms for a custom screw quotation. Items marked in the quotation take precedence over this summary.
+
+Since 2005
+
+Dalang, Dongguan, China
+
+Cold heading, CNC and Swiss-type turning
+
+CCD vision inspection
+
+Component supply-chain projects for vehicle applications
+
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+
 ### Custom U-Bolts to Drawing
 Source: https://zufek.net/products/u-bolts/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 SPECIAL HEADS & FUNCTIONAL BOLTS
 
@@ -3456,6 +4082,28 @@ Provide the clamped cross-section and load requirements. Material, bend process 
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
 
+#### Specification reference values
+
+Typical and demanding requirements that drawings for this type of part commonly specify, with the governing standard. These are industry reference values, not a guaranteed ZUFEK capability: the achievable values for your part are confirmed in drawing review and stated in the quotation.
+
+Parameter Typical requirement Demanding requirement (example) Reference
+
+External thread tolerance 6g 4h or 5h4h where the fit or locking is critical, checked with GO/NO-GO ring gauges ISO 965-1, ISO 1502
+
+Property class, carbon and alloy steel 8.8 10.9 or 12.9, with surface and core hardness checks ISO 898-1
+
+Property class, stainless steel A2-70 A4-80 ISO 3506-1
+
+Corrosion protection Electroplated zinc with passivation Zinc flake, e.g. 720 h neutral salt spray without red rust ISO 4042, 10683, 9227
+
+Hydrogen embrittlement control Risk review for electroplated parts Baking after plating for parts of 320 HV and above (class 10.9 and higher) ISO 4042
+
+Dimensional inspection Sampling plan on critical features 100% CCD vision sorting of the agreed critical features, with measurement records ISO 2859-1
+
+Technical cleanliness No visible oil residue or chips Particle limits by size class, extraction and analysis to ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Approval documents Dimensional report and material certificate PPAP submission level 3 with an EN 10204 3.1 certificate AIAG PPAP, EN 10204
+
 #### Standard references
 
 Custom parts in this family are often derived from the standards below. Use them as a shared starting point; the approved drawing states whether and where the part follows a standard.
@@ -3466,9 +4114,25 @@ DIN 3570 U-bolts for pipe mounting.
 
 Property classes: ISO 898-1 for carbon and alloy steel, ISO 3506-1 for stainless steel. Coatings are commonly specified to ISO 4042 (electroplating) or ISO 10683 (zinc flake).
 
+#### Buying from ZUFEK
+
+Practical terms for a custom screw quotation. Items marked in the quotation take precedence over this summary.
+
+Since 2005
+
+Dalang, Dongguan, China
+
+Cold heading, CNC and Swiss-type turning
+
+CCD vision inspection
+
+Component supply-chain projects for vehicle applications
+
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+
 ### Custom Square Head Bolts to Drawing
 Source: https://zufek.net/products/square-head-bolts/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 SPECIAL HEADS & FUNCTIONAL BOLTS
 
@@ -3556,6 +4220,28 @@ Show the wrench access or retaining pocket and required mechanical properties. I
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
 
+#### Specification reference values
+
+Typical and demanding requirements that drawings for this type of part commonly specify, with the governing standard. These are industry reference values, not a guaranteed ZUFEK capability: the achievable values for your part are confirmed in drawing review and stated in the quotation.
+
+Parameter Typical requirement Demanding requirement (example) Reference
+
+External thread tolerance 6g 4h or 5h4h where the fit or locking is critical, checked with GO/NO-GO ring gauges ISO 965-1, ISO 1502
+
+Property class, carbon and alloy steel 8.8 10.9 or 12.9, with surface and core hardness checks ISO 898-1
+
+Property class, stainless steel A2-70 A4-80 ISO 3506-1
+
+Corrosion protection Electroplated zinc with passivation Zinc flake, e.g. 720 h neutral salt spray without red rust ISO 4042, 10683, 9227
+
+Hydrogen embrittlement control Risk review for electroplated parts Baking after plating for parts of 320 HV and above (class 10.9 and higher) ISO 4042
+
+Dimensional inspection Sampling plan on critical features 100% CCD vision sorting of the agreed critical features, with measurement records ISO 2859-1
+
+Technical cleanliness No visible oil residue or chips Particle limits by size class, extraction and analysis to ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Approval documents Dimensional report and material certificate PPAP submission level 3 with an EN 10204 3.1 certificate AIAG PPAP, EN 10204
+
 #### Standard references
 
 Custom parts in this family are often derived from the standards below. Use them as a shared starting point; the approved drawing states whether and where the part follows a standard.
@@ -3566,9 +4252,25 @@ DIN 478, 479, 480 Square head bolts with collar or dog-point variants.
 
 Property classes: ISO 898-1 for carbon and alloy steel, ISO 3506-1 for stainless steel. Coatings are commonly specified to ISO 4042 (electroplating) or ISO 10683 (zinc flake).
 
+#### Buying from ZUFEK
+
+Practical terms for a custom screw quotation. Items marked in the quotation take precedence over this summary.
+
+Since 2005
+
+Dalang, Dongguan, China
+
+Cold heading, CNC and Swiss-type turning
+
+CCD vision inspection
+
+Component supply-chain projects for vehicle applications
+
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+
 ### Custom Carriage Bolts to Drawing
 Source: https://zufek.net/products/carriage-bolts/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 SPECIAL HEADS & FUNCTIONAL BOLTS
 
@@ -3654,6 +4356,28 @@ Provide the mating-hole geometry and bearing material; neck engagement is part o
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
 
+#### Specification reference values
+
+Typical and demanding requirements that drawings for this type of part commonly specify, with the governing standard. These are industry reference values, not a guaranteed ZUFEK capability: the achievable values for your part are confirmed in drawing review and stated in the quotation.
+
+Parameter Typical requirement Demanding requirement (example) Reference
+
+External thread tolerance 6g 4h or 5h4h where the fit or locking is critical, checked with GO/NO-GO ring gauges ISO 965-1, ISO 1502
+
+Property class, carbon and alloy steel 8.8 10.9 or 12.9, with surface and core hardness checks ISO 898-1
+
+Property class, stainless steel A2-70 A4-80 ISO 3506-1
+
+Corrosion protection Electroplated zinc with passivation Zinc flake, e.g. 720 h neutral salt spray without red rust ISO 4042, 10683, 9227
+
+Hydrogen embrittlement control Risk review for electroplated parts Baking after plating for parts of 320 HV and above (class 10.9 and higher) ISO 4042
+
+Dimensional inspection Sampling plan on critical features 100% CCD vision sorting of the agreed critical features, with measurement records ISO 2859-1
+
+Technical cleanliness No visible oil residue or chips Particle limits by size class, extraction and analysis to ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Approval documents Dimensional report and material certificate PPAP submission level 3 with an EN 10204 3.1 certificate AIAG PPAP, EN 10204
+
 #### Standard references
 
 Custom parts in this family are often derived from the standards below. Use them as a shared starting point; the approved drawing states whether and where the part follows a standard.
@@ -3664,9 +4388,25 @@ DIN 603 / ISO 8677 Cup head square neck bolts.
 
 Property classes: ISO 898-1 for carbon and alloy steel, ISO 3506-1 for stainless steel. Coatings are commonly specified to ISO 4042 (electroplating) or ISO 10683 (zinc flake).
 
+#### Buying from ZUFEK
+
+Practical terms for a custom screw quotation. Items marked in the quotation take precedence over this summary.
+
+Since 2005
+
+Dalang, Dongguan, China
+
+Cold heading, CNC and Swiss-type turning
+
+CCD vision inspection
+
+Component supply-chain projects for vehicle applications
+
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+
 ### Eccentric & Angled Head Screws to Drawing
 Source: https://zufek.net/products/eccentric-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 SPECIAL HEADS & FUNCTIONAL BOLTS
 
@@ -3762,9 +4502,51 @@ Provide an assembly view, datum scheme and required adjustment range. Identify t
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
 
+#### Specification reference values
+
+Typical and demanding requirements that drawings for this type of part commonly specify, with the governing standard. These are industry reference values, not a guaranteed ZUFEK capability: the achievable values for your part are confirmed in drawing review and stated in the quotation.
+
+Parameter Typical requirement Demanding requirement (example) Reference
+
+Shoulder surface roughness Ra 1.6–3.2 µm (turned) Ra 0.4–0.8 µm (ground) ISO 21920-2
+
+Coaxiality of shoulder to thread Ø0.1 mm Ø0.02–0.05 mm ISO 1101
+
+External thread tolerance 6g 4h or 5h4h where the fit or locking is critical, checked with GO/NO-GO ring gauges ISO 965-1, ISO 1502
+
+Property class, carbon and alloy steel 8.8 10.9 or 12.9, with surface and core hardness checks ISO 898-1
+
+Property class, stainless steel A2-70 A4-80 ISO 3506-1
+
+Corrosion protection Electroplated zinc with passivation Zinc flake, e.g. 720 h neutral salt spray without red rust ISO 4042, 10683, 9227
+
+Hydrogen embrittlement control Risk review for electroplated parts Baking after plating for parts of 320 HV and above (class 10.9 and higher) ISO 4042
+
+Dimensional inspection Sampling plan on critical features 100% CCD vision sorting of the agreed critical features, with measurement records ISO 2859-1
+
+Technical cleanliness No visible oil residue or chips Particle limits by size class, extraction and analysis to ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Approval documents Dimensional report and material certificate PPAP submission level 3 with an EN 10204 3.1 certificate AIAG PPAP, EN 10204
+
+#### Buying from ZUFEK
+
+Practical terms for a custom screw quotation. Items marked in the quotation take precedence over this summary.
+
+Since 2005
+
+Dalang, Dongguan, China
+
+Cold heading, CNC and Swiss-type turning
+
+CCD vision inspection
+
+Component supply-chain projects for vehicle applications
+
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+
 ### Custom Double-Ended Studs to Drawing
 Source: https://zufek.net/products/double-ended-studs/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 SPECIAL HEADS & FUNCTIONAL BOLTS
 
@@ -3860,6 +4642,28 @@ State both mating threads, shoulder seating and assembly sequence. Identify the 
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
 
+#### Specification reference values
+
+Typical and demanding requirements that drawings for this type of part commonly specify, with the governing standard. These are industry reference values, not a guaranteed ZUFEK capability: the achievable values for your part are confirmed in drawing review and stated in the quotation.
+
+Parameter Typical requirement Demanding requirement (example) Reference
+
+External thread tolerance 6g 4h or 5h4h where the fit or locking is critical, checked with GO/NO-GO ring gauges ISO 965-1, ISO 1502
+
+Property class, carbon and alloy steel 8.8 10.9 or 12.9, with surface and core hardness checks ISO 898-1
+
+Property class, stainless steel A2-70 A4-80 ISO 3506-1
+
+Corrosion protection Electroplated zinc with passivation Zinc flake, e.g. 720 h neutral salt spray without red rust ISO 4042, 10683, 9227
+
+Hydrogen embrittlement control Risk review for electroplated parts Baking after plating for parts of 320 HV and above (class 10.9 and higher) ISO 4042
+
+Dimensional inspection Sampling plan on critical features 100% CCD vision sorting of the agreed critical features, with measurement records ISO 2859-1
+
+Technical cleanliness No visible oil residue or chips Particle limits by size class, extraction and analysis to ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Approval documents Dimensional report and material certificate PPAP submission level 3 with an EN 10204 3.1 certificate AIAG PPAP, EN 10204
+
 #### Standard references
 
 Custom parts in this family are often derived from the standards below. Use them as a shared starting point; the approved drawing states whether and where the part follows a standard.
@@ -3869,6 +4673,22 @@ Standard Scope
 DIN 835, 938, 939, 940 Double-end studs with metal-end lengths of 2d, 1d, 1.25d and 2.5d.
 
 Property classes: ISO 898-1 for carbon and alloy steel, ISO 3506-1 for stainless steel. Coatings are commonly specified to ISO 4042 (electroplating) or ISO 10683 (zinc flake).
+
+#### Buying from ZUFEK
+
+Practical terms for a custom screw quotation. Items marked in the quotation take precedence over this summary.
+
+Since 2005
+
+Dalang, Dongguan, China
+
+Cold heading, CNC and Swiss-type turning
+
+CCD vision inspection
+
+Component supply-chain projects for vehicle applications
+
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 CONNECTED SPECIFICATION TOPICS
 
@@ -3890,7 +4710,7 @@ Copper strength varies substantially with alloy, product form and temper. The fo
 
 ### Fine & Extra-Fine Pitch Screws to Drawing
 Source: https://zufek.net/products/fine-thread-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 SPECIAL THREADS & SHANKS
 
@@ -3978,6 +4798,30 @@ Fine pitch alone does not guarantee resistance to loosening. Specify locking and
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
 
+#### Specification reference values
+
+Typical and demanding requirements that drawings for this type of part commonly specify, with the governing standard. These are industry reference values, not a guaranteed ZUFEK capability: the achievable values for your part are confirmed in drawing review and stated in the quotation.
+
+Parameter Typical requirement Demanding requirement (example) Reference
+
+Thread profile ISO metric fine pitch, 6g Special pitch or profile, with thread gauges made to the drawing ISO 261, ISO 965-1
+
+External thread tolerance 6g 4h or 5h4h where the fit or locking is critical, checked with GO/NO-GO ring gauges ISO 965-1, ISO 1502
+
+Property class, carbon and alloy steel 8.8 10.9 or 12.9, with surface and core hardness checks ISO 898-1
+
+Property class, stainless steel A2-70 A4-80 ISO 3506-1
+
+Corrosion protection Electroplated zinc with passivation Zinc flake, e.g. 720 h neutral salt spray without red rust ISO 4042, 10683, 9227
+
+Hydrogen embrittlement control Risk review for electroplated parts Baking after plating for parts of 320 HV and above (class 10.9 and higher) ISO 4042
+
+Dimensional inspection Sampling plan on critical features 100% CCD vision sorting of the agreed critical features, with measurement records ISO 2859-1
+
+Technical cleanliness No visible oil residue or chips Particle limits by size class, extraction and analysis to ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Approval documents Dimensional report and material certificate PPAP submission level 3 with an EN 10204 3.1 certificate AIAG PPAP, EN 10204
+
 #### Standard references
 
 Custom parts in this family are often derived from the standards below. Use them as a shared starting point; the approved drawing states whether and where the part follows a standard.
@@ -3987,6 +4831,22 @@ Standard Scope
 ISO 261 / ISO 262 ISO metric screw threads: general plan and selected sizes, including fine pitches.
 
 Property classes: ISO 898-1 for carbon and alloy steel, ISO 3506-1 for stainless steel. Coatings are commonly specified to ISO 4042 (electroplating) or ISO 10683 (zinc flake).
+
+#### Buying from ZUFEK
+
+Practical terms for a custom screw quotation. Items marked in the quotation take precedence over this summary.
+
+Since 2005
+
+Dalang, Dongguan, China
+
+Cold heading, CNC and Swiss-type turning
+
+CCD vision inspection
+
+Component supply-chain projects for vehicle applications
+
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 CONNECTED SPECIFICATION TOPICS
 
@@ -4008,7 +4868,7 @@ Commercially pure Grade 2 and Ti-6Al-4V are different materials. Grade, product 
 
 ### Special & Compound Thread Profiles to Drawing
 Source: https://zufek.net/products/special-thread-profiles/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 SPECIAL THREADS & SHANKS
 
@@ -4096,6 +4956,46 @@ Self-locking depends on geometry, friction and operating conditions. Do not assu
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
 
+#### Specification reference values
+
+Typical and demanding requirements that drawings for this type of part commonly specify, with the governing standard. These are industry reference values, not a guaranteed ZUFEK capability: the achievable values for your part are confirmed in drawing review and stated in the quotation.
+
+Parameter Typical requirement Demanding requirement (example) Reference
+
+Thread profile ISO metric fine pitch, 6g Special pitch or profile, with thread gauges made to the drawing ISO 261, ISO 965-1
+
+External thread tolerance 6g 4h or 5h4h where the fit or locking is critical, checked with GO/NO-GO ring gauges ISO 965-1, ISO 1502
+
+Property class, carbon and alloy steel 8.8 10.9 or 12.9, with surface and core hardness checks ISO 898-1
+
+Property class, stainless steel A2-70 A4-80 ISO 3506-1
+
+Corrosion protection Electroplated zinc with passivation Zinc flake, e.g. 720 h neutral salt spray without red rust ISO 4042, 10683, 9227
+
+Hydrogen embrittlement control Risk review for electroplated parts Baking after plating for parts of 320 HV and above (class 10.9 and higher) ISO 4042
+
+Dimensional inspection Sampling plan on critical features 100% CCD vision sorting of the agreed critical features, with measurement records ISO 2859-1
+
+Technical cleanliness No visible oil residue or chips Particle limits by size class, extraction and analysis to ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Approval documents Dimensional report and material certificate PPAP submission level 3 with an EN 10204 3.1 certificate AIAG PPAP, EN 10204
+
+#### Buying from ZUFEK
+
+Practical terms for a custom screw quotation. Items marked in the quotation take precedence over this summary.
+
+Since 2005
+
+Dalang, Dongguan, China
+
+Cold heading, CNC and Swiss-type turning
+
+CCD vision inspection
+
+Component supply-chain projects for vehicle applications
+
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+
 CONNECTED SPECIFICATION TOPICS
 
 #### Connect the part to its requirements.
@@ -4110,7 +5010,7 @@ Strength changes with composition and temper. The example below is published typ
 
 ### Modified-Tip Self-Tapping Screws to Drawing
 Source: https://zufek.net/products/modified-tip-self-tapping-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 SPECIAL THREADS & SHANKS
 
@@ -4196,6 +5096,30 @@ Cutting tips can generate chips. Debris and breakthrough control must be demonst
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
 
+#### Specification reference values
+
+Typical and demanding requirements that drawings for this type of part commonly specify, with the governing standard. These are industry reference values, not a guaranteed ZUFEK capability: the achievable values for your part are confirmed in drawing review and stated in the quotation.
+
+Parameter Typical requirement Demanding requirement (example) Reference
+
+Case hardening and torque tests Case hardened to ISO 2702 Case depth, surface and core hardness recorded per lot, with drive and failure torque tests ISO 2702
+
+External thread tolerance 6g 4h or 5h4h where the fit or locking is critical, checked with GO/NO-GO ring gauges ISO 965-1, ISO 1502
+
+Property class, carbon and alloy steel 8.8 10.9 or 12.9, with surface and core hardness checks ISO 898-1
+
+Property class, stainless steel A2-70 A4-80 ISO 3506-1
+
+Corrosion protection Electroplated zinc with passivation Zinc flake, e.g. 720 h neutral salt spray without red rust ISO 4042, 10683, 9227
+
+Hydrogen embrittlement control Risk review for electroplated parts Baking after plating for parts of 320 HV and above (class 10.9 and higher) ISO 4042
+
+Dimensional inspection Sampling plan on critical features 100% CCD vision sorting of the agreed critical features, with measurement records ISO 2859-1
+
+Technical cleanliness No visible oil residue or chips Particle limits by size class, extraction and analysis to ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Approval documents Dimensional report and material certificate PPAP submission level 3 with an EN 10204 3.1 certificate AIAG PPAP, EN 10204
+
 #### Standard references
 
 Custom parts in this family are often derived from the standards below. Use them as a shared starting point; the approved drawing states whether and where the part follows a standard.
@@ -4205,6 +5129,22 @@ Standard Scope
 ISO 1478 Tapping screw thread profile. Standard head and drive variants are covered by standards such as ISO 7049.
 
 Property classes: ISO 898-1 for carbon and alloy steel, ISO 3506-1 for stainless steel. Coatings are commonly specified to ISO 4042 (electroplating) or ISO 10683 (zinc flake).
+
+#### Buying from ZUFEK
+
+Practical terms for a custom screw quotation. Items marked in the quotation take precedence over this summary.
+
+Since 2005
+
+Dalang, Dongguan, China
+
+Cold heading, CNC and Swiss-type turning
+
+CCD vision inspection
+
+Component supply-chain projects for vehicle applications
+
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 CONNECTED SPECIFICATION TOPICS
 
@@ -4220,7 +5160,7 @@ MATERIAL & FINAL CONDITION
 
 ### Reduced & Variable Shank Screws to Drawing
 Source: https://zufek.net/products/reduced-shank-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 SPECIAL THREADS & SHANKS
 
@@ -4306,9 +5246,49 @@ A reduced shank does not automatically prevent cracking. Supply load and fatigue
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
 
+#### Specification reference values
+
+Typical and demanding requirements that drawings for this type of part commonly specify, with the governing standard. These are industry reference values, not a guaranteed ZUFEK capability: the achievable values for your part are confirmed in drawing review and stated in the quotation.
+
+Parameter Typical requirement Demanding requirement (example) Reference
+
+Coaxiality of shoulder to thread Ø0.1 mm Ø0.02–0.05 mm ISO 1101
+
+External thread tolerance 6g 4h or 5h4h where the fit or locking is critical, checked with GO/NO-GO ring gauges ISO 965-1, ISO 1502
+
+Property class, carbon and alloy steel 8.8 10.9 or 12.9, with surface and core hardness checks ISO 898-1
+
+Property class, stainless steel A2-70 A4-80 ISO 3506-1
+
+Corrosion protection Electroplated zinc with passivation Zinc flake, e.g. 720 h neutral salt spray without red rust ISO 4042, 10683, 9227
+
+Hydrogen embrittlement control Risk review for electroplated parts Baking after plating for parts of 320 HV and above (class 10.9 and higher) ISO 4042
+
+Dimensional inspection Sampling plan on critical features 100% CCD vision sorting of the agreed critical features, with measurement records ISO 2859-1
+
+Technical cleanliness No visible oil residue or chips Particle limits by size class, extraction and analysis to ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Approval documents Dimensional report and material certificate PPAP submission level 3 with an EN 10204 3.1 certificate AIAG PPAP, EN 10204
+
+#### Buying from ZUFEK
+
+Practical terms for a custom screw quotation. Items marked in the quotation take precedence over this summary.
+
+Since 2005
+
+Dalang, Dongguan, China
+
+Cold heading, CNC and Swiss-type turning
+
+CCD vision inspection
+
+Component supply-chain projects for vehicle applications
+
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+
 ### Tapered Shank & Cone Screws to Drawing
 Source: https://zufek.net/products/tapered-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 SPECIAL THREADS & SHANKS
 
@@ -4396,9 +5376,47 @@ Sealing performance requires a matched design and verification; a taper alone do
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
 
+#### Specification reference values
+
+Typical and demanding requirements that drawings for this type of part commonly specify, with the governing standard. These are industry reference values, not a guaranteed ZUFEK capability: the achievable values for your part are confirmed in drawing review and stated in the quotation.
+
+Parameter Typical requirement Demanding requirement (example) Reference
+
+External thread tolerance 6g 4h or 5h4h where the fit or locking is critical, checked with GO/NO-GO ring gauges ISO 965-1, ISO 1502
+
+Property class, carbon and alloy steel 8.8 10.9 or 12.9, with surface and core hardness checks ISO 898-1
+
+Property class, stainless steel A2-70 A4-80 ISO 3506-1
+
+Corrosion protection Electroplated zinc with passivation Zinc flake, e.g. 720 h neutral salt spray without red rust ISO 4042, 10683, 9227
+
+Hydrogen embrittlement control Risk review for electroplated parts Baking after plating for parts of 320 HV and above (class 10.9 and higher) ISO 4042
+
+Dimensional inspection Sampling plan on critical features 100% CCD vision sorting of the agreed critical features, with measurement records ISO 2859-1
+
+Technical cleanliness No visible oil residue or chips Particle limits by size class, extraction and analysis to ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Approval documents Dimensional report and material certificate PPAP submission level 3 with an EN 10204 3.1 certificate AIAG PPAP, EN 10204
+
+#### Buying from ZUFEK
+
+Practical terms for a custom screw quotation. Items marked in the quotation take precedence over this summary.
+
+Since 2005
+
+Dalang, Dongguan, China
+
+Cold heading, CNC and Swiss-type turning
+
+CCD vision inspection
+
+Component supply-chain projects for vehicle applications
+
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+
 ### Screws with Integral Locating Pins to Drawing
 Source: https://zufek.net/products/locating-pin-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 COMPOUND STRUCTURES
 
@@ -4486,9 +5504,53 @@ Provide the mating hole and assembly direction. Confirm which feature locates an
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
 
+#### Specification reference values
+
+Typical and demanding requirements that drawings for this type of part commonly specify, with the governing standard. These are industry reference values, not a guaranteed ZUFEK capability: the achievable values for your part are confirmed in drawing review and stated in the quotation.
+
+Parameter Typical requirement Demanding requirement (example) Reference
+
+Shoulder diameter tolerance f9 h8, h7 or g6 on a ground shoulder ISO 7379, ISO 286-2
+
+Shoulder surface roughness Ra 1.6–3.2 µm (turned) Ra 0.4–0.8 µm (ground) ISO 21920-2
+
+Coaxiality of shoulder to thread Ø0.1 mm Ø0.02–0.05 mm ISO 1101
+
+External thread tolerance 6g 4h or 5h4h where the fit or locking is critical, checked with GO/NO-GO ring gauges ISO 965-1, ISO 1502
+
+Property class, carbon and alloy steel 8.8 10.9 or 12.9, with surface and core hardness checks ISO 898-1
+
+Property class, stainless steel A2-70 A4-80 ISO 3506-1
+
+Corrosion protection Electroplated zinc with passivation Zinc flake, e.g. 720 h neutral salt spray without red rust ISO 4042, 10683, 9227
+
+Hydrogen embrittlement control Risk review for electroplated parts Baking after plating for parts of 320 HV and above (class 10.9 and higher) ISO 4042
+
+Dimensional inspection Sampling plan on critical features 100% CCD vision sorting of the agreed critical features, with measurement records ISO 2859-1
+
+Technical cleanliness No visible oil residue or chips Particle limits by size class, extraction and analysis to ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Approval documents Dimensional report and material certificate PPAP submission level 3 with an EN 10204 3.1 certificate AIAG PPAP, EN 10204
+
+#### Buying from ZUFEK
+
+Practical terms for a custom screw quotation. Items marked in the quotation take precedence over this summary.
+
+Since 2005
+
+Dalang, Dongguan, China
+
+Cold heading, CNC and Swiss-type turning
+
+CCD vision inspection
+
+Component supply-chain projects for vehicle applications
+
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+
 ### Double-Ended Shoulder Screws to Drawing
 Source: https://zufek.net/products/double-ended-shoulder-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 COMPOUND STRUCTURES
 
@@ -4574,9 +5636,53 @@ Include both mating components and explain which end is installed first. Identif
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
 
+#### Specification reference values
+
+Typical and demanding requirements that drawings for this type of part commonly specify, with the governing standard. These are industry reference values, not a guaranteed ZUFEK capability: the achievable values for your part are confirmed in drawing review and stated in the quotation.
+
+Parameter Typical requirement Demanding requirement (example) Reference
+
+Shoulder diameter tolerance f9 h8, h7 or g6 on a ground shoulder ISO 7379, ISO 286-2
+
+Shoulder surface roughness Ra 1.6–3.2 µm (turned) Ra 0.4–0.8 µm (ground) ISO 21920-2
+
+Coaxiality of shoulder to thread Ø0.1 mm Ø0.02–0.05 mm ISO 1101
+
+External thread tolerance 6g 4h or 5h4h where the fit or locking is critical, checked with GO/NO-GO ring gauges ISO 965-1, ISO 1502
+
+Property class, carbon and alloy steel 8.8 10.9 or 12.9, with surface and core hardness checks ISO 898-1
+
+Property class, stainless steel A2-70 A4-80 ISO 3506-1
+
+Corrosion protection Electroplated zinc with passivation Zinc flake, e.g. 720 h neutral salt spray without red rust ISO 4042, 10683, 9227
+
+Hydrogen embrittlement control Risk review for electroplated parts Baking after plating for parts of 320 HV and above (class 10.9 and higher) ISO 4042
+
+Dimensional inspection Sampling plan on critical features 100% CCD vision sorting of the agreed critical features, with measurement records ISO 2859-1
+
+Technical cleanliness No visible oil residue or chips Particle limits by size class, extraction and analysis to ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Approval documents Dimensional report and material certificate PPAP submission level 3 with an EN 10204 3.1 certificate AIAG PPAP, EN 10204
+
+#### Buying from ZUFEK
+
+Practical terms for a custom screw quotation. Items marked in the quotation take precedence over this summary.
+
+Since 2005
+
+Dalang, Dongguan, China
+
+Cold heading, CNC and Swiss-type turning
+
+CCD vision inspection
+
+Component supply-chain projects for vehicle applications
+
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+
 ### Cross-Drilled & Head-Hole Screws to Drawing
 Source: https://zufek.net/products/cross-drilled-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 COMPOUND STRUCTURES
 
@@ -4664,9 +5770,47 @@ State the intended retention method and load requirements; a cross hole alone do
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
 
+#### Specification reference values
+
+Typical and demanding requirements that drawings for this type of part commonly specify, with the governing standard. These are industry reference values, not a guaranteed ZUFEK capability: the achievable values for your part are confirmed in drawing review and stated in the quotation.
+
+Parameter Typical requirement Demanding requirement (example) Reference
+
+External thread tolerance 6g 4h or 5h4h where the fit or locking is critical, checked with GO/NO-GO ring gauges ISO 965-1, ISO 1502
+
+Property class, carbon and alloy steel 8.8 10.9 or 12.9, with surface and core hardness checks ISO 898-1
+
+Property class, stainless steel A2-70 A4-80 ISO 3506-1
+
+Corrosion protection Electroplated zinc with passivation Zinc flake, e.g. 720 h neutral salt spray without red rust ISO 4042, 10683, 9227
+
+Hydrogen embrittlement control Risk review for electroplated parts Baking after plating for parts of 320 HV and above (class 10.9 and higher) ISO 4042
+
+Dimensional inspection Sampling plan on critical features 100% CCD vision sorting of the agreed critical features, with measurement records ISO 2859-1
+
+Technical cleanliness No visible oil residue or chips Particle limits by size class, extraction and analysis to ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Approval documents Dimensional report and material certificate PPAP submission level 3 with an EN 10204 3.1 certificate AIAG PPAP, EN 10204
+
+#### Buying from ZUFEK
+
+Practical terms for a custom screw quotation. Items marked in the quotation take precedence over this summary.
+
+Since 2005
+
+Dalang, Dongguan, China
+
+Cold heading, CNC and Swiss-type turning
+
+CCD vision inspection
+
+Component supply-chain projects for vehicle applications
+
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+
 ### Multi-Step & Multi-Shoulder Screws to Drawing
 Source: https://zufek.net/products/multi-step-screws/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 COMPOUND STRUCTURES
 
@@ -4754,9 +5898,53 @@ Use a datum-based drawing and identify the surfaces that actually locate or carr
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
 
+#### Specification reference values
+
+Typical and demanding requirements that drawings for this type of part commonly specify, with the governing standard. These are industry reference values, not a guaranteed ZUFEK capability: the achievable values for your part are confirmed in drawing review and stated in the quotation.
+
+Parameter Typical requirement Demanding requirement (example) Reference
+
+Shoulder diameter tolerance f9 h8, h7 or g6 on a ground shoulder ISO 7379, ISO 286-2
+
+Shoulder surface roughness Ra 1.6–3.2 µm (turned) Ra 0.4–0.8 µm (ground) ISO 21920-2
+
+Coaxiality of shoulder to thread Ø0.1 mm Ø0.02–0.05 mm ISO 1101
+
+External thread tolerance 6g 4h or 5h4h where the fit or locking is critical, checked with GO/NO-GO ring gauges ISO 965-1, ISO 1502
+
+Property class, carbon and alloy steel 8.8 10.9 or 12.9, with surface and core hardness checks ISO 898-1
+
+Property class, stainless steel A2-70 A4-80 ISO 3506-1
+
+Corrosion protection Electroplated zinc with passivation Zinc flake, e.g. 720 h neutral salt spray without red rust ISO 4042, 10683, 9227
+
+Hydrogen embrittlement control Risk review for electroplated parts Baking after plating for parts of 320 HV and above (class 10.9 and higher) ISO 4042
+
+Dimensional inspection Sampling plan on critical features 100% CCD vision sorting of the agreed critical features, with measurement records ISO 2859-1
+
+Technical cleanliness No visible oil residue or chips Particle limits by size class, extraction and analysis to ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Approval documents Dimensional report and material certificate PPAP submission level 3 with an EN 10204 3.1 certificate AIAG PPAP, EN 10204
+
+#### Buying from ZUFEK
+
+Practical terms for a custom screw quotation. Items marked in the quotation take precedence over this summary.
+
+Since 2005
+
+Dalang, Dongguan, China
+
+Cold heading, CNC and Swiss-type turning
+
+CCD vision inspection
+
+Component supply-chain projects for vehicle applications
+
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+
 ### Custom Clinch Screws & Studs to Drawing
 Source: https://zufek.net/products/custom-clinch-fasteners/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T15:58:33.839Z
 
 COMPOUND STRUCTURES
 
@@ -4842,16 +6030,54 @@ Provide the panel specification and acceptance tests. Do not assume a custom fea
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
 
+#### Specification reference values
+
+Typical and demanding requirements that drawings for this type of part commonly specify, with the governing standard. These are industry reference values, not a guaranteed ZUFEK capability: the achievable values for your part are confirmed in drawing review and stated in the quotation.
+
+Parameter Typical requirement Demanding requirement (example) Reference
+
+External thread tolerance 6g 4h or 5h4h where the fit or locking is critical, checked with GO/NO-GO ring gauges ISO 965-1, ISO 1502
+
+Property class, carbon and alloy steel 8.8 10.9 or 12.9, with surface and core hardness checks ISO 898-1
+
+Property class, stainless steel A2-70 A4-80 ISO 3506-1
+
+Corrosion protection Electroplated zinc with passivation Zinc flake, e.g. 720 h neutral salt spray without red rust ISO 4042, 10683, 9227
+
+Hydrogen embrittlement control Risk review for electroplated parts Baking after plating for parts of 320 HV and above (class 10.9 and higher) ISO 4042
+
+Dimensional inspection Sampling plan on critical features 100% CCD vision sorting of the agreed critical features, with measurement records ISO 2859-1
+
+Technical cleanliness No visible oil residue or chips Particle limits by size class, extraction and analysis to ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Approval documents Dimensional report and material certificate PPAP submission level 3 with an EN 10204 3.1 certificate AIAG PPAP, EN 10204
+
+#### Buying from ZUFEK
+
+Practical terms for a custom screw quotation. Items marked in the quotation take precedence over this summary.
+
+Since 2005
+
+Dalang, Dongguan, China
+
+Cold heading, CNC and Swiss-type turning
+
+CCD vision inspection
+
+Component supply-chain projects for vehicle applications
+
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+
 
 ## Engineering guides
 
 ### Custom Screw RFQ Checklist
 Source: https://zufek.net/guides/rfq-checklist/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T16:02:53.992Z
 
 PRINTABLE PROCUREMENT WORKSHEET
 
-### A clearer RFQ. A more useful reply.
+### Custom screw RFQ checklist. Get a quotation you can use.
 
 Work through the checklist below before submitting. If a detail is not yet known, tell us what still needs to be resolved.
 
@@ -4893,13 +6119,13 @@ Send a drawing revision, sample quantity, expected order volume and the intended
 
 Prepare the RFQ checklist ↗ Compare complete manufacturing routes ↗
 
-### Special Screw Drive & Security Recess Guide
+### Special Screw Drive Types: Pentalobe, Y-Type, Pin-In
 Source: https://zufek.net/guides/drive-types/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T16:02:53.992Z
 
 DRIVE INTERFACE GUIDE
 
-### The right recess. The matching tool.
+### Special screw drive types. Specify the recess and the tool.
 
 Specify the actual interface and available assembly access. A drive name or visual resemblance is not a complete tool-fit definition.
 
@@ -4945,11 +6171,11 @@ Security & Tamper-Resistant Screws ↗ Knurled Thumb & Adjustment Screws ↗ Spe
 
 ### Custom Screw Material & Strength Selection Workflow
 Source: https://zufek.net/guides/material-strength-selection/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T16:02:53.992Z
 
 MATERIAL SELECTION WORKFLOW
 
-### Grade, condition and joint. Make the choice together.
+### Screw material and strength selection. Grade, condition and joint together.
 
 A material name is the beginning of a specification. The required finished properties, environment and assembly determine whether it is suitable.
 
@@ -5053,7 +6279,7 @@ NASA Fastener Design Manual, 1990: general design background
 
 #### Continue exploring
 
-A clearer RFQ. A more useful reply. Shoulder & Step Screws Building a custom fastener inspection and acceptance plan
+Custom screw RFQ checklist. Get a quotation you can use. Shoulder & Step Screws Building a custom fastener inspection and acceptance plan
 
 ### Choosing a manufacturing route for a custom screw
 Source: https://zufek.net/guides/manufacturing-route-selection/
@@ -5323,11 +6549,11 @@ NASA Fastener Design Manual, 1990: general design background
 
 #### Continue exploring
 
-A clearer RFQ. A more useful reply. Choosing a manufacturing route for a custom screw Building a custom fastener inspection and acceptance plan
+Custom screw RFQ checklist. Get a quotation you can use. Choosing a manufacturing route for a custom screw Building a custom fastener inspection and acceptance plan
 
 ### Engineering Guides
 Source: https://zufek.net/guides/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-11-30T16:02:53.992Z
 
 TECHNICAL INSIGHTS
 
@@ -5335,7 +6561,7 @@ TECHNICAL INSIGHTS
 
 Drawing preparation, material selection and drive references for custom fastener RFQs.
 
-#### A clearer RFQ. A more useful reply.
+#### Custom screw RFQ checklist. Get a quotation you can use.
 
 Work through the checklist below before submitting. If a detail is not yet known, tell us what still needs to be resolved.
 
@@ -5343,11 +6569,11 @@ Work through the checklist below before submitting. If a detail is not yet known
 
 A step-by-step drawing review for custom screw RFQs: controlled definition, mating interfaces, critical features, final condition and release evidence.
 
-#### Grade, condition and joint. Make the choice together.
+#### Screw material and strength selection. Grade, condition and joint together.
 
 A material name is the beginning of a specification. The required finished properties, environment and assembly determine whether it is suitable.
 
-#### The right recess. The matching tool.
+#### Special screw drive types. Specify the recess and the tool.
 
 Specify the actual interface and available assembly access. A drive name or visual resemblance is not a complete tool-fit definition.
 
@@ -13522,4 +14748,4 @@ IEA Global Critical Minerals Outlook 2026
 
 #### Continue exploring
 
-Name the material. Define its performance. Grade, condition and joint. Make the choice together. Choosing a manufacturing route for a custom screw Specifying a fastener surface treatment without leaving the interface undefined
+Name the material. Define its performance. Screw material and strength selection. Grade, condition and joint together. Choosing a manufacturing route for a custom screw Specifying a fastener surface treatment without leaving the interface undefined
