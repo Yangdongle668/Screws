@@ -14,6 +14,7 @@ const publicUrls=Object.entries(pages).filter(([,html])=>html.includes('content=
 for(const [url,html] of publicUrls){assert(html.includes('<link rel="canonical" href="'+origin+url+'">'),'Canonical '+url);const {locale}=splitLocale(url);const directory=locale==='en'?llms:fs.readFileSync('static-site/'+locale+'/llms.txt','utf8');assert(directory.includes(']('+origin+url+')'),'LLMS '+url);assert(xml.includes('<loc>'+origin+url+'</loc>'),'Sitemap '+url);assert(!/>\s*undefined\s*</.test(html)&&!/(href|src)="[^"]*undefined/.test(html),'Undefined interpolation '+url);}
 for(const url of ['/admin/','/404/','/privacy/','/cookies/','/legal/','/data-requests/'])assert(!xml.includes('<loc>'+origin+url+'</loc>'));
 assert(pages['/'].includes('Custom metal screws <br><em>manufacturer.</em>'));
+assert(/<script src="\/home\.js\?v=[a-f0-9]{10}" defer>/.test(pages['/'])&&!/ style="/.test(pages['/'].match(/<main[\s\S]*<\/main>/)[0]),'Home script linked; no style attributes (public CSP)');
 assert(pages['/products/'].includes('Find the right structure.'));
 assert(pages['/products/custom-screws/'].includes('Custom screws <br><em>from your drawing.</em>'));
 for(const slug of ['shoulder-screws','security-screws','hollow-screws','flange-screws','knurled-thumb-screws','set-screws']){

@@ -246,7 +246,7 @@
   globals.addEventListener('submit', (e) => e.preventDefault());
   globals.addEventListener('input', () => {
     const v = Object.fromEntries(new FormData(globals)), doc = editor.Canvas.getDocument(); let style = doc.getElementById('zb-global-preview'); if (!style) { style = doc.createElement('style'); style.id = 'zb-global-preview'; doc.head.append(style); }
-    style.textContent = `:root{--orange:${v.accent};--ink:${v.ink};--navy:${v.navy};--muted:${v.muted};--paper:${v.paper};--soft:${v.soft};--line:${v.line}}body h1,body h2,body h3{font-family:'${v.headingFont}',Arial,sans-serif}body{font-family:'${v.bodyFont}',Arial,sans-serif}body .btn{border-radius:${Number(v.buttonRadius) || 0}px}`;
+    style.textContent = `:root{--orange:${v.accent};--accent:${v.accent};--ink:${v.ink};--navy:${v.navy};--muted:${v.muted};--paper:${v.paper};--soft:${v.soft};--line:${v.line}}body h1,body h2,body h3{font-family:'${v.headingFont}',Arial,sans-serif}body{font-family:'${v.bodyFont}',Arial,sans-serif}body .btn{border-radius:${Number(v.buttonRadius) || 0}px}`;
   });
   $('#save-globals').addEventListener('click', () => confirmStep('颜色、字体和按钮会立即在整个网站生效。', async () => { await request('globals', { values: Object.fromEntries(new FormData(globals)), revision: state.globalsRevision }); state.globalsRevision++; toast('已应用到全站'); }));
 
