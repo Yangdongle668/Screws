@@ -1,0 +1,8 @@
+{
+  "builderApi": 1,
+  "name": "基础组件",
+  "version": "1.0.0",
+  "description": "区块、分栏、文字、图片、按钮、规格表、问答等",
+  "editor": "editor.js",
+  "styles": ["style.css"]
+}

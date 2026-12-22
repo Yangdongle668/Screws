@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>页面编辑器 · ZUFEK</title>
+<link rel="icon" href="/favicon-32.png">
+<link rel="stylesheet" href="grapes.min.css">
+<link rel="stylesheet" href="editor.css">
+</head>
+<body>
+<header class="bar">
+ <a class="back" href="/admin/" title="返回后台">‹ 后台</a>
+ <button id="page-button" class="page-button" type="button" aria-haspopup="dialog"><b id="page-title">…</b><span id="page-path"></span></button>
+ <span id="page-state" class="badge"></span>
+ <div class="devices" role="group" aria-label="预览设备">
+  <button type="button" data-device="desktop" aria-pressed="true">电脑</button>
+  <button type="button" data-device="tablet" aria-pressed="false">平板</button>
+  <button type="button" data-device="mobile" aria-pressed="false">手机</button>
+ </div>
+ <div class="tools">
+  <button type="button" id="undo" title="撤销 Ctrl+Z">撤销</button>
+  <button type="button" id="redo" title="重做 Ctrl+Shift+Z">重做</button>
+  <button type="button" id="outline" aria-pressed="true" title="显示或隐藏元素边框">边框</button>
+  <span id="save-state" role="status"></span>
+  <button type="button" id="preview">预览</button>
+  <button type="button" id="save">保存</button>
+  <button type="button" id="publish" class="primary">发布</button>
+ </div>
+</header>
+<main class="work">
+ <aside class="side left">
+  <nav class="tabs" role="tablist"><button type="button" role="tab" data-tab="blocks">组件</button><button type="button" role="tab" data-tab="layers">图层</button><button type="button" role="tab" data-tab="history">历史</button></nav>
+  <section data-panel="blocks"><input id="block-search" type="search" placeholder="搜索组件" aria-label="搜索组件"><div id="blocks"></div></section>
+  <section data-panel="layers"><div id="layers"></div></section>
+  <section data-panel="history"><p class="hint">保存和发布都会留下版本。恢复后先成为草稿，不影响线上页面。</p><ol id="history"></ol></section>
+ </aside>
+ <div id="canvas"></div>
+ <aside class="side right">
+  <nav class="tabs" role="tablist"><button type="button" role="tab" data-tab="content">内容</button><button type="button" role="tab" data-tab="style">样式</button><button type="button" role="tab" data-tab="page">页面</button><button type="button" role="tab" data-tab="site">全站</button><button type="button" role="tab" data-tab="plugins">插件</button></nav>
+  <section data-panel="content"><p id="selected" class="selected">未选中元素</p><div id="traits"></div><div id="element-actions" hidden><button type="button" id="replace-image">更换图片</button><button type="button" id="save-template">存为模板</button></div><p class="hint">双击页面上的文字可直接修改。</p></section>
+  <section data-panel="style"><p id="style-device" class="device-note"></p><div id="selectors"></div><div id="styles"></div></section>
+  <section data-panel="page"><form id="page-form"><label>标题 <output id="title-count"></output><input name="title" maxlength="200"></label><label>描述 <output id="description-count"></output><textarea name="description" rows="5" maxlength="500"></textarea></label><label class="check"><input type="checkbox" name="noindex"> 不让搜索引擎收录</label></form><div id="page-actions" class="stack"></div><div id="issues"></div></section>
+  <section data-panel="site"><p class="hint">颜色和字体对全站页面生效，包括还没有用编辑器改过的页面。调整时先在画布里预览。</p><form id="globals"></form><button type="button" id="save-globals" class="primary wide">应用到全站</button></section>
+  <section data-panel="plugins"><div id="plugins"></div><p class="hint">自己开发插件：见 docs/BUILDER-PLUGINS.md。</p></section>
+ </aside>
+</main>
+<dialog id="dialog"><form method="dialog" class="dialog-head"><h2 id="dialog-title"></h2><button aria-label="关闭">×</button></form><div id="dialog-body"></div></dialog>
+<div id="toast" role="alert" hidden></div>
+<script src="grapes.min.js"></script>
+<script src="core.js"></script>
+<!--plugins-->
+<script src="editor.js"></script>
+</body>
+</html>

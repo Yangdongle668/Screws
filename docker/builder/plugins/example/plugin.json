@@ -1,0 +1,10 @@
+{
+  "builderApi": 1,
+  "name": "插件示例",
+  "version": "1.0.0",
+  "description": "开发参考：一个组件、一个样式面板、一个服务端内容",
+  "editor": "editor.js",
+  "styles": ["style.css"],
+  "server": "server.mjs",
+  "enabledByDefault": false
+}

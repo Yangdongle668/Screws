@@ -1,5 +1,6 @@
 import {createContentService} from './content-service.mjs';
 import {createMediaService} from './media-service.mjs';
+import {createBuilderService} from './builder/service.mjs';
 import {createAIWorkerPool} from './ai-worker-pool.mjs';
 import {createPAAService} from './paa-service.mjs';
 import {createGSCService} from './gsc-service.mjs';
@@ -49,6 +50,7 @@ const media=await createMediaService({db,data,publicRoot,index:JSON.parse(await 
 const contentAI=await createAIService({db,data,workerMode:true});
 const content=await createContentService({db,render:pathname=>api.staticResponse(new Request(new URL(pathname,buildOrigin))),translateFields:contentAI.translateFields});
 const contentTimer=setInterval(()=>void content.tick().catch(()=>{}),2000);contentTimer.unref();
+const builder=await createBuilderService({db,data,origin:buildOrigin,publicRoot,staticResponse:api.staticResponse,withTextEdits:content.transform});
 const attempts=new Map();
 const cookie=request=>{const name=sessionCookieName(new URL(request.url));return (request.headers.get('cookie')||'').split(';').map(x=>x.trim()).find(x=>x.startsWith(name+'='))?.slice(name.length+1);};
 const types={'.woff2':'font/woff2','.jpg':'image/jpeg','.jpeg':'image/jpeg','.csv':'text/csv; charset=utf-8','.xsl':'application/xslt+xml; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.svg':'image/svg+xml','.webp':'image/webp','.png':'image/png','.txt':'text/plain; charset=utf-8','.ico':'image/x-icon','.json':'application/json; charset=utf-8'};
@@ -74,6 +76,7 @@ async function handle(request,clientIp){
  }
  if(authenticated){request.headers.set('oai-authenticated-user-id','docker-admin');request.headers.set('oai-authenticated-user-email',email);}
  if(url.pathname.startsWith('/api/admin/')){if(!authenticated)return denied();const action=url.pathname.split('/').at(-1);
+ if(action.startsWith('builder-'))return builder.handle(request,action);
  if(action.startsWith('content-'))return content.handle(request,action);
  if(action.startsWith('media-'))return media.handle(request,action);
  if(action.startsWith('paa-'))return paa.handle(request,action);  if(action.startsWith('gsc-'))return gsc.handle(request,action);  if(action.startsWith('studio-'))return studio.handle(request,action);
@@ -89,13 +92,14 @@ if(url.pathname.split('/').at(-1).startsWith('ai-'))return ai.handle(request,url
  if(url.pathname==='/api/analytics'&&request.method==='POST')return api.analyticsEvent(request);
  if(url.pathname.startsWith('/api/'))return new Response('Not found',{status:404});
  if(!['GET','HEAD'].includes(request.method))return new Response('Method not allowed',{status:405});
- if(url.pathname==='/admin'||url.pathname.startsWith('/admin/')){if(!authenticated)return redirect('/auth/login');}
+ if(url.pathname==='/admin'||url.pathname.startsWith('/admin/')){if(!authenticated)return redirect('/auth/login');const editor=await builder.admin(request);if(editor)return editor;}
  const mediaFile=await media.serve(request);if(mediaFile)return mediaFile;
  const crawl=await api.crawlResponse(request);if(crawl)return crawl;
  let relative;try{relative=decodeURIComponent(url.pathname);}catch{return new Response('Bad path',{status:400});}
  if(relative.includes('\\')||relative.includes('\0')||relative.split('/').some(x=>x.startsWith('.')))return new Response('Not found',{status:404});
  const filename=path.resolve(publicRoot,'.'+relative);
  if(filename.startsWith(publicRoot+path.sep)){try{const stat=await fsp.stat(filename);if(stat.isFile()){const ext=path.extname(filename).toLowerCase();return new Response(Readable.toWeb(fs.createReadStream(filename)),{headers:{'Content-Type':types[ext]||'application/octet-stream','Cache-Control':ext==='.woff2'||(url.searchParams.has('v')&&(ext==='.css'||ext==='.js'))?'public, max-age=31536000, immutable':ext==='.webp'?'public, max-age=86400':'public, max-age=300','X-Content-Type-Options':'nosniff'}});}}catch(error){if(error.code!=='ENOENT'&&error.code!=='ENOTDIR')throw error;}}
+ const built=await builder.serve(request);if(built)return built;
  const page=await api.staticResponse(request);
  if(api.splitLocale(url.pathname).path==='/privacy/'||url.pathname==='/admin/'){
   let html=await page.text();
@@ -124,8 +128,9 @@ const server=http.createServer(async(incoming,outgoing)=>{
   let length=0;const chunks=[];for await(const chunk of incoming){length+=chunk.length;if(length>limit){outgoing.writeHead(413);outgoing.end('Request too large');return;}chunks.push(chunk);}
   const request=new Request(target,{method:incoming.method,headers,...(!['GET','HEAD'].includes(incoming.method)?{body:Buffer.concat(chunks)}:{})});
   let response=await handle(request,ip);
-  if(target.pathname==='/admin/'&&response.status===200){const headers=new Headers(response.headers);headers.delete('Content-Length');response=new Response((await response.text()).replace('</body>','<script src="/media-admin.js" defer></script><script src="/content-admin.js" defer></script></body>'),{status:200,headers});}
-  response=await content.transform(response,target.pathname);
+  if(target.pathname==='/admin/'&&response.status===200){const headers=new Headers(response.headers);headers.delete('Content-Length');response=new Response((await response.text()).replace('<a href="/">查看网站 ↗</a>','<a href="/admin/builder/">页面编辑器 ↗</a><a href="/">查看网站 ↗</a>').replace('</body>','<script src="/media-admin.js" defer></script><script src="/content-admin.js" defer></script></body>'),{status:200,headers});}
+  response=await content.transform(response,target.pathname,{sharedOnly:await builder.isBuilt(target.pathname)});
+  response=await builder.transform(response,target.pathname);
   response=await media.transform(response,target.pathname);
   if(request.method==='GET'&&response.status===200&&(response.headers.get('Content-Type')||'').includes('text/html')&&!target.pathname.startsWith('/admin')&&!target.pathname.startsWith('/auth')&&!target.pathname.startsWith('/api')&&!target.pathname.startsWith('/sign')&&!authenticatedRequest(request)){outgoing.once('finish',()=>void insights.record(request,ip).catch(()=>console.error('Traffic recording deferred.')));}
   // Rewrite only public documents, never inquiry/API data, for domain-free HTTP

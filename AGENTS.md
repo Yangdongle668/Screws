@@ -15,3 +15,4 @@
 - Docker默认不绑定域名，以HTTP1573端口运行，可另配Nginx。SMTP仅在后台配置；内置桥按已保存配置校验目标。首次目录初始化需显式CHOWN/FOWNER/DAC_OVERRIDE能力，应用运行时仍非root且cap_drop ALL。部署改动还需运行 `bash docker/verify-deploy.sh`。
 
 - AI文章的外部来源全部可选（包括行业洞察），允许完整JSON使用 `sources: []`。技术博客、指南和普通更新不强制联网；行业洞察联网参考为默认关闭的可选项，失败不阻止写作。不得因没有外部引用降低SEO基础分，也不得恢复每篇必须来源的硬门槛。仍不虚构新闻、具体性能数据或客户业绩。
+- 可视化页面编辑器位于 `docker/builder/`，仅用于独立Docker后台，入口 `/admin/builder/`。插件约定见 `docs/BUILDER-PLUGINS.md`。编辑器发布的页面存于数据库并优先于 `scripts/` 生成的同网址页面；修改生成源前先确认该页是否已由编辑器接管。改动后运行 `node docker/build.mjs` 和 `node docker/verify-builder.mjs`。不放宽公开页面的内容安全策略，不允许数据目录中的插件执行服务端代码。

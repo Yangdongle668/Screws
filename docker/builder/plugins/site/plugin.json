@@ -1,0 +1,8 @@
+{
+  "builderApi": 1,
+  "name": "站点内容",
+  "version": "1.0.0",
+  "description": "询盘表单、最新文章、产品卡片。内容由服务器实时生成",
+  "editor": "editor.js",
+  "server": "server.mjs"
+}

@@ -2,7 +2,7 @@ import {adminAuthorized} from './admin-auth';
 import {env} from 'cloudflare:workers';
 import {publicPaths,splitLocale} from './i18n/runtime';
 const paths=publicPaths;
-const isPublicPath=async(path:string)=>{if(paths.has(path))return true;const parsed=splitLocale(path);if(!/^\/blog\/[a-z0-9-]{1,120}\/$/.test(parsed.path))return false;return !!await (parsed.locale==='en'?env.DB?.prepare("SELECT slug FROM article_publications WHERE slug=? AND state='published'").bind(parsed.path.split('/')[2]):env.DB?.prepare("SELECT slug FROM article_translations WHERE slug=? AND locale=? AND state='published'").bind(parsed.path.split('/')[2],parsed.locale))?.first();};
+const isPublicPath=async(path:string)=>{if(paths.has(path)||await env.DB?.prepare('SELECT path FROM builder_pages WHERE path=? AND published IS NOT NULL').bind(path).first().catch(()=>null))return true;const parsed=splitLocale(path);if(!/^\/blog\/[a-z0-9-]{1,120}\/$/.test(parsed.path))return false;return !!await (parsed.locale==='en'?env.DB?.prepare("SELECT slug FROM article_publications WHERE slug=? AND state='published'").bind(parsed.path.split('/')[2]):env.DB?.prepare("SELECT slug FROM article_translations WHERE slug=? AND locale=? AND state='published'").bind(parsed.path.split('/')[2],parsed.locale))?.first();};
 export const hasAnalyticsConsent=(r:Request)=>/(?:^|;\s*)zufek_analytics=1(?:;|$)/.test(r.headers.get('Cookie')??'');
 export function cleanAttribution(raw:unknown){
  if(!raw||typeof raw!=='object')return null;const r=raw as Record<string,unknown>;

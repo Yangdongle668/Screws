@@ -1,0 +1,6 @@
+/* Editing aids only; never loaded on public pages. */
+.site-header,.quick-actions,.cookie-notice{display:none!important}
+main:empty,[data-gjs-type=zb-main]:empty{min-height:70vh}
+.zb-section:empty,.zb-column:empty,.zb-stack:empty,.zb-grid:empty{min-height:90px;outline:1px dashed #8da6ab;outline-offset:-4px}
+details::details-content{content-visibility:visible!important;block-size:auto!important}
+[data-zb-dynamic]{min-height:40px}

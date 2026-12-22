@@ -120,7 +120,8 @@ export async function createContentService({ db, render, translateFields }) {
       unpublished: current?.draft !== current?.published,
     };
   }
-  async function overlays(pathname) {
+  // sharedOnly: pages built in the visual editor keep header, footer and message edits only.
+  async function overlays(pathname, sharedOnly = false) {
     const locale = pathname.match(/^\/(de|es|fr|it|zh)(?=\/)/)?.[1] || "en";
     const scope = pathname.replace(/^\/(de|es|fr|it|zh)(?=\/)/, "");
     const records = (
@@ -128,19 +129,19 @@ export async function createContentService({ db, render, translateFields }) {
         .prepare(
           "SELECT scope,published FROM content_documents WHERE locale=? AND scope IN (?,?,?,?,?,?) AND published IS NOT NULL",
         )
-        .bind(locale, ...globals, scope)
+        .bind(locale, ...globals, sharedOnly ? "" : scope)
         .all()
     ).results;
     return Object.assign({}, ...records.map((r) => JSON.parse(r.published)));
   }
-  async function transform(response, pathname) {
+  async function transform(response, pathname, { sharedOnly = false } = {}) {
     if (
       response.status !== 200 ||
       !response.headers.get("Content-Type")?.includes("text/html") ||
       /^\/(admin|auth|api|sign)/.test(pathname)
     )
       return response;
-    const edits = await overlays(pathname);
+    const edits = await overlays(pathname, sharedOnly);
     if (!Object.keys(edits).length) return response;
     const result = patchEditable(await response.text(), edits);
     const headers = new Headers(response.headers);

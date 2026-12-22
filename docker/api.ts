@@ -18,3 +18,5 @@ export {applyEditorialCorrections,correctionFingerprint} from '../lib/editorial-
 
 export {editableFields,patchEditable} from '../lib/content-html';
 export {default as contentPages} from '../lib/runtime-pages.json';
+
+export {sanitizeBuilderHtml,sanitizeBuilderCss,importBuilderHtml,inspectBuilderHtml,renderDynamic,assembleBuilderPage,escapeHtml} from '../lib/builder-html';
