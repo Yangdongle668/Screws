@@ -146,5 +146,5 @@ summary{cursor:pointer}dialog dl div{grid-template-columns:90px minmax(0,1fr)}td
 @media(max-width:860px){.foot{display:none}.big.three{grid-template-columns:1fr 1fr}#wrap{overflow:hidden}.wait{padding:40px 16px}.top input[type=search]{width:100%}}
 
 td.n+td:not(.n),th.n+th:not(.n){padding-left:22px}.brs div>:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:left}
-@media(max-width:700px){.few table{min-width:0!important}.few td,.few td *{white-space:normal!important}.few td:first-child{overflow-wrap:anywhere}.few td:last-child .link{display:block;margin:0 0 8px!important;white-space:nowrap!important}.few th:nth-child(3),.few td:nth-child(3),.few th:nth-child(4),.few td:nth-child(4){display:none}}
+@media(max-width:700px){.few table{min-width:0!important}.few td,.few td *{white-space:normal!important}.few .tag{white-space:nowrap!important}.few td:first-child{overflow-wrap:anywhere}.few td:last-child .link{display:block;margin:0 0 8px!important;white-space:nowrap!important}.few th:nth-child(3),.few td:nth-child(3),.few th:nth-child(4),.few td:nth-child(4){display:none}}
 dialog.seek{margin-top:12dvh}dialog.seek input{width:100%}
