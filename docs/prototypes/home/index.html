@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>ZUFEK homepage prototype</title>
+<meta name="claude:search" content="Interactive homepage prototype for a custom screw manufacturer. A 3D screw is cut, headed, threaded, finished and measured as the page scrolls. A configurator changes type and size and redraws a dimensioned drawing. Blue and white, large variable-width type.">
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="site.css"></head><body>
+<header id="top"><a class="logo" href="#top"><img src="img/mark.webp" alt="" width="30" height="36"><b>ZUFEK</b></a>
+<nav aria-label="Main"><a href="#process">Process</a><a href="#bench">Products</a><a href="#industries">Industries</a><a href="#company">Company</a></nav><a class="btn" href="#quote">Get a quote</a></header>
+<main>
+<section id="story"><div class="stage"><canvas id="c3" aria-label="3D screw. Drag to turn it."></canvas>
+ <div class="hero"><h1>Custom metal screws, formed to your drawing</h1><p>Cold heading, thread rolling and finishing in Dalang, Dongguan since 2005.</p><p class="row"><a class="btn solid" href="#quote">Send a drawing</a><a class="btn" href="#bench">Shape a screw</a></p></div>
+ <p class="hint">Scroll to make this screw. Drag to turn it.</p>
+ <ol id="steps">
+ <li id="process"><h2>Cut to length</h2><p>Wire is straightened and cut into blanks. The volume of the blank decides how much metal the head can have.</p></li>
+ <li><h2 id="strike">Cold heading</h2><p>The head is struck, not cut away. Metal moves into the die over several stations, so a flange or shoulder can come from the same route.</p></li>
+ <li><h2>Thread rolling</h2><p>Two dies press the thread in. The blank starts near the pitch diameter and grows to the full size as metal is displaced.</p></li>
+ <li><h2>Finish</h2><p>Name the coating, its thickness and any corrosion test on the drawing. Pick one to see it here.</p><div class="sw" id="finish"></div></li>
+ <li><h2>Inspection</h2><p>CCD vision checks length, head diameter and stepped profiles. Gauges and tests follow your drawing.</p></li></ol>
+ <div id="calls" aria-hidden="true"><svg></svg></div><div id="bar" aria-hidden="true"></div>
+</div></section>
+<section id="bench"><h2>Start from a type, then change it</h2>
+ <div class="grid"><div id="types" role="group" aria-label="Screw type"></div>
+ <div class="view"><canvas id="b3" aria-label="3D preview of your screw. Drag to turn it."></canvas></div>
+ <div class="ctl"><label for="m">Thread size <output id="mo"></output></label><input id="m" type="range" min="3" max="12" step="1" value="8">
+  <label for="t">Thread length <output id="to"></output></label><input id="t" type="range" min="6" max="40" value="18">
+  <label for="s">Shoulder length <output id="so"></output></label><input id="s" type="range" min="4" max="40" value="14">
+  <fieldset><legend>Drive</legend><div class="seg" id="drive"><button type="button" data-v="hex">Hex socket</button><button type="button" data-v="lobe">Six-lobe</button></div></fieldset>
+  <fieldset><legend>Material or finish</legend><div class="sw" id="mat"></div></fieldset></div>
+ <figure><div id="dwg"></div><figcaption>For discussion only. The part is made to your approved drawing.</figcaption></figure></div>
+ <p class="row end"><button type="button" class="btn solid" id="use">Ask for a quote on this screw</button></p></section>
+<section id="industries"><h2>Where the parts go</h2><ul id="ind"></ul><img id="peek" alt=""></section>
+<section id="company"><div class="pics"><img src="img/samples.webp" alt="Sample screws sorted in white cups"><img src="img/stepped.webp" alt="Stepped and long threaded parts from the sample cabinet"></div>
+ <dl><div><dt>2005</dt><dd>Company founded, in Dalang, Dongguan</dd></div><div><dt>10–15 days</dt><dd>Typical tooling and samples, once the drawing is reviewed</dd></div><div><dt>Millions</dt><dd>Several million parts a month, depending on the product mix</dd></div></dl></section>
+<section id="quote"><h2>Send the drawing</h2><form><label class="drop" for="file"><b id="fn">Drop a drawing here, or choose a file</b><span>PDF, STEP, DWG or a photo of a sample</span><input id="file" type="file"></label>
+ <div><label for="msg">What do you need?</label><textarea id="msg" rows="5" placeholder="Quantity, material, finish, where it is used"></textarea><label for="mail">Work email</label><input id="mail" type="email" autocomplete="email" required><button class="btn solid">Send request</button><p id="note" role="status"></p></div></form></section>
+</main><footer><b>DONGGUAN ZUFEK PRECISION CO., LTD.</b><a href="mailto:info@zufek.net">info@zufek.net</a><a href="https://wa.me/8619066348320">WhatsApp +86 190 6634 8320</a><span>Monday to Saturday, 08:00–17:30 China time</span></footer>
+<script type="module" src="app.js"></script></body></html>

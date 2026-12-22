@@ -28,7 +28,7 @@ try{
  await start();
  const originalHome=await text('/'),originalAbout=await text('/about/');
  // Access control
- for(const url of ['/admin/builder/','/admin/builder/editor.js','/admin/builder/preview/?path=/cnc-machining/'])assert.equal((await request(url)).status,303,url);
+ for(const url of ['/admin/builder/','/admin/builder/editor.js','/admin/builder/preview/?path=/about/'])assert.equal((await request(url)).status,303,url);
  assert.equal((await request('/api/admin/builder-state')).status,401);
  const login=await request('/auth/login',{method:'POST',headers:{Origin:origin,'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams({email:env.ADMIN_EMAIL,password})});
  cookie=login.headers.get('set-cookie')?.split(';')[0];assert(cookie);
@@ -42,11 +42,10 @@ try{
  const plugin=id=>state.plugins.find(p=>p.id===id);
  assert(plugin('own-blocks').enabled&&/源码/.test(plugin('own-server').error)&&/版本/.test(plugin('old-api').error)&&!plugin('example').enabled);
  assert((await text('/admin/')).includes('href="/admin/builder/"'));
- // The seeded CNC page is a draft and cannot be published while facts are missing.
- assert.equal((await request('/cnc-machining/')).status,404);
- const cnc=await page('/cnc-machining/');assert.equal(cnc.state,'draft');
- assert((await text('/admin/builder/preview/?path=/cnc-machining/')).includes('name="drawing"'));
- await failed('publish',{path:'/cnc-machining/',revision:cnc.revision},422,/待确认/);
+ // A new page starts as a draft and cannot be published while facts are marked as unconfirmed.
+ await ok('create',{path:'/qa/draft/',title:'QA draft',from:''});let marked=await page('/qa/draft/');assert.equal(marked.state,'draft');assert.equal((await request('/qa/draft/')).status,404);
+ await ok('save',{...marked,path:'/qa/draft/',html:'<main id="main"><h1>QA draft</h1><p>【待确认】</p><div data-zb-dynamic="quote-form"></div></main>'});marked=await page('/qa/draft/');await failed('publish',{path:'/qa/draft/',revision:marked.revision},422,/待确认/);
+ assert((await text('/admin/builder/preview/?path=/qa/draft/')).includes('name="drawing"'));
  // Saving never changes the public page; output is sanitized; stale revisions are refused.
  const about=await page('/about/');assert.equal(about.revision,0);
  const hostile=about.html.replace('</main>','<p class="qa-mark" onclick="x()" style="color:red">Builder QA</p><script>alert(1)</script><a href="java\nscript:alert(1)">bad</a><svg><a xlink:href="javascript:alert(1)"><animate attributeName="href"/></a></svg></main>');
@@ -85,7 +84,7 @@ try{
  assert.equal(built.match(/id="quote-form"/g)?.length,1);
  for(const m of built.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g))JSON.parse(m[1]);
  const sitemap=async()=>{const index=await text('/sitemap_index.xml');return (await Promise.all([...index.matchAll(/<loc>([^<]+)/g)].map(m=>text(new URL(m[1]).pathname)))).join('');};
- assert((await sitemap()).includes(origin+'/qa/first/')&&!(await sitemap()).includes('/cnc-machining/'));
+ assert((await sitemap()).includes(origin+'/qa/first/')&&!(await sitemap()).includes('/qa/draft/'));
  await ok('move',{path:'/qa/first/',newPath:'/qa/second/'});await ok('move',{path:'/qa/second/',newPath:'/qa/third/'});
  for(const old of ['/qa/first/','/qa/second/']){const r=await request(old+'?a=1');assert.equal(r.status,301);assert.equal(new URL(r.headers.get('location')).pathname,'/qa/third/');assert(r.headers.get('location').endsWith('?a=1'));}
  await failed('move',{path:'/about/',newPath:'/company/'},400);
@@ -99,11 +98,11 @@ try{
  await ok('globals',{values:{accent:'#aa5500'},revision:0});assert((await text('/')).includes('/builder-assets/globals.css'));assert((await text('/builder-assets/globals.css')).includes('--orange:#aa5500'));
  await ok('globals',{values:{},revision:1});assert.equal(await text('/'),originalHome);
  await ok('plugin',{id:'example',enabled:true,revision:0});assert((await text('/builder-assets/plugins.css')).includes('.ex-note'));assert((await get('dynamic','?name=example-years&suffix=%3Cb%3E')).html.includes('&lt;b&gt;'));
- await ok('plugin',{id:'cnc',enabled:false,revision:1});
+ await ok('plugin',{id:'own-blocks',enabled:false,revision:1});
  await ok('template-save',{name:'QA block',html:'<section class="zb-section"><p>x</p></section>',css:''});assert.equal((await get('state')).templates.length,1);
- // Everything survives a restart; a removed draft is not seeded again.
- await ok('discard',{path:'/cnc-machining/'});await stop();await start();
- assert((await text('/qa/third/')).includes('<h1>QA</h1>'));state=await get('state');assert(!state.pages.some(p=>p.path==='/cnc-machining/')&&plugin('example').enabled);
+ // Everything survives a restart; a removed draft stays removed.
+ await ok('discard',{path:'/qa/draft/'});await stop();await start();
+ assert((await text('/qa/third/')).includes('<h1>QA</h1>'));state=await get('state');assert(!state.pages.some(p=>p.path==='/qa/draft/')&&plugin('example').enabled);
  // Every editable page opens with exactly one main element and no lost content.
  let checked=0;for(const p of state.pages.filter(p=>!p.isNew&&p.state==='original')){const opened=await page(p.path);assert(opened.html.startsWith('<main id="main"')&&opened.html.length>300,p.path);checked++;}
  console.log('Builder verified: access, sanitizing, drafts, publishing, restore, redirects, images, styles, plugins; '+checked+' pages open.');

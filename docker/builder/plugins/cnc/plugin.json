@@ -1,9 +1,0 @@
-{
-  "builderApi": 1,
-  "name": "CNC 加工页面",
-  "version": "0.1.0",
-  "description": "CNC 分类页模板。未确认的能力数据以【待确认】标出，发布前会被拦截",
-  "templates": [
-    { "id": "cnc-home", "name": "CNC 分类主页", "html": "cnc-home.html" }
-  ]
-}

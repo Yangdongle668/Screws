@@ -179,7 +179,7 @@ export async function createBuilderService({db,data,origin,publicRoot,staticResp
   if(!results[1].meta.changes)throw new Problem('页面已在别处修改，请刷新后重试',409);
   return {ok:true,warnings:report.warnings};
  }
- const freePath=async value=>{const pathname=normal('/'+String(value).trim().toLowerCase().replace(/^\/+/,''));if(!pathPattern.test(pathname)||localized.test(pathname)||reserved.test(pathname)||article.test(pathname))throw new Problem('网址只能用小写英文、数字和连字符，例如 cnc-machining/shafts');if(existing(pathname)||await row(pathname))throw new Problem('这个网址已被使用');return pathname;};
+ const freePath=async value=>{const pathname=normal('/'+String(value).trim().toLowerCase().replace(/^\/+/,''));if(!pathPattern.test(pathname)||localized.test(pathname)||reserved.test(pathname)||article.test(pathname))throw new Problem('网址只能用小写英文、数字和连字符，例如 products/custom-pins');if(existing(pathname)||await row(pathname))throw new Problem('这个网址已被使用');return pathname;};
  async function create(input){
   const pathname=await freePath(input.path),title=text(input.title??'',200,'标题');if(!title)throw new Problem('请填写页面标题');
   let source={html:'<main id="main"></main>',css:'',project:null,description:''};
@@ -255,11 +255,6 @@ export async function createBuilderService({db,data,origin,publicRoot,staticResp
    if(action==='builder-plugin'){const plugin=plugins.find(p=>p.id===input.id);if(!plugin||plugin.error)throw new Problem('插件不可用');const {value}=await setting('plugins',{});await writeSetting('plugins',{...value,[plugin.id]:!!input.enabled},Number(input.revision));styleCache=null;return json({ok:true});}
    return json({error:'未知操作'},404);
   }catch(error){if(error instanceof Problem)return json({error:error.message,...error.extra},error.status);const message=/[\u4e00-\u9fff]/.test(error.message)?error.message:'操作失败，请重试';if(message!==error.message)console.error('Builder request failed:',action,String(error.message).slice(0,300));return json({error:message},400);}
- }
- // First start: leave an unpublished CNC draft to work on. It is never recreated after being removed.
- if(!(await setting('seeded',null)).value){
-  if((await pageTemplates()).some(t=>t.id==='cnc/cnc-home')&&!await row('/cnc-machining/'))await create({path:'cnc-machining',title:'CNC Machined Parts to Drawing | ZUFEK',from:'template:cnc/cnc-home'});
-  await writeSetting('seeded',true,0);
  }
  return {serve,admin,handle,transform,isBuilt};
 }

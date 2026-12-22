@@ -1,0 +1,18 @@
+// Dimensioned side view made from the same numbers as the 3D part.
+import {pitchOf} from './screw.js';
+const f=n=>(Math.round(n*10)/10).toString();
+export function drawing(p,c,hollow){
+ const L=p.H+p.Ls+p.Ln+p.Lt+.15,D=p.R*2,W=L+22,Hh=D+30,cy=D/2+13,x0=11,X=z=>x0+(p.H-z),pts=[];
+ for(let i=0;i<18;i+=3)pts.push([X(p.head[i]*p.H),p.head[i+1]*p.R]);
+ const s=X(-p.Ls),n=X(-p.Ls-p.Ln),e=X(-p.Ls-p.Ln-p.Lt),root=p.rp-p.amp/2,out=root+p.amp,ch=p.P*.6;
+ pts.push([X(0),p.rs],[s,p.rs],[s,p.rn],[n,p.rn],[n+ch,out],[e-ch,out],[e,root]);
+ const top=pts.map(([x,r])=>x.toFixed(2)+','+(cy-r).toFixed(2)),bot=[...pts].reverse().map(([x,r])=>x.toFixed(2)+','+(cy+r).toFixed(2));
+ const v=(x,a,b)=>`<path class="t" d="M${x} ${a}V${b}"/>`,dimH=(a,b,y,t)=>`${v(a,cy,y+1)}${v(b,cy,y+1)}<path class="t" marker-start="url(#a)" marker-end="url(#a)" d="M${a} ${y}H${b}"/><text x="${(a+b)/2}" y="${y-.9}" text-anchor="middle">${t}</text>`,
+ dimV=(x,r,t)=>`<path class="t" d="M${x0} ${cy-r}H${x-1}M${x0} ${cy+r}H${x-1}"/><path class="t" marker-start="url(#a)" marker-end="url(#a)" d="M${x} ${cy-r}V${cy+r}"/><text transform="translate(${x-.9} ${cy})rotate(-90)" text-anchor="middle">${t}</text>`;
+ const yb=cy+p.R+5;
+ return `<svg viewBox="0 0 ${W} ${Hh}" role="img" aria-label="Side view with dimensions" style="--u:${W/100}"><defs><marker id="a" viewBox="0 0 10 6" refX="10" refY="3" markerWidth="9" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 3L0 6z"/></marker></defs>
+ <path class="c" d="M${x0-3} ${cy}H${e+4}"/><polygon class="o" points="${top.join(' ')} ${bot.join(' ')}"/><path class="t" d="M${n+ch} ${cy-root}H${e}M${n+ch} ${cy+root}H${e}"/>${pts.slice(1,-1).map(([x,r])=>`<path class="t" d="M${x} ${cy-r}V${cy+r}"/>`).join('')}
+ <path class="h" d="M${x0} ${cy-p.q}H${X(p.H-p.d)}V${cy+p.q}H${x0}"/>${dimV(x0-3.5,p.R,'Ø'+f(D))}
+ ${p.Ls>2?dimH(X(0),s,yb,f(p.Ls)):''}${dimH(s,e,yb,f(p.Lt+p.Ln))}${dimH(x0,e,yb+5.5,f(L-.15))}
+ <path class="t" d="M${(n+e)/2} ${cy-out}L${(n+e)/2+3} ${cy-p.R-3}H${(n+e)/2+4}"/><text x="${(n+e)/2+4.6}" y="${cy-p.R-2.3}">M${c.m}×${pitchOf(c.m)}</text>
+ ${p.Ls>2?`<path class="t" d="M${(X(0)+s)/2} ${cy-p.rs}V${cy-p.R-3}"/><text x="${(X(0)+s)/2}" y="${cy-p.R-4}" text-anchor="middle">Ø${f(p.rs*2)}</text>`:''}</svg>`}
