@@ -15,7 +15,7 @@ assert(/^[a-f0-9]{64}$/.test(pack.expectedFingerprint));assert(!pack.article.sec
 for(const locale of publicLocales.filter(l=>l!=='en')){const d=JSON.parse(fs.readFileSync('translations/'+locale+'.json','utf8'));for(const [h,b]of pack.article.sections){assert(d[h]&&d[b]);assert.notEqual(d[b],b);}const dogParagraph=Object.keys(d).find(k=>k.startsWith('If a cylindrical dog'));assert(!/Hundespitze|perro cilíndrico|cane cilindrico|chien cylindrique/.test(d[dogParagraph]));}
 const interfaces=[['knurled-thumb-screws','thumb','knurled-thumb-screw-grip-design'],['t-slot-bolts','slot','t-slot-bolt-head-fit'],['double-ended-studs','stud','double-ended-stud-thread-identification'],['eccentric-screws','eccentric','eccentric-screw-datum-drawing']];
 for(const [slug,key,reading]of interfaces)for(const locale of publicLocales){
- const html=pages[localePath('/products/'+slug+'/',locale)],block=html.match(/<section class="section compact engineering-depth practical-section"[\s\S]*?<\/section>/)?.[0];assert(block,'Product interface '+slug+' '+locale);
+ const html=pages[localePath('/products/'+slug+'/',locale)],block=html.match(/<section class="[^"]*practical-section[^"]*"[\s\S]*?<\/section>/)?.[0];assert(block,'Product interface '+slug+' '+locale);
  assert.equal((html.match(/id="practical-interface"/g)||[]).length,1);assert.equal((block.match(/<li>/g)||[]).length,3);assert(block.includes('<svg')&&block.includes('role="img"'));assert(block.includes('href="'+localePath('/blog/'+reading+'/',locale)+'"'));
  const dictionary=locale==='en'?null:JSON.parse(fs.readFileSync('translations/'+locale+'.json','utf8')),description=locale==='en'?practicalCopy[key+'Meta']:dictionary[practicalCopy[key+'Meta']];
  const graph=[...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g)].flatMap(m=>JSON.parse(m[1]));assert(graph.some(n=>n['@type']==='WebPage'&&n.description===description));
@@ -33,11 +33,11 @@ assert(pages['/materials/titanium-alloys/'].includes('895 minimum'));assert(page
 const processTranslations=JSON.parse(fs.readFileSync('translations/process-review.json','utf8'));
 const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 for(const [slug,review]of Object.entries(processReviews))for(const locale of publicLocales){
- const path=localePath('/capabilities/'+slug+'/',locale),html=pages[path],block=html.match(/<section class="section compact process-review"[\s\S]*?<\/section>/)?.[0];assert(block,'Process review '+path);
+ const path=localePath('/capabilities/'+slug+'/',locale),html=pages[path],main=html.slice(html.indexOf('<main'),html.indexOf('</main>')),block=html.match(/<section class="[^"]*\bprocess-review"[\s\S]*?<\/section>/)?.[0];assert(block,'Process review '+path);
  assert.equal((html.match(/id="process-review"/g)||[]).length,1);assert.equal((block.match(/<dd>/g)||[]).length,3);
  for(const key of ['title','fit','quote','release'])assert(block.includes(esc(locale==='en'?review[key]:processTranslations[review[key]][locale])),'Localized process guidance '+path+' '+key);
- for(const [area,slugs]of [['products',review.products],['capabilities',review.processes],['materials',review.materials||[]]])for(const target of slugs)assert(block.includes('href="'+localePath('/'+area+'/'+target+'/',locale)+'"'),'Contextual link '+path);
- if(slug!=='process-routes')assert(html.includes('href="#process-review"'));
+ for(const [area,slugs]of [['products',review.products],['capabilities',review.processes],['materials',review.materials||[]]])for(const target of slugs)assert(main.includes('href="'+localePath('/'+area+'/'+target+'/',locale)+'"'),'Contextual link '+path);
+ if(slug!=='process-routes')assert(html.indexOf('id="process-review"')<html.indexOf('class="rail'),'Review precedes related lists '+path);
 }
 assert(processReviews['cnc-turning'].fit.includes(((7.96-4.04)/2-0.15).toFixed(2)+' mm'));
 assert(processReviews['surface-treatment'].fit.includes((8+2*0.005).toFixed(3)+' mm'));

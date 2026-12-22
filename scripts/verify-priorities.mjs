@@ -16,7 +16,7 @@ for(const url of ['/admin/','/404/','/privacy/','/cookies/','/legal/','/data-req
 assert(pages['/'].includes('Custom metal screws <br><em>manufacturer.</em>'));
 assert(/<script src="\/home\.js\?v=[a-f0-9]{10}" defer>/.test(pages['/'])&&!/ style="/.test(pages['/'].match(/<main[\s\S]*<\/main>/)[0]),'Home script linked; no style attributes (public CSP)');
 for(const [url,html] of Object.entries(pages))if(url!=='/'&&url!=='/admin/'){assert(/href="\/pages\.css\?v=/.test(html)&&/src="\/pages\.js\?v=/.test(html),'Page layout '+url);assert(!/ style="/.test(html.match(/<main[\s\S]*<\/main>/)[0]),'Style attribute blocked by the public CSP '+url);for(const m of html.matchAll(/class="onpage[^>]*>([\s\S]*?)<\/nav>/g))for(const a of m[1].matchAll(/href="#([^"]+)"/g))assert(html.includes('id="'+a[1]+'"'),'On-page link '+url+a[1]);}
-assert.equal(Object.values(pages).filter(h=>h.includes('class="home part"')).length,8);assert.equal(Object.values(pages).filter(h=>h.includes('data-run=')).length,5);
+assert.equal(Object.values(pages).filter(h=>/class="[^"]*home part"/.test(h)).length,8);assert.equal(Object.values(pages).filter(h=>h.includes('data-run=')).length,5);
 assert(pages['/products/'].includes('Find the right structure.'));
 assert(pages['/products/custom-screws/'].includes('Custom screws <br><em>from your drawing.</em>'));
 for(const slug of ['shoulder-screws','security-screws','hollow-screws','flange-screws','knurled-thumb-screws','set-screws']){

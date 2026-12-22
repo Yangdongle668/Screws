@@ -14,13 +14,16 @@ const runs={
  'process-routes':['0.45,5.5','From wire to finished screw','Cutting, heading, thread rolling, finishing and inspection, in the order a formed screw goes through them.']};
 
 const slider=(id,label,min,max,value)=>`<div><label for="${id}">${label} <output id="${id}-out" for="${id}"></output></label><input id="${id}" type="range" min="${min}" max="${max}" value="${value}"></div>`;
-const partSection=type=>`<div class="home part" data-type="${type}"><section id="bench"><div class="head"><h2>Set the dimensions</h2><p>Move the sliders. The ${partNames[type]} and its drawing follow.</p></div>
-<div class="board"><div class="view"><canvas id="b3" role="img" aria-label="3D preview of a ${partNames[type]}. Drag to turn it."></canvas></div><figure><div id="dwg"></div><figcaption>For discussion only. The part is made to your approved drawing.</figcaption></figure></div>
-<div class="ctl">${slider('m','Thread size',3,12,8)}${slider('t','Thread length',6,40,18)}${slider('s','Shoulder length',4,40,14)}<fieldset><legend>Drive</legend><div class="seg" id="drive"><button type="button" data-v="hex">Hex</button><button type="button" data-v="lobe">Six-lobe</button></div></fieldset></div>
-<div class="last"><div class="sw" id="mat" role="group" aria-label="Material or finish"></div><button type="button" class="btn primary" id="use">Quote this screw <span aria-hidden="true">↗</span></button></div></section></div>`;
-const runSection=(slug,[span,title,copy])=>`<div class="home run" data-run="${span}"><section id="operation"><div class="head"><h2>${title}</h2><p>${copy}</p></div>
-<div class="view"><canvas role="img" aria-label="3D animation of the operation. Drag to turn the part."></canvas><div id="calls" aria-hidden="true"><svg></svg></div></div>
-<div class="bar"><button type="button" class="play">Play</button><input type="range" min="0" max="1000" value="0" aria-label="Move through the operation">${slug==='surface-treatment'?'<div class="sw" role="group" aria-label="Finish"></div>':''}</div></section></div>`;
+const arrow='<span aria-hidden="true">↗</span>';
+// Opening scene of eight product pages: the screw itself, its drawing and its dimensions.
+const partHero=(lead,type)=>`<section class="detail-hero specification-hero home part" id="bench" data-type="${type}">${lead.replace(/<\/div>$/,'')}<figure><div id="dwg"></div><figcaption>For discussion only. The part is made to your approved drawing.</figcaption></figure></div>
+<div class="view"><canvas id="b3" role="img" aria-label="3D preview of a ${partNames[type]}. Drag to turn it."></canvas></div>
+<div class="dock"><div class="ctl">${slider('m','Thread size',3,12,8)}${slider('t','Thread length',6,40,18)}${slider('s','Shoulder length',4,40,14)}<fieldset><legend>Drive</legend><div class="seg" id="drive"><button type="button" data-v="hex">Hex</button><button type="button" data-v="lobe">Six-lobe</button></div></fieldset></div>
+<div class="last"><div class="sw" id="mat" role="group" aria-label="Material or finish"></div><button type="button" class="btn primary" id="use">Quote this screw ${arrow}</button></div></div></section>`;
+// Opening scene of five process pages: scrolling runs the operation.
+const runHero=(slug,heading,[span,title,copy])=>`<section class="detail-hero process-hero home run" id="operation" data-run="${span}"><div class="stage"><canvas role="img" aria-label="3D animation of the operation. Drag to turn the part."></canvas><div id="calls" aria-hidden="true"><svg></svg></div>${heading}
+<div class="tell"><h2>${title}</h2><p>${copy}</p></div>
+<div class="bar"><input type="range" min="0" max="1000" value="0" aria-label="Move through the operation">${slug==='surface-treatment'?'<div class="sw" role="group" aria-label="Finish"></div>':''}</div></div></section>`;
 
 /** Splits the direct children of <main>. Returns null when the markup is not balanced. */
 export function topLevel(html){
@@ -32,35 +35,124 @@ export function topLevel(html){
  return depth===0&&!html.slice(start).trim()?out:null;
 }
 const first=html=>html.slice(0,html.indexOf('>')+1);
-// Product pages read from the part itself to its requirements, then to buying, then to related topics.
-const productOrder=[
- [h=>h.includes('specification-panel'),'features','Features'],
- [h=>/practical-section/.test(first(h)),'practical-interface','Interfaces'],
- [h=>/buyer-decision/.test(first(h)),'buyer-decision','Worked check'],
- [h=>/engineering-depth/.test(first(h)),'design-notes','Design notes'],
- [h=>/priority-matrix/.test(first(h)),'drawing-matrix','Drawing matrix'],
- [h=>/two-columns/.test(first(h))&&/(Where this design fits|Material and acceptance)/.test(h),'fit-material','Use and material'],
- [h=>/spec-reference/.test(first(h)),'reference-values','Reference values'],
- [h=>/standard-references/.test(first(h)),'standards','Standards'],
- [h=>/buying-terms/.test(first(h)),'buying','Buying'],
- [h=>/intent-answers/.test(first(h)),'questions','Questions']];
+const kids=html=>topLevel(html.slice(first(html).length,html.lastIndexOf('</')))??[];
+const plain=html=>html.replace(/<[^>]*>/g,'').replace(/[↗→↓]/g,'').replace(/\s+/g,' ').trim();
 const withId=(html,id)=>{const open=first(html),own=open.match(/\sid="([^"]+)"/)?.[1];return own?[html,own]:[html.replace(open,open.slice(0,-1)+` id="${id}">`),id];};
+const addClass=(html,name)=>html.replace(/class="/,`class="${name} `);
 
-function layoutProduct(parts,slug){
- const hero=parts.findIndex(h=>/detail-hero/.test(first(h)));if(hero<0)return parts;
- const lead=parts.slice(0,hero+1),cta=[],rest=[],ranked=productOrder.map(()=>[]);
- for(const h of parts.slice(hero+1)){if(/buyer-jump/.test(first(h)))continue;if(/cta-band/.test(first(h)))cta.push(h);else{const n=productOrder.findIndex(([test])=>test(h));(n<0?rest:ranked[n]).push(h);}}
- const links=[],body=[];
- if(partTypes[slug]){links.push(['bench','Dimensions']);body.push(partSection(partTypes[slug]));}
- ranked.forEach((list,n)=>list.forEach((h,i)=>{if(i){body.push(h);return;}const [html,id]=withId(h,productOrder[n][1]);links.push([id,productOrder[n][2]]);body.push(html);}));
- return [...lead,`<nav class="onpage" aria-label="On this page"><div class="row">${links.map(([id,name])=>`<a href="#${id}">${name}</a>`).join('')}</div></nav>`,...body,...rest,...cta];
+// ---- Pieces shared by product, process, material and industry pages ----
+/** Text on one side, a picture that stays in view on the other. */
+const tour=(id,copy,picture,extra='')=>`<section class="tour ${extra}" id="${id}"><div class="tour-text">${copy}</div><div class="tour-view">${picture}</div></section>`;
+/** Long tables and terms share one place on the page. Without scripts they follow one another. */
+const sheets=(list,name='')=>list.length?`<section class="sheets" id="specification"><nav class="sheets-nav ${name}" aria-label="Specification">${list.map(([id,label])=>`<a href="#${id}">${label}</a>`).join('')}</nav><div class="sheets-body">${list.map(x=>x[2]).join('')}</div></section>`:'';
+const folds=list=>list.length?`<section class="folds" id="design-notes"><h2>Design notes</h2><div>${list.map(([title,html],i)=>`<details${i?'':' open'}><summary>${title}</summary><div>${html}</div></details>`).join('')}</div></section>`:'';
+
+const kinds={products:['Product',''],capabilities:['Process',''],materials:['Material','material-'],industries:['Industry','industry-']};
+function picture(href,alt,sizes){
+ const m=href.match(/^\/(products|capabilities|materials|industries)\/([^/#?]+)\/$/);if(!m)return null;
+ const [kind,prefix]=kinds[m[1]],file=`/images/${prefix}${m[2]}`;if(!fs.existsSync(`public${file}.webp`))return null;
+ return [kind,`<img src="${file}.webp" srcset="${file}-small.webp 560w, ${file}.webp 1100w" sizes="${sizes}" width="1100" height="734" alt="${alt}" loading="lazy" decoding="async">`,Object.keys(kinds).indexOf(m[1])];
 }
-// A heading followed by a picture becomes one opening panel, as on product pages.
-function pairHeading(parts){
- const h=parts.findIndex(x=>/^<header class="page-heading/.test(x)),p=parts.findIndex(x=>/^<div class="process-visual/.test(x));
- if(h<0||p<0)return parts;
- const joined=`<div class="detail-hero process-hero">${parts[h]}${parts[p]}</div>`;
- return parts.flatMap((x,i)=>i===h?[joined]:i===p?[]:[x]);
+// A section that only points somewhere else becomes part of the picture row or the reading list.
+const pointsOn=html=>/topic-context/.test(first(html))||(/related-links|<a href="\/applications\//.test(html)&&!/<(table|dl|figure|details|ul|ol|form|article|input)\b/.test(html));
+function related(parts,url,intro){
+ const cards=new Map(),reads=new Map(),notes=[],keep=[];let title='Connect the part to its requirements.',copy=intro;
+ for(const h of parts){
+  if(!pointsOn(h)){keep.push(h);continue;}
+  const topic=/topic-context/.test(first(h));if(topic)copy=h.match(/<div class="section-top">[\s\S]*?<p[^>]*>([\s\S]*?)<\/p>/)?.[1]??copy;
+  const paragraphs=topic?[]:[...h.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/g)].map(m=>m[1]);
+  for(const [,href,attrs,body] of h.matchAll(/<a\s[^>]*?href="([^"]+)"([^>]*)>([\s\S]*?)<\/a>/g)){
+   if(href===url)continue;
+   const name=(body.match(/<h3>([\s\S]*?)<\/h3>/)?.[1]??body).replace(/<[^>]*>/g,'').replaceAll('↗','').trim(),text=body.match(/<p>([\s\S]*?)<\/p>/)?.[1]??'',pic=picture(href,name,'(max-width:640px) 70vw, 380px');
+   if(pic){const old=cards.get(href);cards.set(href,{name,text:text||old?.text||'',pic});}
+   else{const own=!text&&/^\/applications\//.test(href)?paragraphs.shift()??'':'';if(!reads.get(href)?.text)reads.set(href,{name,text:text||own,attrs});}
+  }
+  notes.push(...paragraphs);
+ }
+ const row=[...cards].sort((a,b)=>a[1].pic[2]-b[1].pic[2]);
+ return [...keep,
+  row.length?`<section class="rail topic-context" id="related"><div class="rail-head"><h2>${title}</h2>${copy?`<p>${copy}</p>`:''}</div><ul>${row.map(([href,{name,text,pic}])=>`<li><a href="${href}">${pic[1]}<span>${pic[0]}</span><h3>${name}</h3>${text?`<p>${text}</p>`:''}</a></li>`).join('')}</ul>${notes.length?`<div class="rail-notes">${notes.map(n=>`<p>${n}</p>`).join('')}</div>`:''}</section>`:'',
+  reads.size?`<section class="reading" id="reading"><h2>Useful technical reading</h2><ul>${[...reads].map(([href,{name,text,attrs}])=>`<li><a href="${href}"${attrs}><h3>${name}</h3>${text?`<p>${text}</p>`:''}</a></li>`).join('')}</ul></section>`:''].filter(Boolean);
+}
+const take=(parts,test)=>{const hit=parts.filter(test);for(const h of hit)parts.splice(parts.indexOf(h),1);return hit;};
+const bar=links=>`<nav class="onpage" aria-label="On this page"><div class="row">${links.map(([id,name])=>`<a href="#${id}">${name}</a>`).join('')}</div></nav>`;
+
+// ---- Product pages: the part, what defines it, its data, then what goes with it ----
+function layoutProduct(parts,slug,url){
+ parts=[...parts];const at=parts.findIndex(h=>/detail-hero/.test(first(h)));if(at<0)return null;
+ const crumbs=parts.slice(0,at),hero=parts[at],[lead,photo]=kids(hero);parts=parts.slice(at+1);
+ const image=photo.match(/<figure[\s\S]*<\/figure>/)[0],type=partTypes[slug],links=[],out=[];
+ const cta=take(parts,h=>/cta-band/.test(first(h)));take(parts,h=>/buyer-jump/.test(first(h)));
+ if(type)links.push(['bench','Dimensions']);
+ out.push(...crumbs,type?partHero(lead,type):addClass(hero,'studio'));
+ const spec=take(parts,h=>h.includes('specification-panel'))[0];
+ if(spec){links.push(['features','Features']);out.push(tour('features',kids(kids(spec)[0]).filter(h=>h.startsWith('<div')).map(h=>`<div class="step">${h.replace(/<span>\d+<\/span>/,'').replace(/^<div>|<\/div>$/g,'')}</div>`).join(''),type?image.replace(' fetchpriority="high"',' loading="lazy"').replace(/ loading="lazy"(?=[^>]* loading=)/,''):image.replace(' fetchpriority="high"',' loading="lazy"'),'tour-photo'));}
+ for(const [test,id,name] of [[h=>/practical-section/.test(first(h)),'practical-interface','Interfaces'],[h=>/buyer-decision/.test(first(h)),'buyer-decision','Worked check']])
+  for(const h of take(parts,test)){const [html,own]=withId(h,id),list=kids(html),figure=list.filter(x=>/^<figure/.test(x));links.push([own,name]);
+   const wide=list.filter(x=>/responsive-table|table-scroll/.test(first(x))),copy=list.filter(x=>!figure.includes(x)&&!wide.includes(x));
+   out.push(figure.length+wide.length?tour(own,copy.join(''),figure.join('')+wide.join(''),(name==='Interfaces'?'flip ':'')+(first(html).match(/class="([^"]*)"/)?.[1]??'').split(' ').filter(c=>c!=='section'&&c!=='compact').join(' ')):html);}
+ // Data
+ const data=[],faq=[];
+ for(let h of take(parts,h=>/priority-matrix/.test(first(h)))){const cut=h.indexOf('<h2>Common specification questions</h2>');if(cut>0){faq.push(h.slice(cut,h.lastIndexOf('</section>')));h=h.slice(0,cut)+'</section>';}const [html,id]=withId(h,'drawing-matrix');data.push([id,'Drawing matrix',html]);}
+ for(const [test,id,name] of [[/spec-reference/,'reference-values','Reference values'],[/standard-references/,'standards','Standards'],[/buying-terms/,'buying','Buying from ZUFEK']])for(const h of take(parts,h=>test.test(first(h)))){const [html,own]=withId(h,id);data.push([own,name,html]);}
+ if(data.length){links.push(['specification','Specification']);out.push(sheets(data));}
+ // Notes
+ const notes=[],split=html=>html.split(/(?=<h2[ >])/).filter(x=>x.startsWith('<h2')).map(x=>[x.match(/^<h2[^>]*>[\s\S]*?<\/h2>/)[0],x.replace(/^<h2[^>]*>[\s\S]*?<\/h2>/,'')]);
+ for(const h of take(parts,h=>/engineering-depth/.test(first(h))&&/<article/.test(h)))for(const a of kids(h))for(const s of kids(a))notes.push(...split(s.startsWith('<section')?s.slice(first(s).length,-10):s));
+ for(const h of take(parts,h=>/two-columns/.test(first(h))&&/(Where this design fits|Material and acceptance)/.test(h)))for(const c of kids(h))notes.push(...split(c.slice(first(c).length,-6)));
+ if(notes.length){links.push(['design-notes','Design notes']);out.push(folds(notes));}
+ for(const h of take(parts,h=>/intent-answers/.test(first(h))))faq.push(split(h).map(([q,a])=>`<details><summary>${plain(q)}</summary>${a.replace(/<\/section>\s*$/,'')}</details>`).join(''));
+ if(faq.length){links.push(['questions','Questions']);out.push(`<section class="ask intent-answers" id="questions">${faq[0].startsWith('<h2')?'':'<h2>Common specification questions</h2>'}${faq.join('')}</section>`);}
+ const tail=related(parts,url,'');if(tail.some(h=>h.includes('id="related"')))links.push(['related','Related']);
+ const photo2=take(tail,h=>h.includes('quality-company-photo'));
+ return [...out.slice(0,crumbs.length+1),bar(links),...out.slice(crumbs.length+1),...tail,...photo2,...cta];
+}
+
+// ---- Process pages: the operation, when to use it, its data, then the next step ----
+const chain=['cold-heading','cnc-turning','hot-forging','hybrid-manufacturing','threading','secondary-machining','heat-treatment','surface-treatment','post-processing','inspection'];
+function layoutProcess(parts,slug,url,pages){
+ parts=[...parts];const h=parts.findIndex(x=>/^<header class="page-heading/.test(x)),p=parts.findIndex(x=>/^<div class="process-visual/.test(x)),body=parts.findIndex(x=>/^<div class="process-page/.test(x));
+ if(h<0||(p<0&&!runs[slug]))return null;
+ const crumbs=parts.slice(0,h),heading=parts[h],visual=p<0?'':parts[p],page=body<0?'':parts[body];parts=parts.filter((x,i)=>i>h&&i!==p&&i!==body);
+ const cta=take(parts,x=>/cta-band/.test(first(x))),out=[...crumbs,runs[slug]?runHero(slug,heading,runs[slug]):`<div class="detail-hero process-hero scene">${heading}${visual}</div>`];
+ let resultNote='';
+ if(page){
+  const [side,article]=kids(page);out.push(side.replace('class="process-side"','class="onpage process-side"').replace(/(<nav[^>]*>)([\s\S]*)<\/nav>/,(m,o,x)=>`${o}<div class="row">${x.replace(/<small>[\s\S]*?<\/small>/,'').replace(/<a href="#[\s\S]*?<\/a>/,'')}</div></nav>`));
+  const result=take(parts,x=>/process-result-section/.test(first(x)))[0],list=kids(article),steps=list.filter(x=>x.startsWith('<section')),more=list.filter(x=>!x.startsWith('<section'));
+  const figure=result?.match(/<figure[\s\S]*<\/figure>/)?.[0]??visual.match(/<figure[\s\S]*<\/figure>/)?.[0]??'';
+  out.push(tour('process-topics',steps.map(x=>`<div class="step">${x.slice(9,-10)}</div>`).join(''),figure,result?'tour-photo process-result-section':'tour-photo'),...more);
+  if(result)resultNote=result.match(/<p>[\s\S]*?<\/p>/)?.[0]??'';
+ }
+ for(const x of take(parts,x=>/process-review/.test(first(x)))){const links=[...x.matchAll(/<div class="related-links">[\s\S]*?<\/div>/g)].map(m=>m[0]).join('');out.push(addClass(x.replaceAll(/<div class="related-links">[\s\S]*?<\/div>/g,''),'review'));parts.push(`<section class="section">${links}</section>`);}
+ const data=[];
+ for(const x of take(parts,x=>/<h2>Process decision and release matrix/.test(x)))data.push([withId(x,'decision-matrix')[1],'Decision matrix',withId(x,'decision-matrix')[0]]);
+ for(const x of take(parts,x=>/engineering-depth/.test(first(x))&&/<article/.test(x)))for(const s of kids(kids(x)[0])){const n=data.length,id=['decision-matrix','inputs-outputs','next-operation'][n]??'note-'+n;data.push([id,n===1?'Inputs and outputs':n===2?'Next operation':plain(s.match(/<h2>[\s\S]*?<\/h2>/)[0]),`<section class="section" id="${id}">${s.slice(9).replace(/<\/section>$/,n===1?resultNote+'</section>':'</section>')}`]);}
+ out.push(sheets(data),...(slug==='process-routes'?parts:related(parts,url,'')));
+ const next=chain[(chain.indexOf(slug)+1)%chain.length],name=chain.includes(slug)&&plain(pages[`/capabilities/${next}/`].match(/<h1[^>]*>[\s\S]*?<\/h1>/)[0]);
+ if(name)out.push(`<a class="next" href="/capabilities/${next}/">${picture(`/capabilities/${next}/`,name,'100vw')[1]}<span>Next process</span><b>${name}</b></a>`);
+ return [...out.filter(Boolean),...cta];
+}
+
+// ---- Material and industry pages ----
+function layoutTopic(parts,url,kind){
+ parts=[...parts];const at=parts.findIndex(h=>/detail-hero/.test(first(h)));if(at<0)return null;
+ const out=[...parts.slice(0,at),addClass(parts[at],'scene')];parts=parts.slice(at+1);
+ const cta=take(parts,h=>/cta-band/.test(first(h)));take(parts,h=>/buyer-jump/.test(first(h)));
+ if(kind==='material'){
+  const nav=take(parts,h=>/material-page-nav/.test(first(h)))[0]??'',data=[];
+  for(const [,id,label] of nav.matchAll(/<a href="#([^"]+)"[^>]*>([\s\S]*?)<\/a>/g))for(const h of take(parts,h=>first(h).includes(`id="${id}"`)))data.push([id,plain(label),h]);
+  out.push(sheets(data,'material-page-nav'));
+ }
+ return [...out,...related(parts,url,''),...cta];
+}
+
+// Everything else: a heading and its picture share the opening scene, and picture walls come before the text about them.
+function layoutIndex(parts){
+ parts=[...parts];const h=parts.findIndex(x=>/^<header class="page-heading/.test(x)),visual=take(parts,x=>/^<div class="process-visual/.test(x))[0];if(h<0)return visual?null:parts;
+ if(visual)parts[h]=`<div class="detail-hero process-hero scene">${parts[h]}${visual}</div>`;
+ const walls=take(parts,x=>/catalog-card/.test(x)&&/<figure/.test(x)),jump=take(parts,x=>/buyer-jump/.test(first(x)));
+ let at=h+1;while(/^<nav/.test(parts[at]??''))at++;parts.splice(at,0,...walls);
+ return jump.length&&visual?parts:[...parts.slice(0,h+1),...jump,...parts.slice(h+1)];
 }
 
 export function layoutPages(pages){
@@ -69,18 +161,17 @@ export function layoutPages(pages){
  buildSync({entryPoints:['scripts/pages.css'],target:['chrome100','safari15','firefox100'],outfile:'public/pages.css'});
  const version=name=>createHash('sha256').update(fs.readFileSync('public/'+name)).digest('hex').slice(0,10);
  const runtime=JSON.parse(fs.readFileSync('lib/runtime-pages.json'));
+ const covers=Object.fromEntries(Object.entries(pages).map(([url,html])=>[url,html.match(/<div class="article-visual">[\s\S]*?<img src="([^"]+)\.webp"[^>]*?alt="([^"]+)"/)]));
  for(const url of Object.keys(pages)){
   if(url==='/'||url==='/admin/')continue;
   let html=pages[url];const main=html.match(/<main id="main">([\s\S]*)<\/main>/)?.[1];if(!main)throw new Error('No main content: '+url);
   let parts=topLevel(main);if(!parts)throw new Error('Unbalanced markup: '+url);
-  const product=url.match(/^\/products\/([^/]+)\/$/)?.[1],process=url.match(/^\/capabilities\/([^/]+)\/$/)?.[1];
-  parts=product?layoutProduct(parts,product):pairHeading(parts);
-  // Material pages already list their sections; the list moves into the same bar.
-  parts=parts.map(h=>/material-page-nav/.test(first(h))?`<nav class="onpage material-page-nav" aria-label="On this material page"><div class="row">${h.match(/<a href="#[\s\S]*?<\/a>/g).join('')}</div></nav>`:h);
-  if(/^\/materials\/./.test(url))parts=parts.filter(h=>!/buyer-jump/.test(first(h)));
-  if(runs[process]){const at=parts.findIndex(h=>/page-heading/.test(h));parts.splice(at+1,0,runSection(process,runs[process]));}
-  const three=partTypes[product]||runs[process];
-  html=html.replace(/<main id="main">[\s\S]*<\/main>/,()=>'<main id="main">'+parts.join('')+'</main>')
+  const [,area,slug]=url.match(/^\/([^/]+)\/([^/]+)\/$/)??[];
+  const next=area==='products'?layoutProduct(parts,slug,url):area==='capabilities'?layoutProcess(parts,slug,url,pages):area==='materials'?layoutTopic(parts,url,'material'):area==='industries'?layoutTopic(parts,url,'industry'):null;
+  parts=next??layoutIndex(parts);
+  const three=(area==='products'&&partTypes[slug])||(area==='capabilities'&&runs[slug]);
+  const body=parts.join('').replace(/<h1>([\s\S]*?)T-Slot/,'<h1>$1<span class="nb">T-Slot</span>').replace(/<h1>([\s\S]*?)<\/h1>/,(m,t)=>plain(t).length>38?m.replace('<h1>','<h1 class="long">'):m).replace(/(<a class="article-card"[^>]*href="([^"]+)"[^>]*>)(?!<img)/g,(m,open,href)=>{const c=covers[href];return c?`${open}<img src="${c[1]}-small.webp" width="560" height="374" alt="${c[2]}" loading="lazy" decoding="async">`:m;});
+  html=html.replace(/<main id="main">[\s\S]*<\/main>/,()=>'<main id="main">'+body+'</main>')
    .replace(/(<link rel="stylesheet" href="\/responsive\.css[^>]*>)/,`$1${three?`<link rel="stylesheet" href="/home.css?v=${version('home.css')}">`:''}<link rel="stylesheet" href="/pages.css?v=${version('pages.css')}"><script src="/pages.js?v=${version('pages.js')}" defer></script>${three?`<script src="/part.js?v=${version('part.js')}" defer></script>`:''}`);
   pages[url]=html;fs.writeFileSync(path.join('static-site',url,'index.html'),html);if(url in runtime)runtime[url]=html;
  }

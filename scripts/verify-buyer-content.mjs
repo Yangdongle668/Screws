@@ -50,7 +50,7 @@ for(const [slug,r]of Object.entries(industryInterfaces))for(const locale of publ
  const base='/industries/'+slug+'/',url=localePath(base,locale),html=pages[url],block=html.match(/<section class="section compact industry-interfaces"[\s\S]*?<\/section>/)?.[0];
  assert(block,'Industry decision aid '+url);assert.equal((block.match(/<tr>/g)||[]).length,4);assert(block.includes('<caption>')&&block.includes('<th scope="row">'));
  assert(!html.includes('Translate the application into a fastener specification'),'Generic appendix replaced '+url);
- assert(html.indexOf(block)<html.indexOf('<section class="section two-columns">'),'Decision aid precedes related lists '+url);
+ const related=[html.indexOf('id="related"'),html.indexOf('<section class="section two-columns">')].filter(n=>n>=0);assert(related.length&&related.every(n=>html.indexOf(block)<n),'Decision aid precedes related lists '+url);
  for(const product of r.products)assert(block.includes('href="'+localePath('/products/'+product+'/',locale)+'"'),'Contextual product '+url);
  for(const [i,n]of ['One','Two','Three'].entries()){const path=r.acceptanceLinks?.[n]?.[0]??'/capabilities/'+r.processes[i]+'/';assert(block.includes('href="'+localePath(path,locale)+'"'),'Contextual acceptance '+url);}
  assert(block.includes('href="'+localePath(r.next,locale)+'"'));
