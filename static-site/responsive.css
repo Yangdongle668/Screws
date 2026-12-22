@@ -170,4 +170,4 @@ body:not(.admin-page) main :where(a,button,li,h1,h2,h3,p){min-width:0}
 .short-answer strong{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
 .short-answer p{margin:0;font-size:16px;line-height:1.6;color:var(--ink)}
 /* Orange is kept for the header button; buttons inside pages use the logo blue. */
-main .btn.primary{background:var(--accent);color:#fff}main .btn.primary:hover{background:#083a82}main .cta-band .btn.primary,.home .stage .btn.primary,.home #quote .btn.primary{background:#fff;color:var(--ink)}main .cta-band .btn.primary:hover,.home .stage .btn.primary:hover,.home #quote .btn.primary:hover{background:#dfe8f5}
+:is(main,.cookie-notice,#cookie-dialog) .btn.primary{background:var(--accent);color:#fff}:is(main,.cookie-notice,#cookie-dialog) .btn.primary:hover{background:#083a82}main .cta-band .btn.primary,.home .stage .btn.primary,.home #quote .btn.primary{background:#fff;color:var(--ink)}main .cta-band .btn.primary:hover,.home .stage .btn.primary:hover,.home #quote .btn.primary:hover{background:#dfe8f5}
