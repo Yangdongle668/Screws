@@ -73,6 +73,6 @@ export function metal(){ // two finishes and a boundary that travels along the p
  return m}
 export function studio(renderer){ // light boxes only; metal shows nothing but its reflections
  const s=new T.Scene(),box=(w,h,x,y,z,i,c='#ffffff')=>{const b=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({color:new T.Color(c).multiplyScalar(i),side:T.DoubleSide}));b.position.set(x,y,z);b.lookAt(0,0,0);s.add(b)};
- s.background=new T.Color('#1b272c');
- box(9,3,0,9,3,9);box(3,11,-9,2,4,4);box(1.2,12,8,1,6,8);box(6,6,-8,8,-1,2.4);box(14,5,0,-9,2,.8,'#b4cbd0');box(10,1,3,4,10,5);box(12,8,0,0,-10,1.1,'#8fb0b8');box(1,8,-3,-1,10,2.2);
+ s.background=new T.Color('#1a2436');
+ box(9,3,0,9,3,9);box(3,11,-9,2,4,4);box(1.2,12,8,1,6,8);box(6,6,-8,8,-1,2.4);box(14,5,0,-9,2,.8,'#afc4e4');box(10,1,3,4,10,5);box(12,8,0,0,-10,1.1,'#8aa9d6');box(1,8,-3,-1,10,2.2);
  const g=new T.PMREMGenerator(renderer),e=g.fromScene(s,.025).texture;g.dispose();return e}

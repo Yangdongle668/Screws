@@ -29,7 +29,7 @@ function story(){
  // Flat dies: teeth face the part, the block runs across it.
  const sh=new T.Shape(),n=16,P=DONE.P,A=.62*P;sh.moveTo(6,0);sh.lineTo(0,0);for(let i=0;i<n;i++)for(const [q,x]of [[.1,0],[.42,-A],[.58,-A],[.9,0]])sh.lineTo(x,-(i+q)*P);sh.lineTo(0,-n*P);sh.lineTo(6,-n*P);
  const dg=new T.ExtrudeGeometry(sh,{depth:30,bevelEnabled:false});dg.translate(0,0,-15);const dies=[0,1].map(k=>{const m=new T.Mesh(dg,tool);m.rotation.y=k*Math.PI;part.add(m);return m});
- const steps=[...document.querySelectorAll('#steps li')],hero=$('.hero'),hint=$('.hint'),stage=$('.stage'),calls=$('#calls'),strike=$('#steps li:nth-child(2) h2'),svg=calls.querySelector('svg'),C=['#102c37','#102c37','#0b2029','#0b2029','#102c37','#fbfaf7'].map(c=>new T.Color(c)),bg=new T.Color();
+ const steps=[...document.querySelectorAll('#steps li')],hero=$('.hero'),hint=$('.hint'),stage=$('.stage'),calls=$('#calls'),strike=$('#steps li:nth-child(2) h2'),svg=calls.querySelector('svg'),C=['#10233f','#10233f','#0a182d','#0a182d','#10233f','#ffffff'].map(c=>new T.Color(c)),bg=new T.Color();
  $('#rail').innerHTML=['Cut','Head','Thread','Finish','Inspect'].map((n,k)=>`<a href="#process" data-k="${k+1}"><i></i>${n}</a>`).join('');const rail=document.querySelectorAll('#rail i');$('#rail').onclick=e=>{const a=e.target.closest('a');if(a){e.preventDefault();go(+a.dataset.k)}};
  const box=$('#finish');box.innerHTML=['zinc','black','nickel'].map(swatch).join('');box.onclick=e=>{const b=e.target.closest('button');if(b){pick=b.dataset.v;press(box,pick)}};press(box,pick);
  // Poses: x, y (share of the view), length share of the view, axis turn, tilt toward the viewer.
@@ -56,7 +56,7 @@ function story(){
   const near=smooth(seg(t,2.5,2.75))*(1-smooth(seg(t,3.42,3.62)));dies.forEach((d,k)=>{const q=k?-1:1;d.visible=near>0;d.position.set(q*(p.rp-p.amp/2+A+(1-near)*34+(1-th)*A*.5),screw.z0-k*P/2,q*(th-.5)*26)});
   // finish sweep, tip to head
   const fin=seg(t,3.72,4.2)*(1-seg(t,4.62,4.86));mat.sweep.value=t>3.6&&t<4.95?mix(screw.end-2,screw.top+2,fin):-1000;cur.lerp(new T.Color(FINISH[pick].c),still?1:.12);mat.to.value.copy(cur);mat.toR.value=FINISH[pick].r;
-  bg.copy(C[i]).lerp(C[Math.min(5,i+1)],smooth(seg(t-i,.45,.75)));stage.style.backgroundColor='#'+bg.getHexString();const light=t>4.6;stage.style.color=light?'#17343e':'#fff';
+  bg.copy(C[i]).lerp(C[Math.min(5,i+1)],smooth(seg(t-i,.45,.75)));stage.style.backgroundColor='#'+bg.getHexString();const light=t>4.6;stage.style.color=light?'#14243c':'#fff';
   const show=(e,o)=>{e.style.opacity=o;e.style.visibility=o>.01?'visible':'hidden'};show(hero,1-seg(t,.08,.35));show(hint,1-seg(t,.05,.2));hero.style.transform=`translateY(${-seg(t,0,.4)*60}px)`;
   steps.forEach((e,k)=>{const c=k+1,o=seg(t,c-.55,c-.38)*(k===4?1:1-seg(t,c+.3,c+.43));show(e,o);e.style.transform=`translateY(${(1-seg(t,c-.55,c-.3))*36}px)`});
   // the title is upset by the same strikes as the head
@@ -86,9 +86,16 @@ function bench(){
   const [W,H]=v.world(),len=p.H+p.Ls+p.Ln+p.Lt,s=Math.min(W*.86/(len*.72+p.R*1.3),H*.88/(len*.5+p.R*1.9));rig.scale.setScalar(mix(rig.scale.x,s,still?1:.14));const a=.98;rig.rotation.set(.3,.62,a,'YXZ');screw.position.y=mix(screw.position.y,-(screw.top+screw.end)/2,still?1:.2);screw.rotation.y=v.spin+(still?0:now*.0003);v.r.render(v.scene,v.cam)}}
 
 // ---- Industries and quote ----
-const IND=[['automotive-components','Automotive components'],['industrial-automation','Industrial automation'],['electronics-optics','Electronics and optics'],['energy-equipment','Energy equipment'],['security-equipment','Security equipment'],['fluid-control','Fluid control']];
-$('#ind').innerHTML=IND.map(([k,n],i)=>`<li${i?'':' class="on"'}><a href="https://zufek.net/industries/${k}/"><b>${n}</b><img src="img/${k}.webp" alt="" loading="lazy"></a></li>`).join('');
-const pickInd=e=>{const li=e.target.closest('li');if(!li||li.classList.contains('on'))return;const all=[...$('#ind').children];all.forEach(x=>x.classList.remove('was'));all.find(x=>x.classList.contains('on')).classList.replace('on','was');li.classList.add('on')};$('#ind').addEventListener('pointerover',pickInd);$('#ind').addEventListener('focusin',pickInd);
+const IND=[
+ ['automotive-components','Automotive components','Threaded components for brackets, equipment modules and other drawing-defined automotive assemblies.','Functional shoulders, bearing faces, threads and drive, together with the mating component.'],
+ ['industrial-automation','Industrial automation','Shoulder, step and adjustment fasteners for guided mechanisms, positioning stations and automation equipment.','The smooth shoulder that locates the assembly and its relationship to the mating bore.'],
+ ['electronics-optics','Electronics and optics','Fasteners for compact housings, optical adjustment mechanisms and precision module assemblies.','Head envelope, recess, thread fit and access around adjacent parts.'],
+ ['energy-equipment','Energy equipment','Fastening and connection parts for equipment housings, brackets, routing features and electrical interfaces.','Service access, tamper-resistant drives and how the screw is retained.'],
+ ['security-equipment','Security equipment','Special-drive and custom-head fasteners for access panels, protective housings and serviceable equipment.','The exact recess and matching tool, including center-pin details where used.'],
+ ['fluid-control','Fluid control','Hollow, cross-drilled and taper-related components for passages, fixtures and connections.','All axial bores, side intersections, wall sections and sealing interfaces.']];
+{const tabs=$('.tabs'),pics=$('.pics'),say=$('.say');let cur=-1;tabs.innerHTML=IND.map((d,i)=>`<button type="button" role="tab" id="tab${i}" aria-controls="where">${d[1]}</button>`).join('');pics.innerHTML=IND.map(d=>`<img src="img/${d[0]}.webp" alt="${d[1]}" width="1100" height="734">`).join('');
+ const show=n=>{if(n===cur)return;[...pics.children].forEach((e,i)=>e.className=i===n?'on':i===cur?'was':'');[...tabs.children].forEach((e,i)=>{e.setAttribute('aria-selected',i===n);e.tabIndex=i===n?0:-1});cur=n;const d=IND[n];$('#where').setAttribute('aria-labelledby','tab'+n);say.innerHTML=`<div><h3>${d[1]}</h3><p>${d[2]}</p></div><div><p class="spec"><b>On your drawing</b> ${d[3]}</p><a href="https://zufek.net/industries/${d[0]}/">Screws for this industry</a></div>`};
+ tabs.onclick=e=>{const b=e.target.closest('button');if(b)show([...tabs.children].indexOf(b))};tabs.onkeydown=e=>{const k={ArrowRight:1,ArrowLeft:-1}[e.key];if(k){show((cur+k+IND.length)%IND.length);tabs.children[cur].focus()}};show(0)}
 const METALS=[['carbon-alloy-steel','Carbon and alloy steel','#7f8894'],['10b21-boron-steel','10B21 boron steel','#99a1aa'],['stainless-steel-304-316','Stainless 304 and 316','#c3cad1'],['aluminum-alloys','Aluminum alloys','#dde1e5'],['titanium-alloys','Titanium alloys','#a5a3a2'],['brass','Brass','#dcae4c'],['copper','Copper','#d08560']];
 $('#bars').innerHTML=METALS.map(([k,n,c])=>`<li style="--c:${c}"><a href="https://zufek.net/materials/${k}/"><b>${n}</b></a></li>`).join('');
 const drop=$('.drop'),file=$('#file');file.onchange=()=>$('#fn').textContent=file.files[0]?.name||'Drop a drawing here, or choose a file';for(const [n,o]of [['dragover',1],['dragleave',0],['drop',0]])drop.addEventListener(n,()=>drop.classList.toggle('over',!!o));
