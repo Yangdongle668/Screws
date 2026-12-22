@@ -219,7 +219,7 @@ export async function createBuilderService({db,data,origin,publicRoot,staticResp
  }
  async function state(){
   const {value:enabled,revision}=await setting('plugins',{}),globals=await setting('globals',{}),style=await styles();
-  return {...await pages(),pageTemplates:(await pageTemplates()).map(({id,name,description})=>({id,name,description})),templates:(await db.prepare('SELECT * FROM builder_templates ORDER BY created_at DESC').all()).results,globals:globals.value,globalsRevision:globals.revision,globalOptions,plugins:plugins.map(p=>({id:p.id,name:p.name,version:p.version,description:p.description,error:p.error??'',source:p.trusted?'内置':'data/builder-plugins',enabled:!p.error&&(enabled[p.id]??p.default)})),pluginsRevision:revision,canvasStyles:['/site.css','/responsive.css',...(style.plugins?['/builder-assets/plugins.css?v='+style.pluginHash]:[]),...(style.globals?['/builder-assets/globals.css?v='+style.globalHash]:[])]};
+  return {...await pages(),pageTemplates:(await pageTemplates()).map(({id,name,description})=>({id,name,description})),templates:(await db.prepare('SELECT * FROM builder_templates ORDER BY created_at DESC').all()).results,globals:globals.value,globalsRevision:globals.revision,globalOptions,plugins:plugins.map(p=>({id:p.id,name:p.name,version:p.version,description:p.description,error:p.error??'',source:p.trusted?'内置':'data/builder-plugins',enabled:!p.error&&(enabled[p.id]??p.default)})),pluginsRevision:revision,canvasStyles:['/site.css','/responsive.css','/home.css','/pages.css',...(style.plugins?['/builder-assets/plugins.css?v='+style.pluginHash]:[]),...(style.globals?['/builder-assets/globals.css?v='+style.globalHash]:[])]};
  }
  async function handle(request,action){
   const url=new URL(request.url);

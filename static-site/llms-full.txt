@@ -217,7 +217,7 @@ Submit drawing for review ↗ This form needs JavaScript. You can also email inf
 
 ### Custom Screw Inspection & Quality Records
 Source: https://zufek.net/quality/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-12-22T11:42:55.067Z
 
 DRAWING TO ACCEPTANCE
 
@@ -225,7 +225,9 @@ DRAWING TO ACCEPTANCE
 
 Build the inspection plan around functional features, risk and the acceptance requirements of the actual order.
 
-What an inspection record should let you verify ↓ CCD vision inspection illustration; it explains the method and is not a photograph of ZUFEK equipment.
+CCD vision inspection illustration; it explains the method and is not a photograph of ZUFEK equipment.
+
+What an inspection record should let you verify ↓
 
 #### Dimensions & geometry
 
@@ -1394,7 +1396,7 @@ Manufacturing routes & operations ↗ Material families & finishes ↗ Drive int
 
 ### Custom Screws from Your Drawing — Tooling & Samples
 Source: https://zufek.net/products/custom-screws/
-Last modified: 2026-11-30T15:58:33.839Z
+Last modified: 2026-12-22T11:42:55.067Z
 
 BUILT AROUND YOUR DRAWING
 
@@ -1403,6 +1405,70 @@ BUILT AROUND YOUR DRAWING
 Non-standard screw designs with head, drive, thread and length requirements defined by your application.
 
 Request a drawing review ↗ Custom Metal Screws
+
+#### Drawing and sample checks
+
+Specify the mating interface and final finish
+
+Trial the finished screw in the mating part.
+
+Prepare the RFQ Quality planning
+
+#### Start with the interface a standard screw cannot satisfy
+
+Use this route when the requirement combines features or does not fit a single product family. Identify the reason for customization: inaccessible drive, unusual bearing face, mixed threads, internal passage or several locating steps. Separate essential interfaces from dimensions that can be discussed during manufacturability review.
+
+#### Turn an early concept into a controlled specification
+
+Send a drawing with units and revision, or a sample with a dimensioned sketch. Identify unresolved requirements explicitly. A sample is useful for understanding shape, but cannot establish the original alloy, heat treatment, hidden tolerances or approval criteria. Agree those requirements before treating a sample as a production specification.
+
+#### Compare the complete manufacturing proposal
+
+Review tooling, forming or turning, secondary features, thread generation, treatment and final checks together. A low initial forming cost may be offset by additional finishing, while a machined prototype may not represent the preferred repeat-production route. Compare sample and recurring order quantities using the same approved specification.
+
+#### From drawing to approved samples
+
+Provide the drawing, material, finish and intended assembly. Identify the drawing revision, prototype quantity and expected repeat demand. Where the first part is based on an existing sample, separately confirm material and hidden features rather than inferring them from appearance.
+
+The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
+
+#### Specification reference values
+
+Typical and demanding requirements that drawings for this type of part commonly specify, with the governing standard. These are industry reference values, not a guaranteed ZUFEK capability: the achievable values for your part are confirmed in drawing review and stated in the quotation.
+
+Parameter Typical requirement Demanding requirement (example) Reference
+
+External thread tolerance 6g 4h or 5h4h where the fit or locking is critical, checked with GO/NO-GO ring gauges ISO 965-1, ISO 1502
+
+Property class, carbon and alloy steel 8.8 10.9 or 12.9, with surface and core hardness checks ISO 898-1
+
+Property class, stainless steel A2-70 A4-80 ISO 3506-1
+
+Corrosion protection Electroplated zinc with passivation Zinc flake, e.g. 720 h neutral salt spray without red rust ISO 4042, 10683, 9227
+
+Hydrogen embrittlement control Risk review for electroplated parts Baking after plating for parts of 320 HV and above (class 10.9 and higher) ISO 4042
+
+Dimensional inspection Sampling plan on critical features 100% CCD vision sorting of the agreed critical features, with measurement records ISO 2859-1
+
+Technical cleanliness No visible oil residue or chips Particle limits by size class, extraction and analysis to ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
+
+Approval documents Dimensional report and material certificate PPAP submission level 3 with an EN 10204 3.1 certificate AIAG PPAP, EN 10204
+
+#### Buying from ZUFEK
+
+Practical terms for a custom screw quotation. Items marked in the quotation take precedence over this summary.
+
+Since 2005
+
+Dalang, Dongguan, China
+
+Cold heading, CNC and Swiss-type turning
+
+CCD vision inspection
+
+Component supply-chain projects for vehicle applications
+
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 #### Define the part that fits.
 
@@ -1516,73 +1582,9 @@ Mixed threaded components and shoulder forms on a display table
 
 Threaded shanks, shoulders and tubular components photographed together
 
-#### Drawing and sample checks
-
-Specify the mating interface and final finish
-
-Trial the finished screw in the mating part.
-
-Prepare the RFQ Quality planning
-
-#### Start with the interface a standard screw cannot satisfy
-
-Use this route when the requirement combines features or does not fit a single product family. Identify the reason for customization: inaccessible drive, unusual bearing face, mixed threads, internal passage or several locating steps. Separate essential interfaces from dimensions that can be discussed during manufacturability review.
-
-#### Turn an early concept into a controlled specification
-
-Send a drawing with units and revision, or a sample with a dimensioned sketch. Identify unresolved requirements explicitly. A sample is useful for understanding shape, but cannot establish the original alloy, heat treatment, hidden tolerances or approval criteria. Agree those requirements before treating a sample as a production specification.
-
-#### Compare the complete manufacturing proposal
-
-Review tooling, forming or turning, secondary features, thread generation, treatment and final checks together. A low initial forming cost may be offset by additional finishing, while a machined prototype may not represent the preferred repeat-production route. Compare sample and recurring order quantities using the same approved specification.
-
-#### From drawing to approved samples
-
-Provide the drawing, material, finish and intended assembly. Identify the drawing revision, prototype quantity and expected repeat demand. Where the first part is based on an existing sample, separately confirm material and hidden features rather than inferring them from appearance.
-
-The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
-
-#### Specification reference values
-
-Typical and demanding requirements that drawings for this type of part commonly specify, with the governing standard. These are industry reference values, not a guaranteed ZUFEK capability: the achievable values for your part are confirmed in drawing review and stated in the quotation.
-
-Parameter Typical requirement Demanding requirement (example) Reference
-
-External thread tolerance 6g 4h or 5h4h where the fit or locking is critical, checked with GO/NO-GO ring gauges ISO 965-1, ISO 1502
-
-Property class, carbon and alloy steel 8.8 10.9 or 12.9, with surface and core hardness checks ISO 898-1
-
-Property class, stainless steel A2-70 A4-80 ISO 3506-1
-
-Corrosion protection Electroplated zinc with passivation Zinc flake, e.g. 720 h neutral salt spray without red rust ISO 4042, 10683, 9227
-
-Hydrogen embrittlement control Risk review for electroplated parts Baking after plating for parts of 320 HV and above (class 10.9 and higher) ISO 4042
-
-Dimensional inspection Sampling plan on critical features 100% CCD vision sorting of the agreed critical features, with measurement records ISO 2859-1
-
-Technical cleanliness No visible oil residue or chips Particle limits by size class, extraction and analysis to ISO 16232 / VDA 19.1 ISO 16232, VDA 19.1
-
-Approval documents Dimensional report and material certificate PPAP submission level 3 with an EN 10204 3.1 certificate AIAG PPAP, EN 10204
-
-#### Buying from ZUFEK
-
-Practical terms for a custom screw quotation. Items marked in the quotation take precedence over this summary.
-
-Since 2005
-
-Dalang, Dongguan, China
-
-Cold heading, CNC and Swiss-type turning
-
-CCD vision inspection
-
-Component supply-chain projects for vehicle applications
-
-Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
-
 ### Custom Shoulder Screws to Drawing
 Source: https://zufek.net/products/shoulder-screws/
-Last modified: 2026-11-30T15:58:33.839Z
+Last modified: 2026-12-22T11:44:09.091Z
 
 CORE CUSTOM SCREWS
 
@@ -1592,7 +1594,31 @@ A head, a locating shoulder and a threaded section combine fastening with contro
 
 Discuss this custom part ↗ Shoulder & Step Screws
 
-Calculate the shoulder clearance from both tolerance limits ↓
+#### Set the dimensions
+
+Move the sliders. The shoulder screw and its drawing follow.
+
+For discussion only. The part is made to your approved drawing.
+
+Thread size Thread length Shoulder length Drive Hex Six-lobe Quote this screw ↗
+
+DRAWING-DEFINED FEATURES 01
+
+##### Shoulder diameter & length
+
+Define the fit against the mating bore and the axial locating length.
+
+02
+
+##### Thread & transition
+
+Specify thread size, usable engagement, relief and seating condition.
+
+03
+
+##### Precision options
+
+Multiple steps, controlled coaxiality and finished bearing surfaces can be reviewed.
 
 #### Check the bore fit separately from the axial clearance
 
@@ -1626,60 +1652,6 @@ The calculated 0.12–0.28 mm interval lies inside the illustrative requirement.
 
 Use the drawing checklist to record both interfaces Tooling and sampling typically take approximately 10–15 days after technical review and confirmation. Confirm the starting milestone, sample acceptance and repeat-production schedule in the quotation.
 
-DRAWING-DEFINED FEATURES 01
-
-##### Shoulder diameter & length
-
-Define the fit against the mating bore and the axial locating length.
-
-02
-
-##### Thread & transition
-
-Specify thread size, usable engagement, relief and seating condition.
-
-03
-
-##### Precision options
-
-Multiple steps, controlled coaxiality and finished bearing surfaces can be reviewed.
-
-#### Where this design fits
-
-Automation, molds, fixtures, pivots and guided assemblies.
-
-##### What to include in the RFQ
-
-Include mating bore details, critical shoulder dimensions, surface texture and required dimensional inspection.
-
-Open the complete RFQ checklist ↗
-
-#### Material and acceptance
-
-Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
-
-Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
-
-Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
-
-RELEVANT PROCESS OPTIONS
-
-#### Make the features work together.
-
-Cold Heading + Secondary Machining ↗ Swiss-Type & CNC Turning ↗ Secondary & Precision Operations ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
-
-#### Related product designs
-
-Multi-Step & Multi-Shoulder Screws ↗ Double-Ended Shoulder Screws ↗ Fine & Extra-Fine Pitch Screws ↗
-
-##### Application discussions
-
-Automotive Components ↗ Industrial Automation ↗
-
-#### Useful technical reading
-
-Shoulder fits, thread classes and when grinding matters ↗ Coating allowance for threads and precision shoulders ↗ What CCD vision inspection can check on a custom screw ↗
-
 #### Shoulder screws: drawing and acceptance matrix
 
 Use this matrix to prepare a review. Values and acceptance methods are agreed for the actual part; these are specification fields, not catalog limits.
@@ -1700,17 +1672,23 @@ Can the shoulder and thread have different diameters? Yes, the shoulder and thre
 
 Is every shoulder screw ground? No. The final size, form and surface requirements determine the finishing route. Review the need for grinding with treatment distortion and the final acceptance condition.
 
-#### Follow a complete application design
+#### Where this design fits
 
-Explore a proposed assembly, the fastener choices, manufacturing review and sample validation plan. This is an illustrative design study, with no claimed customer delivery or measured performance.
+Automation, molds, fixtures, pivots and guided assemblies.
 
-Review the fixture shoulder and axial-stack concept ↗
+##### What to include in the RFQ
 
-#### Shoulder bolt reference photograph
+Include mating bore details, critical shoulder dimensions, surface texture and required dimensional inspection.
 
-DIN 610 geometry reference from Wikimedia Commons. ARFISA Representaciones, SCP · CC BY-SA 3.0
+Open the complete RFQ checklist ↗
 
-Drawing and sample checks Quality planning Building a custom fastener inspection and acceptance plan
+#### Material and acceptance
+
+Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
+
+Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
+
+Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
 
 #### Specification reference values
 
@@ -1766,6 +1744,44 @@ Component supply-chain projects for vehicle applications
 
 Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
+#### How is a shoulder screw different from a fully threaded bolt?
+
+A shoulder screw has an unthreaded bearing or locating section between its head and thread. Select that shoulder for the required rotation, location or spacing function, and specify thread engagement separately. A fully threaded bolt does not provide the same smooth bearing surface.
+
+#### How do I choose the shoulder length without clamping a moving part?
+
+Review the complete axial stack, including washers and the mating seat. The shoulder must seat as intended while preserving the specified movement clearance. Show the assembly and tolerance stack on the drawing; nominal shoulder length alone cannot establish the final clearance.
+
+RELEVANT PROCESS OPTIONS
+
+#### Make the features work together.
+
+Cold Heading + Secondary Machining ↗ Swiss-Type & CNC Turning ↗ Secondary & Precision Operations ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
+
+#### Related product designs
+
+Multi-Step & Multi-Shoulder Screws ↗ Double-Ended Shoulder Screws ↗ Fine & Extra-Fine Pitch Screws ↗
+
+##### Application discussions
+
+Automotive Components ↗ Industrial Automation ↗
+
+#### Useful technical reading
+
+Shoulder fits, thread classes and when grinding matters ↗ Coating allowance for threads and precision shoulders ↗ What CCD vision inspection can check on a custom screw ↗
+
+#### Follow a complete application design
+
+Explore a proposed assembly, the fastener choices, manufacturing review and sample validation plan. This is an illustrative design study, with no claimed customer delivery or measured performance.
+
+Review the fixture shoulder and axial-stack concept ↗
+
+#### Shoulder bolt reference photograph
+
+DIN 610 geometry reference from Wikimedia Commons. ARFISA Representaciones, SCP · CC BY-SA 3.0
+
+Drawing and sample checks Quality planning Building a custom fastener inspection and acceptance plan
+
 CONNECTED SPECIFICATION TOPICS
 
 #### Connect the part to its requirements.
@@ -1802,17 +1818,9 @@ ENGINEERING GUIDE
 
 A high-strength steel fastener needs a coating decision that considers both corrosion and hydrogen exposure throughout processing.
 
-#### How is a shoulder screw different from a fully threaded bolt?
-
-A shoulder screw has an unthreaded bearing or locating section between its head and thread. Select that shoulder for the required rotation, location or spacing function, and specify thread engagement separately. A fully threaded bolt does not provide the same smooth bearing surface.
-
-#### How do I choose the shoulder length without clamping a moving part?
-
-Review the complete axial stack, including washers and the mating seat. The shoulder must seat as intended while preserving the specified movement clearance. Show the assembly and tolerance stack on the drawing; nominal shoulder length alone cannot establish the final clearance.
-
 ### Captive Screws to Drawing
 Source: https://zufek.net/products/captive-screws/
-Last modified: 2026-11-30T15:58:33.839Z
+Last modified: 2026-12-22T11:42:55.067Z
 
 DESIGNED FOR RETENTION
 
@@ -1822,55 +1830,13 @@ Retention-oriented screw designs. Share the mating assembly so the retaining fea
 
 Request a drawing review ↗ Captive Screws
 
-#### Define the part that fits.
+#### Set the dimensions
 
-A drawing-led review connects your part geometry with its function in the assembly. Identify the requirements that are fixed and the details that can be discussed.
+Move the sliders. The captive screw and its drawing follow.
 
-##### Useful information for review
+For discussion only. The part is made to your approved drawing.
 
-Drawing number, revision and units
-
-Head, drive, length and thread specification
-
-Critical dimensions and mating-part requirements
-
-Material, finish, quantity and inspection records
-
-Use the RFQ checklist ↗
-
-#### Specification checklist
-
-Geometry Defined by approved drawing
-
-Dimensions & tolerances State functional and critical features
-
-Material Specify grade or discuss application needs
-
-Surface finish State coating and acceptance requirements
-
-Quantity & timing Confirmed during quotation
-
-Verification Agree inspection scope before ordering
-
-RELATED TECHNICAL READING
-
-#### Prepare a clearer specification.
-
-DESIGN & DIMENSIONS 2 MIN READ
-
-##### Five questions before specifying a captive screw ↗
-
-Specify a captive screw with its panel, retainer and mating thread. Review installation, released travel and tightened engagement as separate conditions.
-
-By Theo Wan Read technical guide →
-
-#### Before you send your drawing
-
-Can I submit an incomplete drawing? Yes. Mark the unresolved details and describe the application. Feasibility and pricing depend on confirming the final requirements.
-
-Are material and finish options pre-approved? No. Available options must be confirmed for your actual part. Read our material selection guide for the information to prepare.
-
-How is quality scope agreed? Define critical features and documentation needs during review. See our quality planning approach .
+Thread size Thread length Shoulder length Drive Hex Six-lobe Quote this screw ↗
 
 #### Review the captive screw in both service positions
 
@@ -1944,30 +1910,6 @@ Component supply-chain projects for vehicle applications
 
 Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
-CONNECTED SPECIFICATION TOPICS
-
-#### Connect the part to its requirements.
-
-Review these related topics for this design or route. Grade, treatment, geometry and acceptance remain drawing-specific.
-
-APPLICATION REQUIREMENTS
-
-##### Security & Access Equipment ↗
-
-Special-drive and custom-head fasteners for access panels, protective housings and serviceable security equipment.
-
-### Special Head Screws to Drawing
-Source: https://zufek.net/products/special-head-screws/
-Last modified: 2026-11-30T15:58:33.839Z
-
-APPLICATION-SPECIFIC GEOMETRY
-
-### Special Head Screws to your drawing.
-
-Alternative head and drive geometries for access, clearance and assembly requirements.
-
-Request a drawing review ↗ Special Head Screws
-
 #### Define the part that fits.
 
 A drawing-led review connects your part geometry with its function in the assembly. Identify the requirements that are fixed and the details that can be discussed.
@@ -2002,11 +1944,11 @@ RELATED TECHNICAL READING
 
 #### Prepare a clearer specification.
 
-PROCUREMENT 2 MIN READ
+DESIGN & DIMENSIONS 2 MIN READ
 
-##### What affects the price of a non-standard screw? ↗
+##### Five questions before specifying a captive screw ↗
 
-A custom screw quotation reflects the complete specification and order conditions. Understanding the cost drivers can make a design review more productive.
+Specify a captive screw with its panel, retainer and mating thread. Review installation, released travel and tightened engagement as separate conditions.
 
 By Theo Wan Read technical guide →
 
@@ -2017,6 +1959,38 @@ Can I submit an incomplete drawing? Yes. Mark the unresolved details and describ
 Are material and finish options pre-approved? No. Available options must be confirmed for your actual part. Read our material selection guide for the information to prepare.
 
 How is quality scope agreed? Define critical features and documentation needs during review. See our quality planning approach .
+
+CONNECTED SPECIFICATION TOPICS
+
+#### Connect the part to its requirements.
+
+Review these related topics for this design or route. Grade, treatment, geometry and acceptance remain drawing-specific.
+
+APPLICATION REQUIREMENTS
+
+##### Security & Access Equipment ↗
+
+Special-drive and custom-head fasteners for access panels, protective housings and serviceable security equipment.
+
+### Special Head Screws to Drawing
+Source: https://zufek.net/products/special-head-screws/
+Last modified: 2026-12-22T11:42:55.067Z
+
+APPLICATION-SPECIFIC GEOMETRY
+
+### Special Head Screws to your drawing.
+
+Alternative head and drive geometries for access, clearance and assembly requirements.
+
+Request a drawing review ↗ Special Head Screws
+
+#### Set the dimensions
+
+Move the sliders. The countersunk screw and its drawing follow.
+
+For discussion only. The part is made to your approved drawing.
+
+Thread size Thread length Shoulder length Drive Hex Six-lobe Quote this screw ↗
 
 #### Drawing and sample checks
 
@@ -2081,6 +2055,56 @@ CCD vision inspection
 Component supply-chain projects for vehicle applications
 
 Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+
+#### Define the part that fits.
+
+A drawing-led review connects your part geometry with its function in the assembly. Identify the requirements that are fixed and the details that can be discussed.
+
+##### Useful information for review
+
+Drawing number, revision and units
+
+Head, drive, length and thread specification
+
+Critical dimensions and mating-part requirements
+
+Material, finish, quantity and inspection records
+
+Use the RFQ checklist ↗
+
+#### Specification checklist
+
+Geometry Defined by approved drawing
+
+Dimensions & tolerances State functional and critical features
+
+Material Specify grade or discuss application needs
+
+Surface finish State coating and acceptance requirements
+
+Quantity & timing Confirmed during quotation
+
+Verification Agree inspection scope before ordering
+
+RELATED TECHNICAL READING
+
+#### Prepare a clearer specification.
+
+PROCUREMENT 2 MIN READ
+
+##### What affects the price of a non-standard screw? ↗
+
+A custom screw quotation reflects the complete specification and order conditions. Understanding the cost drivers can make a design review more productive.
+
+By Theo Wan Read technical guide →
+
+#### Before you send your drawing
+
+Can I submit an incomplete drawing? Yes. Mark the unresolved details and describe the application. Feasibility and pricing depend on confirming the final requirements.
+
+Are material and finish options pre-approved? No. Available options must be confirmed for your actual part. Read our material selection guide for the information to prepare.
+
+How is quality scope agreed? Define critical features and documentation needs during review. See our quality planning approach .
 
 CONNECTED SPECIFICATION TOPICS
 
@@ -2582,7 +2606,7 @@ Samples Tooling and samples take approximately 10–15 days after drawing review
 
 ### Security & Tamper-Resistant Screws to Drawing
 Source: https://zufek.net/products/security-screws/
-Last modified: 2026-11-30T15:58:33.839Z
+Last modified: 2026-12-22T11:42:55.067Z
 
 CORE CUSTOM SCREWS
 
@@ -2591,6 +2615,14 @@ CORE CUSTOM SCREWS
 Special drive interfaces help restrict casual access while allowing an approved service tool to operate the screw.
 
 Discuss this custom part ↗ Security & Tamper-Resistant Screws
+
+#### Set the dimensions
+
+Move the sliders. The security screw and its drawing follow.
+
+For discussion only. The part is made to your approved drawing.
+
+Thread size Thread length Shoulder length Drive Hex Six-lobe Quote this screw ↗
 
 DRAWING-DEFINED FEATURES 01
 
@@ -2609,68 +2641,6 @@ Define the actual drive profile, dimensions, pin position and tool clearance.
 ##### Head configurations
 
 Review head diameter, height, access and any flange requirements.
-
-#### Where this design fits
-
-Equipment housings, security devices, charging equipment and service-access panels.
-
-##### What to include in the RFQ
-
-Provide the drive drawing or matching tool specification. Tamper resistance depends on tool availability and the complete assembly; it is not absolute security.
-
-Open the complete RFQ checklist ↗
-
-#### Material and acceptance
-
-Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
-
-Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
-
-Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
-
-RELEVANT PROCESS OPTIONS
-
-#### Make the features work together.
-
-Multi-Station Cold Heading ↗ Secondary & Precision Operations ↗ Coatings & Surface Treatments ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
-
-#### Related product designs
-
-Special Head Screws ↗ Custom Flange Screws ↗ Cross-Drilled & Head-Hole Screws ↗
-
-##### Application discussions
-
-Automotive Components ↗ Energy, Charging & Storage Equipment ↗ Security & Access Equipment ↗
-
-#### Useful technical reading
-
-How to specify a tamper-resistant screw drive ↗ Designing the bearing face of a custom flange screw ↗ T-slot bolt fit: what to measure before ordering ↗ Compare special drive interfaces ↗
-
-#### Security screws: drive and installation matrix
-
-Use this matrix to prepare a review. Values and acceptance methods are agreed for the actual part; these are specification fields, not catalog limits.
-
-Interface What to define Verification discussion
-
-Drive recess Exact profile, depth, center pin and matching tool Check the defined tool interface; appearance alone is insufficient
-
-Installed access Housing pocket, driver envelope and insertion depth Trial the approved tool in the representative assembly
-
-Bearing face Head/flange envelope and mating surface Verify seating and clearance after the specified finish
-
-Service requirement Authorized tool, replacement access and retention needs Define the service check and any captive arrangement
-
-#### Common specification questions
-
-Does a tamper-resistant drive guarantee security? No. It discourages casual access. Tool availability, housing design and the service process affect the protection of the complete assembly.
-
-Can a special drive be combined with a flange or shoulder? It can be reviewed as a compound design. The combined recess depth, remaining material, head envelope and manufacturing route must be checked against the drawing.
-
-#### Follow a complete application design
-
-Explore a proposed assembly, the fastener choices, manufacturing review and sample validation plan. This is an illustrative design study, with no claimed customer delivery or measured performance.
-
-Review the enclosure service-drive concept ↗
 
 #### Match the drive to the installed tool access
 
@@ -2713,6 +2683,44 @@ The drawing review should resolve drive options; tool interface; head configurat
 Provide the drive drawing or matching tool specification. Tamper resistance depends on tool availability and the complete assembly; it is not absolute security. Identify the drawing revision, prototype quantity and expected repeat demand. Where the first part is based on an existing sample, separately confirm material and hidden features rather than inferring them from appearance.
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
+
+#### Security screws: drive and installation matrix
+
+Use this matrix to prepare a review. Values and acceptance methods are agreed for the actual part; these are specification fields, not catalog limits.
+
+Interface What to define Verification discussion
+
+Drive recess Exact profile, depth, center pin and matching tool Check the defined tool interface; appearance alone is insufficient
+
+Installed access Housing pocket, driver envelope and insertion depth Trial the approved tool in the representative assembly
+
+Bearing face Head/flange envelope and mating surface Verify seating and clearance after the specified finish
+
+Service requirement Authorized tool, replacement access and retention needs Define the service check and any captive arrangement
+
+#### Common specification questions
+
+Does a tamper-resistant drive guarantee security? No. It discourages casual access. Tool availability, housing design and the service process affect the protection of the complete assembly.
+
+Can a special drive be combined with a flange or shoulder? It can be reviewed as a compound design. The combined recess depth, remaining material, head envelope and manufacturing route must be checked against the drawing.
+
+#### Where this design fits
+
+Equipment housings, security devices, charging equipment and service-access panels.
+
+##### What to include in the RFQ
+
+Provide the drive drawing or matching tool specification. Tamper resistance depends on tool availability and the complete assembly; it is not absolute security.
+
+Open the complete RFQ checklist ↗
+
+#### Material and acceptance
+
+Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
+
+Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
+
+Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
 
 #### Specification reference values
 
@@ -2764,6 +2772,30 @@ Component supply-chain projects for vehicle applications
 
 Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
+RELEVANT PROCESS OPTIONS
+
+#### Make the features work together.
+
+Multi-Station Cold Heading ↗ Secondary & Precision Operations ↗ Coatings & Surface Treatments ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
+
+#### Related product designs
+
+Special Head Screws ↗ Custom Flange Screws ↗ Cross-Drilled & Head-Hole Screws ↗
+
+##### Application discussions
+
+Automotive Components ↗ Energy, Charging & Storage Equipment ↗ Security & Access Equipment ↗
+
+#### Useful technical reading
+
+How to specify a tamper-resistant screw drive ↗ Designing the bearing face of a custom flange screw ↗ T-slot bolt fit: what to measure before ordering ↗ Compare special drive interfaces ↗
+
+#### Follow a complete application design
+
+Explore a proposed assembly, the fastener choices, manufacturing review and sample validation plan. This is an illustrative design study, with no claimed customer delivery or measured performance.
+
+Review the enclosure service-drive concept ↗
+
 CONNECTED SPECIFICATION TOPICS
 
 #### Connect the part to its requirements.
@@ -2778,7 +2810,7 @@ A2/A4 groups and classes such as 70 or 80 describe finished stainless fasteners 
 
 ### Custom Hollow & Through-Hole Screws
 Source: https://zufek.net/products/hollow-screws/
-Last modified: 2026-11-30T15:58:33.839Z
+Last modified: 2026-12-22T11:44:09.091Z
 
 CORE CUSTOM SCREWS
 
@@ -2788,7 +2820,15 @@ An axial bore creates a passage through a threaded component for an application-
 
 Discuss this custom part ↗ Hollow & Through-Hole Screws
 
-Specify the passage, not just the outside screw ↓ DRAWING-DEFINED FEATURES 01
+#### Set the dimensions
+
+Move the sliders. The hollow screw and its drawing follow.
+
+For discussion only. The part is made to your approved drawing.
+
+Thread size Thread length Shoulder length Drive Hex Six-lobe Quote this screw ↗
+
+DRAWING-DEFINED FEATURES 01
 
 ##### Bore geometry
 
@@ -2805,62 +2845,6 @@ Review minimum wall, thread root and bore position together.
 ##### Internal finish
 
 Specify burr limits, cleaning and the surfaces that matter to flow or sealing.
-
-#### Where this design fits
-
-Cable passages, dispensing fixtures, pneumatic routing and custom fluid-handling assemblies.
-
-##### What to include in the RFQ
-
-State bore diameter and depth, permitted burrs, cleanliness and any agreed leak or pressure test. A through hole alone does not establish a pressure rating.
-
-Open the complete RFQ checklist ↗
-
-#### Material and acceptance
-
-Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
-
-Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
-
-Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
-
-RELEVANT PROCESS OPTIONS
-
-#### Make the features work together.
-
-Swiss-Type & CNC Turning ↗ Secondary & Precision Operations ↗ Cleaning, Locking & Assembly ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
-
-#### Related product designs
-
-Tapered Shank & Cone Screws ↗ Cross-Drilled & Head-Hole Screws ↗ Multi-Step & Multi-Shoulder Screws ↗
-
-##### Application discussions
-
-Electronics & Optical Equipment ↗ Energy, Charging & Storage Equipment ↗ Fluid Control & Pneumatic Equipment ↗
-
-#### Useful technical reading
-
-Hollow screw bores: the details an RFQ should include ↗ Technical cleanliness: writing a useful fastener requirement ↗ Knurled thumb screws: specifying grip and adjustment ↗
-
-#### Hollow screws: passage and verification matrix
-
-Use this matrix to prepare a review. Values and acceptance methods are agreed for the actual part; these are specification fields, not catalog limits.
-
-Interface What to define Verification discussion
-
-Axial passage Diameter, depth, entry and exit geometry Agree a suitable bore check for access and depth
-
-Remaining wall Bore position against the thread root and outer steps Review the section and datum relationship; outer diameter alone is insufficient
-
-Cross-hole intersection Hole position, internal burr condition and cleaning Specify inspection access and the acceptable edge condition
-
-Functional requirement Cable clearance or defined fluid test conditions Trial the mating cable or perform the separately specified test
-
-#### Common specification questions
-
-Can CCD inspect the complete bore? External silhouette inspection cannot establish the full internal passage. Bore geometry and internal edges need suitable complementary checks.
-
-Are hollow screws pressure-rated? A through hole does not create a pressure rating. Material, sealing design, service conditions and the required verification must be specified for the application.
 
 #### Follow the smallest wall and the hidden bore edge
 
@@ -2891,6 +2875,44 @@ Sealed connection Medium, pressure/temperature conditions, sealing interface and
 Review the smallest remaining wall at the thread root and at intersecting holes. Plan how drilling burrs can be removed and checked before a later operation hides them. For internal surfaces, agree a suitable access or inspection method instead of treating external CCD screening as complete bore inspection.
 
 Connect bore finishing, cleaning and inspection Tooling and sampling typically take approximately 10–15 days after technical review and confirmation. Confirm the starting milestone, sample acceptance and repeat-production schedule in the quotation.
+
+#### Hollow screws: passage and verification matrix
+
+Use this matrix to prepare a review. Values and acceptance methods are agreed for the actual part; these are specification fields, not catalog limits.
+
+Interface What to define Verification discussion
+
+Axial passage Diameter, depth, entry and exit geometry Agree a suitable bore check for access and depth
+
+Remaining wall Bore position against the thread root and outer steps Review the section and datum relationship; outer diameter alone is insufficient
+
+Cross-hole intersection Hole position, internal burr condition and cleaning Specify inspection access and the acceptable edge condition
+
+Functional requirement Cable clearance or defined fluid test conditions Trial the mating cable or perform the separately specified test
+
+#### Common specification questions
+
+Can CCD inspect the complete bore? External silhouette inspection cannot establish the full internal passage. Bore geometry and internal edges need suitable complementary checks.
+
+Are hollow screws pressure-rated? A through hole does not create a pressure rating. Material, sealing design, service conditions and the required verification must be specified for the application.
+
+#### Where this design fits
+
+Cable passages, dispensing fixtures, pneumatic routing and custom fluid-handling assemblies.
+
+##### What to include in the RFQ
+
+State bore diameter and depth, permitted burrs, cleanliness and any agreed leak or pressure test. A through hole alone does not establish a pressure rating.
+
+Open the complete RFQ checklist ↗
+
+#### Material and acceptance
+
+Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
+
+Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
+
+Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
 
 #### Specification reference values
 
@@ -2942,6 +2964,24 @@ Component supply-chain projects for vehicle applications
 
 Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
+RELEVANT PROCESS OPTIONS
+
+#### Make the features work together.
+
+Swiss-Type & CNC Turning ↗ Secondary & Precision Operations ↗ Cleaning, Locking & Assembly ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
+
+#### Related product designs
+
+Tapered Shank & Cone Screws ↗ Cross-Drilled & Head-Hole Screws ↗ Multi-Step & Multi-Shoulder Screws ↗
+
+##### Application discussions
+
+Electronics & Optical Equipment ↗ Energy, Charging & Storage Equipment ↗ Fluid Control & Pneumatic Equipment ↗
+
+#### Useful technical reading
+
+Hollow screw bores: the details an RFQ should include ↗ Technical cleanliness: writing a useful fastener requirement ↗ Knurled thumb screws: specifying grip and adjustment ↗
+
 CONNECTED SPECIFICATION TOPICS
 
 #### Connect the part to its requirements.
@@ -2968,7 +3008,7 @@ Copper strength varies substantially with alloy, product form and temper. The fo
 
 ### Custom Flange Screws to Drawing
 Source: https://zufek.net/products/flange-screws/
-Last modified: 2026-11-30T15:58:33.839Z
+Last modified: 2026-12-22T11:42:55.067Z
 
 CORE CUSTOM SCREWS
 
@@ -2977,6 +3017,14 @@ CORE CUSTOM SCREWS
 An integral flange provides a drawing-defined bearing footprint without a separately handled washer.
 
 Discuss this custom part ↗ Custom Flange Screws
+
+#### Set the dimensions
+
+Move the sliders. The flange screw and its drawing follow.
+
+For discussion only. The part is made to your approved drawing.
+
+Thread size Thread length Shoulder length Drive Hex Six-lobe Quote this screw ↗
 
 DRAWING-DEFINED FEATURES 01
 
@@ -2995,68 +3043,6 @@ Plain, textured or serrated faces require different mating-surface review.
 ##### Thin or enlarged flange
 
 Balance footprint, stiffness and available assembly clearance.
-
-#### Where this design fits
-
-Equipment covers, brackets and assemblies requiring a controlled bearing area.
-
-##### What to include in the RFQ
-
-Include the mating material and bearing-face requirements. A larger flange does not automatically prevent surface damage.
-
-Open the complete RFQ checklist ↗
-
-#### Material and acceptance
-
-Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
-
-Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
-
-Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
-
-RELEVANT PROCESS OPTIONS
-
-#### Make the features work together.
-
-Multi-Station Cold Heading ↗ Cold Heading + Secondary Machining ↗ Coatings & Surface Treatments ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
-
-#### Related product designs
-
-Security & Tamper-Resistant Screws ↗ Custom Carriage Bolts ↗ Special Head Screws ↗
-
-##### Application discussions
-
-Automotive Components ↗ Energy, Charging & Storage Equipment ↗ Security & Access Equipment ↗
-
-#### Useful technical reading
-
-Designing the bearing face of a custom flange screw ↗ What to specify for a zinc-flake coated custom screw ↗ Why a custom screw needs more than a generic torque value ↗
-
-#### Flange screws: bearing and fit matrix
-
-Use this matrix to prepare a review. Values and acceptance methods are agreed for the actual part; these are specification fields, not catalog limits.
-
-Interface What to define Verification discussion
-
-Flange envelope Diameter, thickness, corner and under-head transition Check clearance and the finished dimensional envelope
-
-Bearing surface Plain or defined serration, seating and permitted marking Evaluate contact on the mating material under the agreed assembly process
-
-Thread engagement Usable thread and tapped-hole depth Confirm seating before bottoming and the agreed thread acceptance
-
-Surface system Coating specification, coverage and any friction requirement Agree coating and assembly evidence independently of dimension checks
-
-#### Common specification questions
-
-Will a wider flange prevent damage to a cover? Not necessarily. Contact geometry, cover material, coating and tightening conditions determine the result. Review the actual interface.
-
-Is an integral flange always equivalent to a washer? No. Compare the bearing geometry, joint function and installation conditions before replacing a washer with an integral flange.
-
-#### Follow a complete application design
-
-Explore a proposed assembly, the fastener choices, manufacturing review and sample validation plan. This is an illustrative design study, with no claimed customer delivery or measured performance.
-
-Review flange seating in an automotive enclosure concept ↗
 
 #### Compare the bearing interface before enlarging the flange
 
@@ -3099,6 +3085,44 @@ The drawing review should resolve flange dimensions; bearing face; thin or enlar
 Include the mating material and bearing-face requirements. A larger flange does not automatically prevent surface damage. Identify the drawing revision, prototype quantity and expected repeat demand. Where the first part is based on an existing sample, separately confirm material and hidden features rather than inferring them from appearance.
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
+
+#### Flange screws: bearing and fit matrix
+
+Use this matrix to prepare a review. Values and acceptance methods are agreed for the actual part; these are specification fields, not catalog limits.
+
+Interface What to define Verification discussion
+
+Flange envelope Diameter, thickness, corner and under-head transition Check clearance and the finished dimensional envelope
+
+Bearing surface Plain or defined serration, seating and permitted marking Evaluate contact on the mating material under the agreed assembly process
+
+Thread engagement Usable thread and tapped-hole depth Confirm seating before bottoming and the agreed thread acceptance
+
+Surface system Coating specification, coverage and any friction requirement Agree coating and assembly evidence independently of dimension checks
+
+#### Common specification questions
+
+Will a wider flange prevent damage to a cover? Not necessarily. Contact geometry, cover material, coating and tightening conditions determine the result. Review the actual interface.
+
+Is an integral flange always equivalent to a washer? No. Compare the bearing geometry, joint function and installation conditions before replacing a washer with an integral flange.
+
+#### Where this design fits
+
+Equipment covers, brackets and assemblies requiring a controlled bearing area.
+
+##### What to include in the RFQ
+
+Include the mating material and bearing-face requirements. A larger flange does not automatically prevent surface damage.
+
+Open the complete RFQ checklist ↗
+
+#### Material and acceptance
+
+Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
+
+Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
+
+Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
 
 #### Specification reference values
 
@@ -3148,6 +3172,30 @@ Component supply-chain projects for vehicle applications
 
 Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
+RELEVANT PROCESS OPTIONS
+
+#### Make the features work together.
+
+Multi-Station Cold Heading ↗ Cold Heading + Secondary Machining ↗ Coatings & Surface Treatments ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
+
+#### Related product designs
+
+Security & Tamper-Resistant Screws ↗ Custom Carriage Bolts ↗ Special Head Screws ↗
+
+##### Application discussions
+
+Automotive Components ↗ Energy, Charging & Storage Equipment ↗ Security & Access Equipment ↗
+
+#### Useful technical reading
+
+Designing the bearing face of a custom flange screw ↗ What to specify for a zinc-flake coated custom screw ↗ Why a custom screw needs more than a generic torque value ↗
+
+#### Follow a complete application design
+
+Explore a proposed assembly, the fastener choices, manufacturing review and sample validation plan. This is an illustrative design study, with no claimed customer delivery or measured performance.
+
+Review flange seating in an automotive enclosure concept ↗
+
 CONNECTED SPECIFICATION TOPICS
 
 #### Connect the part to its requirements.
@@ -3174,7 +3222,7 @@ A preassembled screw is supplied as a small assembly. The washer, retention meth
 
 ### Knurled Thumb & Adjustment Screws to Drawing
 Source: https://zufek.net/products/knurled-thumb-screws/
-Last modified: 2026-11-30T15:58:33.839Z
+Last modified: 2026-12-22T11:42:55.067Z
 
 CORE CUSTOM SCREWS
 
@@ -3183,6 +3231,14 @@ CORE CUSTOM SCREWS
 A grip-oriented head supports manual adjustment, with optional tool drive for the specified assembly method.
 
 Discuss this custom part ↗ Knurled Thumb & Adjustment Screws
+
+#### Set the dimensions
+
+Move the sliders. The thumb screw and its drawing follow.
+
+For discussion only. The part is made to your approved drawing.
+
+Thread size Thread length Shoulder length Drive Hex Six-lobe Quote this screw ↗
 
 DRAWING-DEFINED FEATURES 01
 
@@ -3201,68 +3257,6 @@ Review pitch, travel, thread fit and the contact end.
 ##### Optional drive
 
 Plain head or a defined socket/slot for service access.
-
-#### Where this design fits
-
-Test fixtures, adjustable brackets, access panels and positioning stops.
-
-##### What to include in the RFQ
-
-Specify head grip, adjustment travel and any required locking method. Hand grip alone is not a calibrated tightening torque.
-
-Open the complete RFQ checklist ↗
-
-#### Material and acceptance
-
-Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
-
-Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
-
-Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
-
-RELEVANT PROCESS OPTIONS
-
-#### Make the features work together.
-
-Swiss-Type & CNC Turning ↗ Secondary & Precision Operations ↗ Thread Rolling, Cutting & Tapping ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
-
-#### Related product designs
-
-Fine & Extra-Fine Pitch Screws ↗ Custom Set Screws & Grub Screws ↗ Eccentric & Angled Head Screws ↗
-
-##### Application discussions
-
-Industrial Automation ↗ Molds, Tooling & Test Fixtures ↗
-
-#### Useful technical reading
-
-Knurled thumb screws: specifying grip and adjustment ↗ Shoulder fits, thread classes and when grinding matters ↗ Hollow screw bores: the details an RFQ should include ↗
-
-#### Thumb screws: grip and adjustment matrix
-
-Use this matrix to prepare a review. Values and acceptance methods are agreed for the actual part; these are specification fields, not catalog limits.
-
-Interface What to define Verification discussion
-
-Grip envelope Head diameter/height, knurl pattern and finger access Check the specified texture and available clearance in the assembly
-
-Adjustment travel Pitch, usable travel and end positions Review movement through the required range
-
-Contact tip End geometry and mating surface Check contact condition and permitted marking
-
-Retention of setting Locking arrangement and intended operating conditions Agree a functional check; hand grip does not define a calibrated torque
-
-#### Common specification questions
-
-Does fine pitch guarantee accurate adjustment? No. Pitch defines nominal travel per turn; fit, contact, backlash and the rest of the mechanism affect the actual setting.
-
-Can the head also have a tool drive? Yes, a defined socket or slot can be reviewed. Check engagement, remaining head material and tool clearance alongside the knurled grip.
-
-#### Follow a complete application design
-
-Explore a proposed assembly, the fastener choices, manufacturing review and sample validation plan. This is an illustrative design study, with no claimed customer delivery or measured performance.
-
-Review the fixture adjustment and locking concept ↗
 
 #### Check the grip space throughout the adjustment
 
@@ -3307,6 +3301,44 @@ The drawing review should resolve grip style; adjustment interface; optional dri
 Specify head grip, adjustment travel and any required locking method. Hand grip alone is not a calibrated tightening torque. Identify the drawing revision, prototype quantity and expected repeat demand. Where the first part is based on an existing sample, separately confirm material and hidden features rather than inferring them from appearance.
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
+
+#### Thumb screws: grip and adjustment matrix
+
+Use this matrix to prepare a review. Values and acceptance methods are agreed for the actual part; these are specification fields, not catalog limits.
+
+Interface What to define Verification discussion
+
+Grip envelope Head diameter/height, knurl pattern and finger access Check the specified texture and available clearance in the assembly
+
+Adjustment travel Pitch, usable travel and end positions Review movement through the required range
+
+Contact tip End geometry and mating surface Check contact condition and permitted marking
+
+Retention of setting Locking arrangement and intended operating conditions Agree a functional check; hand grip does not define a calibrated torque
+
+#### Common specification questions
+
+Does fine pitch guarantee accurate adjustment? No. Pitch defines nominal travel per turn; fit, contact, backlash and the rest of the mechanism affect the actual setting.
+
+Can the head also have a tool drive? Yes, a defined socket or slot can be reviewed. Check engagement, remaining head material and tool clearance alongside the knurled grip.
+
+#### Where this design fits
+
+Test fixtures, adjustable brackets, access panels and positioning stops.
+
+##### What to include in the RFQ
+
+Specify head grip, adjustment travel and any required locking method. Hand grip alone is not a calibrated tightening torque.
+
+Open the complete RFQ checklist ↗
+
+#### Material and acceptance
+
+Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
+
+Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
+
+Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
 
 #### Specification reference values
 
@@ -3356,6 +3388,30 @@ Component supply-chain projects for vehicle applications
 
 Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
+RELEVANT PROCESS OPTIONS
+
+#### Make the features work together.
+
+Swiss-Type & CNC Turning ↗ Secondary & Precision Operations ↗ Thread Rolling, Cutting & Tapping ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
+
+#### Related product designs
+
+Fine & Extra-Fine Pitch Screws ↗ Custom Set Screws & Grub Screws ↗ Eccentric & Angled Head Screws ↗
+
+##### Application discussions
+
+Industrial Automation ↗ Molds, Tooling & Test Fixtures ↗
+
+#### Useful technical reading
+
+Knurled thumb screws: specifying grip and adjustment ↗ Shoulder fits, thread classes and when grinding matters ↗ Hollow screw bores: the details an RFQ should include ↗
+
+#### Follow a complete application design
+
+Explore a proposed assembly, the fastener choices, manufacturing review and sample validation plan. This is an illustrative design study, with no claimed customer delivery or measured performance.
+
+Review the fixture adjustment and locking concept ↗
+
 CONNECTED SPECIFICATION TOPICS
 
 #### Connect the part to its requirements.
@@ -3382,7 +3438,7 @@ Strength changes with composition and temper. The example below is published typ
 
 ### Custom Set Screws & Grub Screws to Drawing
 Source: https://zufek.net/products/set-screws/
-Last modified: 2026-11-30T15:58:33.839Z
+Last modified: 2026-12-22T11:42:55.067Z
 
 CORE CUSTOM SCREWS
 
@@ -3391,6 +3447,14 @@ CORE CUSTOM SCREWS
 Headless threaded components transfer a locating or clamping action through a specified tip.
 
 Discuss this custom part ↗ Custom Set Screws & Grub Screws
+
+#### Set the dimensions
+
+Move the sliders. The set screw and its drawing follow.
+
+For discussion only. The part is made to your approved drawing.
+
+Thread size Thread length Shoulder length Drive Hex Six-lobe Quote this screw ↗
 
 DRAWING-DEFINED FEATURES 01
 
@@ -3409,62 +3473,6 @@ Non-standard pitch, extended length and special engagement.
 ##### Additional features
 
 Side holes, eccentric details or a drawing-defined drive can be reviewed.
-
-#### Where this design fits
-
-Shaft retention, stops, positioning and anti-rotation features.
-
-##### What to include in the RFQ
-
-State tip geometry, mating surface, drive and expected function. Clamping performance depends on the full assembly.
-
-Open the complete RFQ checklist ↗
-
-#### Material and acceptance
-
-Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
-
-Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
-
-Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
-
-RELEVANT PROCESS OPTIONS
-
-#### Make the features work together.
-
-Swiss-Type & CNC Turning ↗ Thread Rolling, Cutting & Tapping ↗ Material-Specific Heat Treatment ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
-
-#### Related product designs
-
-Fine & Extra-Fine Pitch Screws ↗ Knurled Thumb & Adjustment Screws ↗ Tapered Shank & Cone Screws ↗
-
-##### Application discussions
-
-Molds, Tooling & Test Fixtures ↗
-
-#### Useful technical reading
-
-Cone, flat, dog or cup: choosing a set-screw tip ↗ Knurled thumb screws: specifying grip and adjustment ↗ Double-ended studs: preventing mixed-thread assembly errors ↗
-
-#### Set screws: point and engagement matrix
-
-Use this matrix to prepare a review. Values and acceptance methods are agreed for the actual part; these are specification fields, not catalog limits.
-
-Interface What to define Verification discussion
-
-Point form Cone, cup, flat or dog point with dimensions Inspect the defined tip rather than only the total length
-
-Mating contact Shaft surface, flat or locating recess Agree marking and function on the actual mating arrangement
-
-Installed depth Tool access and effective engagement Verify the screw position and usable drive engagement
-
-Material condition Grade, required final properties and finish Specify evidence separately from thread and dimensional checks
-
-#### Common specification questions
-
-Which point is best for a shaft? The answer depends on the shaft surface, permitted marking and whether the point clamps or locates. Supply the mating geometry and functional requirement.
-
-Can holding force be specified from screw size alone? No. Engagement, contact, material, assembly and loading affect the complete connection. The responsible design must establish the requirement.
 
 #### Choose the point by its contact with the mating part
 
@@ -3511,6 +3519,44 @@ The drawing review should resolve tip options; thread options; additional featur
 State tip geometry, mating surface, drive and expected function. Clamping performance depends on the full assembly. Identify the drawing revision, prototype quantity and expected repeat demand. Where the first part is based on an existing sample, separately confirm material and hidden features rather than inferring them from appearance.
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
+
+#### Set screws: point and engagement matrix
+
+Use this matrix to prepare a review. Values and acceptance methods are agreed for the actual part; these are specification fields, not catalog limits.
+
+Interface What to define Verification discussion
+
+Point form Cone, cup, flat or dog point with dimensions Inspect the defined tip rather than only the total length
+
+Mating contact Shaft surface, flat or locating recess Agree marking and function on the actual mating arrangement
+
+Installed depth Tool access and effective engagement Verify the screw position and usable drive engagement
+
+Material condition Grade, required final properties and finish Specify evidence separately from thread and dimensional checks
+
+#### Common specification questions
+
+Which point is best for a shaft? The answer depends on the shaft surface, permitted marking and whether the point clamps or locates. Supply the mating geometry and functional requirement.
+
+Can holding force be specified from screw size alone? No. Engagement, contact, material, assembly and loading affect the complete connection. The responsible design must establish the requirement.
+
+#### Where this design fits
+
+Shaft retention, stops, positioning and anti-rotation features.
+
+##### What to include in the RFQ
+
+State tip geometry, mating surface, drive and expected function. Clamping performance depends on the full assembly.
+
+Open the complete RFQ checklist ↗
+
+#### Material and acceptance
+
+Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
+
+Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
+
+Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
 
 #### Specification reference values
 
@@ -3562,6 +3608,24 @@ Component supply-chain projects for vehicle applications
 
 Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
+RELEVANT PROCESS OPTIONS
+
+#### Make the features work together.
+
+Swiss-Type & CNC Turning ↗ Thread Rolling, Cutting & Tapping ↗ Material-Specific Heat Treatment ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
+
+#### Related product designs
+
+Fine & Extra-Fine Pitch Screws ↗ Knurled Thumb & Adjustment Screws ↗ Tapered Shank & Cone Screws ↗
+
+##### Application discussions
+
+Molds, Tooling & Test Fixtures ↗
+
+#### Useful technical reading
+
+Cone, flat, dog or cup: choosing a set-screw tip ↗ Knurled thumb screws: specifying grip and adjustment ↗ Double-ended studs: preventing mixed-thread assembly errors ↗
+
 CONNECTED SPECIFICATION TOPICS
 
 #### Connect the part to its requirements.
@@ -3576,7 +3640,7 @@ Specify the finished fastener property class, not a strength inferred from the r
 
 ### Custom T-Slot Bolts to Drawing
 Source: https://zufek.net/products/t-slot-bolts/
-Last modified: 2026-11-30T15:58:33.839Z
+Last modified: 2026-12-22T11:42:55.067Z
 
 SPECIAL HEADS & FUNCTIONAL BOLTS
 
@@ -3603,42 +3667,6 @@ Define anti-rotation features and transition radii.
 ##### Threaded shank
 
 State length, engagement and coating allowance.
-
-#### Where this design fits
-
-Aluminum profile systems, sliding fixtures and machine-table clamping.
-
-##### What to include in the RFQ
-
-Provide slot cross-section and insertion method; do not select from head appearance alone.
-
-Open the complete RFQ checklist ↗
-
-#### Material and acceptance
-
-Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
-
-Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
-
-Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
-
-RELEVANT PROCESS OPTIONS
-
-#### Make the features work together.
-
-Multi-Station Cold Heading ↗ Hot Heading & Forging ↗ Secondary & Precision Operations ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
-
-#### Related product designs
-
-Custom Square Head Bolts ↗ Custom Carriage Bolts ↗ Custom Flange Screws ↗
-
-##### Application discussions
-
-Molds, Tooling & Test Fixtures ↗ General Machinery & Equipment ↗
-
-#### Useful technical reading
-
-T-slot bolt fit: what to measure before ordering ↗ How to specify a tamper-resistant screw drive ↗ Eye bolts for linkages and lifting: different specification needs ↗
 
 #### Review entry, rotation and bearing as separate states
 
@@ -3671,6 +3699,24 @@ The drawing review should resolve head width & thickness; neck & orientation; th
 Provide slot cross-section and insertion method; do not select from head appearance alone. Identify the drawing revision, prototype quantity and expected repeat demand. Where the first part is based on an existing sample, separately confirm material and hidden features rather than inferring them from appearance.
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
+
+#### Where this design fits
+
+Aluminum profile systems, sliding fixtures and machine-table clamping.
+
+##### What to include in the RFQ
+
+Provide slot cross-section and insertion method; do not select from head appearance alone.
+
+Open the complete RFQ checklist ↗
+
+#### Material and acceptance
+
+Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
+
+Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
+
+Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
 
 #### Specification reference values
 
@@ -3720,9 +3766,27 @@ Component supply-chain projects for vehicle applications
 
 Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
+RELEVANT PROCESS OPTIONS
+
+#### Make the features work together.
+
+Multi-Station Cold Heading ↗ Hot Heading & Forging ↗ Secondary & Precision Operations ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
+
+#### Related product designs
+
+Custom Square Head Bolts ↗ Custom Carriage Bolts ↗ Custom Flange Screws ↗
+
+##### Application discussions
+
+Molds, Tooling & Test Fixtures ↗ General Machinery & Equipment ↗
+
+#### Useful technical reading
+
+T-slot bolt fit: what to measure before ordering ↗ How to specify a tamper-resistant screw drive ↗ Eye bolts for linkages and lifting: different specification needs ↗
+
 ### Custom Eye & Articulating Bolts to Drawing
 Source: https://zufek.net/products/eye-bolts/
-Last modified: 2026-11-30T15:58:33.839Z
+Last modified: 2026-12-22T11:42:55.067Z
 
 SPECIAL HEADS & FUNCTIONAL BOLTS
 
@@ -3750,42 +3814,6 @@ Review alignment, radii and load path.
 
 State articulation, adjustment range and clearances.
 
-#### Where this design fits
-
-Linkages, tensioning mechanisms and custom fixture joints.
-
-##### What to include in the RFQ
-
-State force direction and intended use. Any lifting application needs an approved load-rated design and agreed verification, not simply an eye-shaped head.
-
-Open the complete RFQ checklist ↗
-
-#### Material and acceptance
-
-Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
-
-Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
-
-Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
-
-RELEVANT PROCESS OPTIONS
-
-#### Make the features work together.
-
-Hot Heading & Forging ↗ Swiss-Type & CNC Turning ↗ CCD Vision & Dimensional Inspection ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
-
-#### Related product designs
-
-Custom Lifting Eye Bolt Designs ↗ Custom Double-Ended Studs ↗ Cross-Drilled & Head-Hole Screws ↗
-
-##### Application discussions
-
-General Machinery & Equipment ↗
-
-#### Useful technical reading
-
-Eye bolts for linkages and lifting: different specification needs ↗ Eccentric screw drawings: making the offset unambiguous ↗ Double-ended studs: preventing mixed-thread assembly errors ↗
-
 #### Drawing and sample checks
 
 Show the pin contact and articulation envelope
@@ -3809,6 +3837,24 @@ The drawing review should resolve eye or fork geometry; shank transition; assemb
 State force direction and intended use. Any lifting application needs an approved load-rated design and agreed verification, not simply an eye-shaped head. Identify the drawing revision, prototype quantity and expected repeat demand. Where the first part is based on an existing sample, separately confirm material and hidden features rather than inferring them from appearance.
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
+
+#### Where this design fits
+
+Linkages, tensioning mechanisms and custom fixture joints.
+
+##### What to include in the RFQ
+
+State force direction and intended use. Any lifting application needs an approved load-rated design and agreed verification, not simply an eye-shaped head.
+
+Open the complete RFQ checklist ↗
+
+#### Material and acceptance
+
+Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
+
+Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
+
+Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
 
 #### Specification reference values
 
@@ -3858,9 +3904,27 @@ Component supply-chain projects for vehicle applications
 
 Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
+RELEVANT PROCESS OPTIONS
+
+#### Make the features work together.
+
+Hot Heading & Forging ↗ Swiss-Type & CNC Turning ↗ CCD Vision & Dimensional Inspection ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
+
+#### Related product designs
+
+Custom Lifting Eye Bolt Designs ↗ Custom Double-Ended Studs ↗ Cross-Drilled & Head-Hole Screws ↗
+
+##### Application discussions
+
+General Machinery & Equipment ↗
+
+#### Useful technical reading
+
+Eye bolts for linkages and lifting: different specification needs ↗ Eccentric screw drawings: making the offset unambiguous ↗ Double-ended studs: preventing mixed-thread assembly errors ↗
+
 ### Custom Lifting Eye Bolt Designs to Drawing
 Source: https://zufek.net/products/lifting-eye-bolts/
-Last modified: 2026-11-30T15:58:33.839Z
+Last modified: 2026-12-22T11:42:55.067Z
 
 SPECIAL HEADS & FUNCTIONAL BOLTS
 
@@ -3888,40 +3952,6 @@ Include angular loading, installation and the mating component.
 
 Specify applicable design requirements, proof testing and traceable documentation.
 
-#### Where this design fits
-
-Engineered mold and equipment handling assemblies, subject to approved lifting specifications.
-
-##### What to include in the RFQ
-
-Supply the approved load case and applicable standard. Custom geometry is not a certified working-load rating; use only after qualified design and verification.
-
-Open the complete RFQ checklist ↗
-
-#### Material and acceptance
-
-Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
-
-Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
-
-Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
-
-RELEVANT PROCESS OPTIONS
-
-#### Make the features work together.
-
-Hot Heading & Forging ↗ Material-Specific Heat Treatment ↗ CCD Vision & Dimensional Inspection ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
-
-#### Related product designs
-
-Custom Eye & Articulating Bolts ↗ Custom Double-Ended Studs ↗ Custom Square Head Bolts ↗
-
-##### Application discussions
-
-#### Useful technical reading
-
-High-strength screw coatings and hydrogen-risk review ↗ 304, 316 and 17-4PH: different heat-treatment questions ↗ Eye bolts for linkages and lifting: different specification needs ↗
-
 #### Drawing and sample checks
 
 Identify the approved lifting configuration and load direction
@@ -3945,6 +3975,24 @@ The drawing review should resolve ring & shank; load direction; verification sco
 Supply the approved load case and applicable standard. Custom geometry is not a certified working-load rating; use only after qualified design and verification. Identify the drawing revision, prototype quantity and expected repeat demand. Where the first part is based on an existing sample, separately confirm material and hidden features rather than inferring them from appearance.
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
+
+#### Where this design fits
+
+Engineered mold and equipment handling assemblies, subject to approved lifting specifications.
+
+##### What to include in the RFQ
+
+Supply the approved load case and applicable standard. Custom geometry is not a certified working-load rating; use only after qualified design and verification.
+
+Open the complete RFQ checklist ↗
+
+#### Material and acceptance
+
+Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
+
+Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
+
+Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
 
 #### Specification reference values
 
@@ -3996,9 +4044,25 @@ Component supply-chain projects for vehicle applications
 
 Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
+RELEVANT PROCESS OPTIONS
+
+#### Make the features work together.
+
+Hot Heading & Forging ↗ Material-Specific Heat Treatment ↗ CCD Vision & Dimensional Inspection ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
+
+#### Related product designs
+
+Custom Eye & Articulating Bolts ↗ Custom Double-Ended Studs ↗ Custom Square Head Bolts ↗
+
+##### Application discussions
+
+#### Useful technical reading
+
+High-strength screw coatings and hydrogen-risk review ↗ 304, 316 and 17-4PH: different heat-treatment questions ↗ Eye bolts for linkages and lifting: different specification needs ↗
+
 ### Custom U-Bolts to Drawing
 Source: https://zufek.net/products/u-bolts/
-Last modified: 2026-11-30T15:58:33.839Z
+Last modified: 2026-12-22T11:42:55.067Z
 
 SPECIAL HEADS & FUNCTIONAL BOLTS
 
@@ -4026,40 +4090,6 @@ Leg length, spacing, parallelism and threaded length.
 
 Define saddles, washers, nuts and contact surfaces where applicable.
 
-#### Where this design fits
-
-Pipe supports, brackets and equipment frames.
-
-##### What to include in the RFQ
-
-Provide the clamped cross-section and load requirements. Material, bend process and coating must be reviewed together.
-
-Open the complete RFQ checklist ↗
-
-#### Material and acceptance
-
-Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
-
-Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
-
-Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
-
-RELEVANT PROCESS OPTIONS
-
-#### Make the features work together.
-
-Secondary & Precision Operations ↗ Thread Rolling, Cutting & Tapping ↗ Coatings & Surface Treatments ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
-
-#### Related product designs
-
-Custom Square Head Bolts ↗ Custom Double-Ended Studs ↗ Custom Flange Screws ↗
-
-##### Application discussions
-
-#### Useful technical reading
-
-How to dimension a custom U-bolt ↗ Shoulder fits, thread classes and when grinding matters ↗ Knurled thumb screws: specifying grip and adjustment ↗
-
 #### Drawing and sample checks
 
 Dimension leg spacing, bend and saddle together
@@ -4083,6 +4113,24 @@ The drawing review should resolve bend profile; leg geometry; mating hardware. K
 Provide the clamped cross-section and load requirements. Material, bend process and coating must be reviewed together. Identify the drawing revision, prototype quantity and expected repeat demand. Where the first part is based on an existing sample, separately confirm material and hidden features rather than inferring them from appearance.
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
+
+#### Where this design fits
+
+Pipe supports, brackets and equipment frames.
+
+##### What to include in the RFQ
+
+Provide the clamped cross-section and load requirements. Material, bend process and coating must be reviewed together.
+
+Open the complete RFQ checklist ↗
+
+#### Material and acceptance
+
+Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
+
+Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
+
+Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
 
 #### Specification reference values
 
@@ -4132,9 +4180,25 @@ Component supply-chain projects for vehicle applications
 
 Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
+RELEVANT PROCESS OPTIONS
+
+#### Make the features work together.
+
+Secondary & Precision Operations ↗ Thread Rolling, Cutting & Tapping ↗ Coatings & Surface Treatments ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
+
+#### Related product designs
+
+Custom Square Head Bolts ↗ Custom Double-Ended Studs ↗ Custom Flange Screws ↗
+
+##### Application discussions
+
+#### Useful technical reading
+
+How to dimension a custom U-bolt ↗ Shoulder fits, thread classes and when grinding matters ↗ Knurled thumb screws: specifying grip and adjustment ↗
+
 ### Custom Square Head Bolts to Drawing
 Source: https://zufek.net/products/square-head-bolts/
-Last modified: 2026-11-30T15:58:33.839Z
+Last modified: 2026-12-22T11:42:55.067Z
 
 SPECIAL HEADS & FUNCTIONAL BOLTS
 
@@ -4162,42 +4226,6 @@ Define pocket dimensions and clearance if the head is retained.
 
 Review full/partial thread, steps and thread length.
 
-#### Where this design fits
-
-Heavy frames, brackets and captured-head fixture assemblies.
-
-##### What to include in the RFQ
-
-Show the wrench access or retaining pocket and required mechanical properties.
-
-Open the complete RFQ checklist ↗
-
-#### Material and acceptance
-
-Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
-
-Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
-
-Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
-
-RELEVANT PROCESS OPTIONS
-
-#### Make the features work together.
-
-Multi-Station Cold Heading ↗ Hot Heading & Forging ↗ Secondary & Precision Operations ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
-
-#### Related product designs
-
-Custom T-Slot Bolts ↗ Custom Carriage Bolts ↗ Custom Double-Ended Studs ↗
-
-##### Application discussions
-
-General Machinery & Equipment ↗
-
-#### Useful technical reading
-
-How to specify a tamper-resistant screw drive ↗ T-slot bolt fit: what to measure before ordering ↗ Eye bolts for linkages and lifting: different specification needs ↗
-
 #### Drawing and sample checks
 
 Dimension head width, corner clearance and pocket depth
@@ -4221,6 +4249,24 @@ The drawing review should resolve head size; captured fit; shank configuration. 
 Show the wrench access or retaining pocket and required mechanical properties. Identify the drawing revision, prototype quantity and expected repeat demand. Where the first part is based on an existing sample, separately confirm material and hidden features rather than inferring them from appearance.
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
+
+#### Where this design fits
+
+Heavy frames, brackets and captured-head fixture assemblies.
+
+##### What to include in the RFQ
+
+Show the wrench access or retaining pocket and required mechanical properties.
+
+Open the complete RFQ checklist ↗
+
+#### Material and acceptance
+
+Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
+
+Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
+
+Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
 
 #### Specification reference values
 
@@ -4270,9 +4316,27 @@ Component supply-chain projects for vehicle applications
 
 Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
+RELEVANT PROCESS OPTIONS
+
+#### Make the features work together.
+
+Multi-Station Cold Heading ↗ Hot Heading & Forging ↗ Secondary & Precision Operations ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
+
+#### Related product designs
+
+Custom T-Slot Bolts ↗ Custom Carriage Bolts ↗ Custom Double-Ended Studs ↗
+
+##### Application discussions
+
+General Machinery & Equipment ↗
+
+#### Useful technical reading
+
+How to specify a tamper-resistant screw drive ↗ T-slot bolt fit: what to measure before ordering ↗ Eye bolts for linkages and lifting: different specification needs ↗
+
 ### Custom Carriage Bolts to Drawing
 Source: https://zufek.net/products/carriage-bolts/
-Last modified: 2026-11-30T15:58:33.839Z
+Last modified: 2026-12-22T11:42:55.067Z
 
 SPECIAL HEADS & FUNCTIONAL BOLTS
 
@@ -4300,40 +4364,6 @@ Control diameter, height and under-head bearing surface.
 
 Specify length, usable thread and material condition.
 
-#### Where this design fits
-
-Brackets, panels and assemblies with a captured square-neck connection.
-
-##### What to include in the RFQ
-
-Provide the mating-hole geometry and bearing material; neck engagement is part of the anti-rotation design.
-
-Open the complete RFQ checklist ↗
-
-#### Material and acceptance
-
-Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
-
-Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
-
-Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
-
-RELEVANT PROCESS OPTIONS
-
-#### Make the features work together.
-
-Multi-Station Cold Heading ↗ Thread Rolling, Cutting & Tapping ↗ Coatings & Surface Treatments ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
-
-#### Related product designs
-
-Custom Flange Screws ↗ Custom Square Head Bolts ↗ Custom T-Slot Bolts ↗
-
-##### Application discussions
-
-#### Useful technical reading
-
-Custom carriage bolts: specifying the square neck ↗ Designing the bearing face of a custom flange screw ↗ How to dimension a custom U-bolt ↗
-
 #### Drawing and sample checks
 
 Specify square neck width, height and corner clearance
@@ -4357,6 +4387,24 @@ The drawing review should resolve square neck; head form; shank & thread. Keep m
 Provide the mating-hole geometry and bearing material; neck engagement is part of the anti-rotation design. Identify the drawing revision, prototype quantity and expected repeat demand. Where the first part is based on an existing sample, separately confirm material and hidden features rather than inferring them from appearance.
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
+
+#### Where this design fits
+
+Brackets, panels and assemblies with a captured square-neck connection.
+
+##### What to include in the RFQ
+
+Provide the mating-hole geometry and bearing material; neck engagement is part of the anti-rotation design.
+
+Open the complete RFQ checklist ↗
+
+#### Material and acceptance
+
+Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
+
+Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
+
+Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
 
 #### Specification reference values
 
@@ -4406,9 +4454,25 @@ Component supply-chain projects for vehicle applications
 
 Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
+RELEVANT PROCESS OPTIONS
+
+#### Make the features work together.
+
+Multi-Station Cold Heading ↗ Thread Rolling, Cutting & Tapping ↗ Coatings & Surface Treatments ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
+
+#### Related product designs
+
+Custom Flange Screws ↗ Custom Square Head Bolts ↗ Custom T-Slot Bolts ↗
+
+##### Application discussions
+
+#### Useful technical reading
+
+Custom carriage bolts: specifying the square neck ↗ Designing the bearing face of a custom flange screw ↗ How to dimension a custom U-bolt ↗
+
 ### Eccentric & Angled Head Screws to Drawing
 Source: https://zufek.net/products/eccentric-screws/
-Last modified: 2026-11-30T15:58:33.839Z
+Last modified: 2026-12-22T11:42:55.067Z
 
 SPECIAL HEADS & FUNCTIONAL BOLTS
 
@@ -4435,42 +4499,6 @@ State angular relationships and any indexing requirement.
 ##### Adjustment range
 
 Review travel, stops and the mating contact surface.
-
-#### Where this design fits
-
-Gap adjustment, alignment fixtures and camera or module positioning mechanisms.
-
-##### What to include in the RFQ
-
-Provide an assembly view, datum scheme and required adjustment range.
-
-Open the complete RFQ checklist ↗
-
-#### Material and acceptance
-
-Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
-
-Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
-
-Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
-
-RELEVANT PROCESS OPTIONS
-
-#### Make the features work together.
-
-Swiss-Type & CNC Turning ↗ Secondary & Precision Operations ↗ CCD Vision & Dimensional Inspection ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
-
-#### Related product designs
-
-Fine & Extra-Fine Pitch Screws ↗ Knurled Thumb & Adjustment Screws ↗ Screws with Integral Locating Pins ↗
-
-##### Application discussions
-
-Electronics & Optical Equipment ↗
-
-#### Useful technical reading
-
-Eccentric screw drawings: making the offset unambiguous ↗ Tapered screws: defining the mating seat ↗ Integral locating pins: coordinating pin and screw datums ↗
 
 #### Define the datum axis, eccentric centre and angular reference
 
@@ -4503,6 +4531,24 @@ The drawing review should resolve offset & datum; head orientation; adjustment r
 Provide an assembly view, datum scheme and required adjustment range. Identify the drawing revision, prototype quantity and expected repeat demand. Where the first part is based on an existing sample, separately confirm material and hidden features rather than inferring them from appearance.
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
+
+#### Where this design fits
+
+Gap adjustment, alignment fixtures and camera or module positioning mechanisms.
+
+##### What to include in the RFQ
+
+Provide an assembly view, datum scheme and required adjustment range.
+
+Open the complete RFQ checklist ↗
+
+#### Material and acceptance
+
+Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
+
+Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
+
+Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
 
 #### Specification reference values
 
@@ -4546,9 +4592,27 @@ Component supply-chain projects for vehicle applications
 
 Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
+RELEVANT PROCESS OPTIONS
+
+#### Make the features work together.
+
+Swiss-Type & CNC Turning ↗ Secondary & Precision Operations ↗ CCD Vision & Dimensional Inspection ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
+
+#### Related product designs
+
+Fine & Extra-Fine Pitch Screws ↗ Knurled Thumb & Adjustment Screws ↗ Screws with Integral Locating Pins ↗
+
+##### Application discussions
+
+Electronics & Optical Equipment ↗
+
+#### Useful technical reading
+
+Eccentric screw drawings: making the offset unambiguous ↗ Tapered screws: defining the mating seat ↗ Integral locating pins: coordinating pin and screw datums ↗
+
 ### Custom Double-Ended Studs to Drawing
 Source: https://zufek.net/products/double-ended-studs/
-Last modified: 2026-11-30T15:58:33.839Z
+Last modified: 2026-12-22T11:42:55.067Z
 
 SPECIAL HEADS & FUNCTIONAL BOLTS
 
@@ -4575,42 +4639,6 @@ Specify plain length, wrench flats and locating steps.
 ##### Assembly orientation
 
 Identify end markings if the two ends are difficult to distinguish.
-
-#### Where this design fits
-
-Equipment mounting, spacing and mixed-thread connections.
-
-##### What to include in the RFQ
-
-State both mating threads, shoulder seating and assembly sequence.
-
-Open the complete RFQ checklist ↗
-
-#### Material and acceptance
-
-Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
-
-Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
-
-Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
-
-RELEVANT PROCESS OPTIONS
-
-#### Make the features work together.
-
-Swiss-Type & CNC Turning ↗ Thread Rolling, Cutting & Tapping ↗ Material-Specific Heat Treatment ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
-
-#### Related product designs
-
-Double-Ended Shoulder Screws ↗ Reduced & Variable Shank Screws ↗ Multi-Step & Multi-Shoulder Screws ↗
-
-##### Application discussions
-
-Automotive Components ↗ Energy, Charging & Storage Equipment ↗ General Machinery & Equipment ↗
-
-#### Useful technical reading
-
-Double-ended studs: preventing mixed-thread assembly errors ↗ Cone, flat, dog or cup: choosing a set-screw tip ↗ Knurled thumb screws: specifying grip and adjustment ↗
 
 #### Keep end A, the centre section and end B identifiable
 
@@ -4643,6 +4671,24 @@ The drawing review should resolve mixed thread ends; center shank; assembly orie
 State both mating threads, shoulder seating and assembly sequence. Identify the drawing revision, prototype quantity and expected repeat demand. Where the first part is based on an existing sample, separately confirm material and hidden features rather than inferring them from appearance.
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
+
+#### Where this design fits
+
+Equipment mounting, spacing and mixed-thread connections.
+
+##### What to include in the RFQ
+
+State both mating threads, shoulder seating and assembly sequence.
+
+Open the complete RFQ checklist ↗
+
+#### Material and acceptance
+
+Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
+
+Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
+
+Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
 
 #### Specification reference values
 
@@ -4692,6 +4738,24 @@ Component supply-chain projects for vehicle applications
 
 Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
+RELEVANT PROCESS OPTIONS
+
+#### Make the features work together.
+
+Swiss-Type & CNC Turning ↗ Thread Rolling, Cutting & Tapping ↗ Material-Specific Heat Treatment ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
+
+#### Related product designs
+
+Double-Ended Shoulder Screws ↗ Reduced & Variable Shank Screws ↗ Multi-Step & Multi-Shoulder Screws ↗
+
+##### Application discussions
+
+Automotive Components ↗ Energy, Charging & Storage Equipment ↗ General Machinery & Equipment ↗
+
+#### Useful technical reading
+
+Double-ended studs: preventing mixed-thread assembly errors ↗ Cone, flat, dog or cup: choosing a set-screw tip ↗ Knurled thumb screws: specifying grip and adjustment ↗
+
 CONNECTED SPECIFICATION TOPICS
 
 #### Connect the part to its requirements.
@@ -4712,7 +4776,7 @@ Copper strength varies substantially with alloy, product form and temper. The fo
 
 ### Fine & Extra-Fine Pitch Screws to Drawing
 Source: https://zufek.net/products/fine-thread-screws/
-Last modified: 2026-11-30T15:58:33.839Z
+Last modified: 2026-12-22T11:42:55.067Z
 
 SPECIAL THREADS & SHANKS
 
@@ -4740,42 +4804,6 @@ Specify tolerance class, mating thread and usable engagement.
 
 Define travel per turn, backlash requirements and any lock.
 
-#### Where this design fits
-
-Optical adjustment, positioning mechanisms and compact precision assemblies.
-
-##### What to include in the RFQ
-
-Fine pitch alone does not guarantee resistance to loosening. Specify locking and vibration requirements separately.
-
-Open the complete RFQ checklist ↗
-
-#### Material and acceptance
-
-Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
-
-Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
-
-Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
-
-RELEVANT PROCESS OPTIONS
-
-#### Make the features work together.
-
-Thread Rolling, Cutting & Tapping ↗ Swiss-Type & CNC Turning ↗ CCD Vision & Dimensional Inspection ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
-
-#### Related product designs
-
-Knurled Thumb & Adjustment Screws ↗ Custom Set Screws & Grub Screws ↗ Special & Compound Thread Profiles ↗
-
-##### Application discussions
-
-Electronics & Optical Equipment ↗
-
-#### Useful technical reading
-
-Thread gauges and custom screw acceptance ↗ Double-ended studs: preventing mixed-thread assembly errors ↗ Shoulder fits, thread classes and when grinding matters ↗
-
 #### Drawing and sample checks
 
 Define pitch, thread class and full-form length
@@ -4799,6 +4827,24 @@ The drawing review should resolve pitch examples; fit & engagement; adjustment a
 Fine pitch alone does not guarantee resistance to loosening. Specify locking and vibration requirements separately. Identify the drawing revision, prototype quantity and expected repeat demand. Where the first part is based on an existing sample, separately confirm material and hidden features rather than inferring them from appearance.
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
+
+#### Where this design fits
+
+Optical adjustment, positioning mechanisms and compact precision assemblies.
+
+##### What to include in the RFQ
+
+Fine pitch alone does not guarantee resistance to loosening. Specify locking and vibration requirements separately.
+
+Open the complete RFQ checklist ↗
+
+#### Material and acceptance
+
+Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
+
+Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
+
+Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
 
 #### Specification reference values
 
@@ -4850,6 +4896,24 @@ Component supply-chain projects for vehicle applications
 
 Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
+RELEVANT PROCESS OPTIONS
+
+#### Make the features work together.
+
+Thread Rolling, Cutting & Tapping ↗ Swiss-Type & CNC Turning ↗ CCD Vision & Dimensional Inspection ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
+
+#### Related product designs
+
+Knurled Thumb & Adjustment Screws ↗ Custom Set Screws & Grub Screws ↗ Special & Compound Thread Profiles ↗
+
+##### Application discussions
+
+Electronics & Optical Equipment ↗
+
+#### Useful technical reading
+
+Thread gauges and custom screw acceptance ↗ Double-ended studs: preventing mixed-thread assembly errors ↗ Shoulder fits, thread classes and when grinding matters ↗
+
 CONNECTED SPECIFICATION TOPICS
 
 #### Connect the part to its requirements.
@@ -4870,7 +4934,7 @@ Commercially pure Grade 2 and Ti-6Al-4V are different materials. Grade, product 
 
 ### Special & Compound Thread Profiles to Drawing
 Source: https://zufek.net/products/special-thread-profiles/
-Last modified: 2026-11-30T15:58:33.839Z
+Last modified: 2026-12-22T11:42:55.067Z
 
 SPECIAL THREADS & SHANKS
 
@@ -4898,42 +4962,6 @@ State direction of loading, travel and lubrication conditions.
 
 Identify each profile and its transition on the drawing.
 
-#### Where this design fits
-
-Custom drives, adjustment systems and application-specific clamping.
-
-##### What to include in the RFQ
-
-Self-locking depends on geometry, friction and operating conditions. Do not assume every trapezoidal or buttress thread is self-locking.
-
-Open the complete RFQ checklist ↗
-
-#### Material and acceptance
-
-Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
-
-Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
-
-Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
-
-RELEVANT PROCESS OPTIONS
-
-#### Make the features work together.
-
-Thread Rolling, Cutting & Tapping ↗ Swiss-Type & CNC Turning ↗ CCD Vision & Dimensional Inspection ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
-
-#### Related product designs
-
-Fine & Extra-Fine Pitch Screws ↗ Custom Double-Ended Studs ↗ Tapered Shank & Cone Screws ↗
-
-##### Application discussions
-
-Fluid Control & Pneumatic Equipment ↗
-
-#### Useful technical reading
-
-Rolled or cut threads: questions to resolve in the RFQ ↗ Double-ended studs: preventing mixed-thread assembly errors ↗ Shoulder fits, thread classes and when grinding matters ↗
-
 #### Drawing and sample checks
 
 Provide the mating profile and measurement basis
@@ -4957,6 +4985,24 @@ The drawing review should resolve profile definition; motion & load; multiple th
 Self-locking depends on geometry, friction and operating conditions. Do not assume every trapezoidal or buttress thread is self-locking. Identify the drawing revision, prototype quantity and expected repeat demand. Where the first part is based on an existing sample, separately confirm material and hidden features rather than inferring them from appearance.
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
+
+#### Where this design fits
+
+Custom drives, adjustment systems and application-specific clamping.
+
+##### What to include in the RFQ
+
+Self-locking depends on geometry, friction and operating conditions. Do not assume every trapezoidal or buttress thread is self-locking.
+
+Open the complete RFQ checklist ↗
+
+#### Material and acceptance
+
+Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
+
+Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
+
+Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
 
 #### Specification reference values
 
@@ -4998,6 +5044,24 @@ Component supply-chain projects for vehicle applications
 
 Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
+RELEVANT PROCESS OPTIONS
+
+#### Make the features work together.
+
+Thread Rolling, Cutting & Tapping ↗ Swiss-Type & CNC Turning ↗ CCD Vision & Dimensional Inspection ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
+
+#### Related product designs
+
+Fine & Extra-Fine Pitch Screws ↗ Custom Double-Ended Studs ↗ Tapered Shank & Cone Screws ↗
+
+##### Application discussions
+
+Fluid Control & Pneumatic Equipment ↗
+
+#### Useful technical reading
+
+Rolled or cut threads: questions to resolve in the RFQ ↗ Double-ended studs: preventing mixed-thread assembly errors ↗ Shoulder fits, thread classes and when grinding matters ↗
+
 CONNECTED SPECIFICATION TOPICS
 
 #### Connect the part to its requirements.
@@ -5012,7 +5076,7 @@ Strength changes with composition and temper. The example below is published typ
 
 ### Modified-Tip Self-Tapping Screws to Drawing
 Source: https://zufek.net/products/modified-tip-self-tapping-screws/
-Last modified: 2026-11-30T15:58:33.839Z
+Last modified: 2026-12-22T11:42:55.067Z
 
 SPECIAL THREADS & SHANKS
 
@@ -5040,40 +5104,6 @@ Include thickness, hardness and pilot-hole details.
 
 Agree drive, insertion torque and breakthrough limits.
 
-#### Where this design fits
-
-Thin-sheet and application-specific thread-forming or thread-cutting assemblies.
-
-##### What to include in the RFQ
-
-Cutting tips can generate chips. Debris and breakthrough control must be demonstrated in the actual assembly.
-
-Open the complete RFQ checklist ↗
-
-#### Material and acceptance
-
-Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
-
-Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
-
-Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
-
-RELEVANT PROCESS OPTIONS
-
-#### Make the features work together.
-
-Multi-Station Cold Heading ↗ Secondary & Precision Operations ↗ Material-Specific Heat Treatment ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
-
-#### Related product designs
-
-Special & Compound Thread Profiles ↗ Custom Flange Screws ↗ Security & Tamper-Resistant Screws ↗
-
-##### Application discussions
-
-#### Useful technical reading
-
-How to specify a tamper-resistant screw drive ↗ T-slot bolt fit: what to measure before ordering ↗ Custom clinch studs: specify the panel as well as the fastener ↗
-
 #### Drawing and sample checks
 
 Specify pilot hole, mating material and tip clearance
@@ -5097,6 +5127,24 @@ The drawing review should resolve tip & relief; mating material; installation re
 Cutting tips can generate chips. Debris and breakthrough control must be demonstrated in the actual assembly. Identify the drawing revision, prototype quantity and expected repeat demand. Where the first part is based on an existing sample, separately confirm material and hidden features rather than inferring them from appearance.
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
+
+#### Where this design fits
+
+Thin-sheet and application-specific thread-forming or thread-cutting assemblies.
+
+##### What to include in the RFQ
+
+Cutting tips can generate chips. Debris and breakthrough control must be demonstrated in the actual assembly.
+
+Open the complete RFQ checklist ↗
+
+#### Material and acceptance
+
+Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
+
+Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
+
+Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
 
 #### Specification reference values
 
@@ -5148,6 +5196,22 @@ Component supply-chain projects for vehicle applications
 
 Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
+RELEVANT PROCESS OPTIONS
+
+#### Make the features work together.
+
+Multi-Station Cold Heading ↗ Secondary & Precision Operations ↗ Material-Specific Heat Treatment ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
+
+#### Related product designs
+
+Special & Compound Thread Profiles ↗ Custom Flange Screws ↗ Security & Tamper-Resistant Screws ↗
+
+##### Application discussions
+
+#### Useful technical reading
+
+How to specify a tamper-resistant screw drive ↗ T-slot bolt fit: what to measure before ordering ↗ Custom clinch studs: specify the panel as well as the fastener ↗
+
 CONNECTED SPECIFICATION TOPICS
 
 #### Connect the part to its requirements.
@@ -5162,7 +5226,7 @@ MATERIAL & FINAL CONDITION
 
 ### Reduced & Variable Shank Screws to Drawing
 Source: https://zufek.net/products/reduced-shank-screws/
-Last modified: 2026-11-30T15:58:33.839Z
+Last modified: 2026-12-22T11:42:55.067Z
 
 SPECIAL THREADS & SHANKS
 
@@ -5190,40 +5254,6 @@ Explain whether the feature provides clearance, compliance or another assembly f
 
 Review stress concentration and required testing for the actual load.
 
-#### Where this design fits
-
-Custom flexible joints, clearance-controlled assemblies and engineered threaded connections.
-
-##### What to include in the RFQ
-
-A reduced shank does not automatically prevent cracking. Supply load and fatigue requirements for design review.
-
-Open the complete RFQ checklist ↗
-
-#### Material and acceptance
-
-Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
-
-Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
-
-Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
-
-RELEVANT PROCESS OPTIONS
-
-#### Make the features work together.
-
-Swiss-Type & CNC Turning ↗ Cold Heading + Secondary Machining ↗ CCD Vision & Dimensional Inspection ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
-
-#### Related product designs
-
-Shoulder & Step Screws ↗ Custom Double-Ended Studs ↗ Multi-Step & Multi-Shoulder Screws ↗
-
-##### Application discussions
-
-#### Useful technical reading
-
-Reduced-shank screws: why transitions need attention ↗ Multi-step screws: controlling the axial dimension chain ↗ From prototype to production: keeping the screw specification aligned ↗
-
 #### Drawing and sample checks
 
 Dimension the minimum neck diameter and transition radii
@@ -5247,6 +5277,24 @@ The drawing review should resolve section change; functional intent; mechanical 
 A reduced shank does not automatically prevent cracking. Supply load and fatigue requirements for design review. Identify the drawing revision, prototype quantity and expected repeat demand. Where the first part is based on an existing sample, separately confirm material and hidden features rather than inferring them from appearance.
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
+
+#### Where this design fits
+
+Custom flexible joints, clearance-controlled assemblies and engineered threaded connections.
+
+##### What to include in the RFQ
+
+A reduced shank does not automatically prevent cracking. Supply load and fatigue requirements for design review.
+
+Open the complete RFQ checklist ↗
+
+#### Material and acceptance
+
+Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
+
+Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
+
+Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
 
 #### Specification reference values
 
@@ -5288,9 +5336,25 @@ Component supply-chain projects for vehicle applications
 
 Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
+RELEVANT PROCESS OPTIONS
+
+#### Make the features work together.
+
+Swiss-Type & CNC Turning ↗ Cold Heading + Secondary Machining ↗ CCD Vision & Dimensional Inspection ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
+
+#### Related product designs
+
+Shoulder & Step Screws ↗ Custom Double-Ended Studs ↗ Multi-Step & Multi-Shoulder Screws ↗
+
+##### Application discussions
+
+#### Useful technical reading
+
+Reduced-shank screws: why transitions need attention ↗ Multi-step screws: controlling the axial dimension chain ↗ From prototype to production: keeping the screw specification aligned ↗
+
 ### Tapered Shank & Cone Screws to Drawing
 Source: https://zufek.net/products/tapered-screws/
-Last modified: 2026-11-30T15:58:33.839Z
+Last modified: 2026-12-22T11:42:55.067Z
 
 SPECIAL THREADS & SHANKS
 
@@ -5318,42 +5382,6 @@ Include the corresponding seat or bore and contact requirements.
 
 Identify datum, runout and thread engagement relative to the taper.
 
-#### Where this design fits
-
-Centering, locating and engineered contact or sealing interfaces.
-
-##### What to include in the RFQ
-
-Sealing performance requires a matched design and verification; a taper alone does not establish leak tightness.
-
-Open the complete RFQ checklist ↗
-
-#### Material and acceptance
-
-Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
-
-Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
-
-Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
-
-RELEVANT PROCESS OPTIONS
-
-#### Make the features work together.
-
-Swiss-Type & CNC Turning ↗ Secondary & Precision Operations ↗ CCD Vision & Dimensional Inspection ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
-
-#### Related product designs
-
-Hollow & Through-Hole Screws ↗ Custom Set Screws & Grub Screws ↗ Special & Compound Thread Profiles ↗
-
-##### Application discussions
-
-Fluid Control & Pneumatic Equipment ↗
-
-#### Useful technical reading
-
-Tapered screws: defining the mating seat ↗ Eccentric screw drawings: making the offset unambiguous ↗ Integral locating pins: coordinating pin and screw datums ↗
-
 #### Drawing and sample checks
 
 Dimension the taper and reference diameter at a defined plane
@@ -5377,6 +5405,24 @@ The drawing review should resolve taper definition; mating surface; thread relat
 Sealing performance requires a matched design and verification; a taper alone does not establish leak tightness. Identify the drawing revision, prototype quantity and expected repeat demand. Where the first part is based on an existing sample, separately confirm material and hidden features rather than inferring them from appearance.
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
+
+#### Where this design fits
+
+Centering, locating and engineered contact or sealing interfaces.
+
+##### What to include in the RFQ
+
+Sealing performance requires a matched design and verification; a taper alone does not establish leak tightness.
+
+Open the complete RFQ checklist ↗
+
+#### Material and acceptance
+
+Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
+
+Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
+
+Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
 
 #### Specification reference values
 
@@ -5416,9 +5462,27 @@ Component supply-chain projects for vehicle applications
 
 Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
+RELEVANT PROCESS OPTIONS
+
+#### Make the features work together.
+
+Swiss-Type & CNC Turning ↗ Secondary & Precision Operations ↗ CCD Vision & Dimensional Inspection ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
+
+#### Related product designs
+
+Hollow & Through-Hole Screws ↗ Custom Set Screws & Grub Screws ↗ Special & Compound Thread Profiles ↗
+
+##### Application discussions
+
+Fluid Control & Pneumatic Equipment ↗
+
+#### Useful technical reading
+
+Tapered screws: defining the mating seat ↗ Eccentric screw drawings: making the offset unambiguous ↗ Integral locating pins: coordinating pin and screw datums ↗
+
 ### Screws with Integral Locating Pins to Drawing
 Source: https://zufek.net/products/locating-pin-screws/
-Last modified: 2026-11-30T15:58:33.839Z
+Last modified: 2026-12-22T11:42:55.067Z
 
 COMPOUND STRUCTURES
 
@@ -5446,42 +5510,6 @@ State diameter, projection, end form and mating-hole fit.
 
 Mark position and orientation controls that affect assembly.
 
-#### Where this design fits
-
-Locating fixtures and assemblies combining alignment with retention.
-
-##### What to include in the RFQ
-
-Provide the mating hole and assembly direction. Confirm which feature locates and which provides the clamp.
-
-Open the complete RFQ checklist ↗
-
-#### Material and acceptance
-
-Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
-
-Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
-
-Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
-
-RELEVANT PROCESS OPTIONS
-
-#### Make the features work together.
-
-Swiss-Type & CNC Turning ↗ Secondary & Precision Operations ↗ CCD Vision & Dimensional Inspection ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
-
-#### Related product designs
-
-Multi-Step & Multi-Shoulder Screws ↗ Shoulder & Step Screws ↗ Cross-Drilled & Head-Hole Screws ↗
-
-##### Application discussions
-
-Industrial Automation ↗
-
-#### Useful technical reading
-
-Integral locating pins: coordinating pin and screw datums ↗ Eccentric screw drawings: making the offset unambiguous ↗ Tapered screws: defining the mating seat ↗
-
 #### Drawing and sample checks
 
 Reference pin position to the mounting datum
@@ -5505,6 +5533,24 @@ The drawing review should resolve pin location; pin geometry; feature relationsh
 Provide the mating hole and assembly direction. Confirm which feature locates and which provides the clamp. Identify the drawing revision, prototype quantity and expected repeat demand. Where the first part is based on an existing sample, separately confirm material and hidden features rather than inferring them from appearance.
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
+
+#### Where this design fits
+
+Locating fixtures and assemblies combining alignment with retention.
+
+##### What to include in the RFQ
+
+Provide the mating hole and assembly direction. Confirm which feature locates and which provides the clamp.
+
+Open the complete RFQ checklist ↗
+
+#### Material and acceptance
+
+Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
+
+Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
+
+Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
 
 #### Specification reference values
 
@@ -5550,9 +5596,27 @@ Component supply-chain projects for vehicle applications
 
 Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
+RELEVANT PROCESS OPTIONS
+
+#### Make the features work together.
+
+Swiss-Type & CNC Turning ↗ Secondary & Precision Operations ↗ CCD Vision & Dimensional Inspection ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
+
+#### Related product designs
+
+Multi-Step & Multi-Shoulder Screws ↗ Shoulder & Step Screws ↗ Cross-Drilled & Head-Hole Screws ↗
+
+##### Application discussions
+
+Industrial Automation ↗
+
+#### Useful technical reading
+
+Integral locating pins: coordinating pin and screw datums ↗ Eccentric screw drawings: making the offset unambiguous ↗ Tapered screws: defining the mating seat ↗
+
 ### Double-Ended Shoulder Screws to Drawing
 Source: https://zufek.net/products/double-ended-shoulder-screws/
-Last modified: 2026-11-30T15:58:33.839Z
+Last modified: 2026-12-22T11:42:55.067Z
 
 COMPOUND STRUCTURES
 
@@ -5580,40 +5644,6 @@ Define diameter, seating faces and total locating length.
 
 Review coaxiality, face relationship and the assembly sequence.
 
-#### Where this design fits
-
-Spaced assemblies, alignment systems and custom connecting members.
-
-##### What to include in the RFQ
-
-Include both mating components and explain which end is installed first.
-
-Open the complete RFQ checklist ↗
-
-#### Material and acceptance
-
-Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
-
-Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
-
-Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
-
-RELEVANT PROCESS OPTIONS
-
-#### Make the features work together.
-
-Swiss-Type & CNC Turning ↗ Cold Heading + Secondary Machining ↗ Thread Rolling, Cutting & Tapping ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
-
-#### Related product designs
-
-Custom Double-Ended Studs ↗ Shoulder & Step Screws ↗ Multi-Step & Multi-Shoulder Screws ↗
-
-##### Application discussions
-
-#### Useful technical reading
-
-Cold heading or CNC turning: choosing a custom screw route ↗ Knurled thumb screws: specifying grip and adjustment ↗ Cone, flat, dog or cup: choosing a set-screw tip ↗
-
 #### Drawing and sample checks
 
 Identify both thread ends and the shoulder seating faces
@@ -5637,6 +5667,24 @@ The drawing review should resolve two thread zones; central shoulder; datum cont
 Include both mating components and explain which end is installed first. Identify the drawing revision, prototype quantity and expected repeat demand. Where the first part is based on an existing sample, separately confirm material and hidden features rather than inferring them from appearance.
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
+
+#### Where this design fits
+
+Spaced assemblies, alignment systems and custom connecting members.
+
+##### What to include in the RFQ
+
+Include both mating components and explain which end is installed first.
+
+Open the complete RFQ checklist ↗
+
+#### Material and acceptance
+
+Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
+
+Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
+
+Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
 
 #### Specification reference values
 
@@ -5682,9 +5730,25 @@ Component supply-chain projects for vehicle applications
 
 Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
+RELEVANT PROCESS OPTIONS
+
+#### Make the features work together.
+
+Swiss-Type & CNC Turning ↗ Cold Heading + Secondary Machining ↗ Thread Rolling, Cutting & Tapping ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
+
+#### Related product designs
+
+Custom Double-Ended Studs ↗ Shoulder & Step Screws ↗ Multi-Step & Multi-Shoulder Screws ↗
+
+##### Application discussions
+
+#### Useful technical reading
+
+Cold heading or CNC turning: choosing a custom screw route ↗ Knurled thumb screws: specifying grip and adjustment ↗ Cone, flat, dog or cup: choosing a set-screw tip ↗
+
 ### Cross-Drilled & Head-Hole Screws to Drawing
 Source: https://zufek.net/products/cross-drilled-screws/
-Last modified: 2026-11-30T15:58:33.839Z
+Last modified: 2026-12-22T11:42:55.067Z
 
 COMPOUND STRUCTURES
 
@@ -5712,42 +5776,6 @@ Specify chamfer and burr limits at both hole exits.
 
 Review pin/wire diameter, clearance and access.
 
-#### Where this design fits
-
-Pin-retained mechanisms, routing features and application-specific locking arrangements.
-
-##### What to include in the RFQ
-
-State the intended retention method and load requirements; a cross hole alone does not establish secure retention.
-
-Open the complete RFQ checklist ↗
-
-#### Material and acceptance
-
-Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
-
-Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
-
-Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
-
-RELEVANT PROCESS OPTIONS
-
-#### Make the features work together.
-
-Secondary & Precision Operations ↗ Swiss-Type & CNC Turning ↗ Cleaning, Locking & Assembly ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
-
-#### Related product designs
-
-Hollow & Through-Hole Screws ↗ Screws with Integral Locating Pins ↗ Captive Screws ↗
-
-##### Application discussions
-
-Fluid Control & Pneumatic Equipment ↗
-
-#### Useful technical reading
-
-Cross holes in screws: planning burr control and inspection ↗ Hollow screw bores: the details an RFQ should include ↗ Knurled thumb screws: specifying grip and adjustment ↗
-
 #### Drawing and sample checks
 
 Locate the cross-hole from the functional axis and face
@@ -5771,6 +5799,24 @@ The drawing review should resolve hole position; edge condition; functional inte
 State the intended retention method and load requirements; a cross hole alone does not establish secure retention. Identify the drawing revision, prototype quantity and expected repeat demand. Where the first part is based on an existing sample, separately confirm material and hidden features rather than inferring them from appearance.
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
+
+#### Where this design fits
+
+Pin-retained mechanisms, routing features and application-specific locking arrangements.
+
+##### What to include in the RFQ
+
+State the intended retention method and load requirements; a cross hole alone does not establish secure retention.
+
+Open the complete RFQ checklist ↗
+
+#### Material and acceptance
+
+Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
+
+Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
+
+Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
 
 #### Specification reference values
 
@@ -5810,9 +5856,27 @@ Component supply-chain projects for vehicle applications
 
 Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
+RELEVANT PROCESS OPTIONS
+
+#### Make the features work together.
+
+Secondary & Precision Operations ↗ Swiss-Type & CNC Turning ↗ Cleaning, Locking & Assembly ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
+
+#### Related product designs
+
+Hollow & Through-Hole Screws ↗ Screws with Integral Locating Pins ↗ Captive Screws ↗
+
+##### Application discussions
+
+Fluid Control & Pneumatic Equipment ↗
+
+#### Useful technical reading
+
+Cross holes in screws: planning burr control and inspection ↗ Hollow screw bores: the details an RFQ should include ↗ Knurled thumb screws: specifying grip and adjustment ↗
+
 ### Multi-Step & Multi-Shoulder Screws to Drawing
 Source: https://zufek.net/products/multi-step-screws/
-Last modified: 2026-11-30T15:58:33.839Z
+Last modified: 2026-12-22T11:42:55.067Z
 
 COMPOUND STRUCTURES
 
@@ -5840,42 +5904,6 @@ Define runout, position and shoulder-face requirements.
 
 Review heat-treatment movement, grinding needs and coating allowance.
 
-#### Where this design fits
-
-Multi-level positioning, precision fixtures and custom pivot assemblies.
-
-##### What to include in the RFQ
-
-Use a datum-based drawing and identify the surfaces that actually locate or carry load.
-
-Open the complete RFQ checklist ↗
-
-#### Material and acceptance
-
-Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
-
-Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
-
-Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
-
-RELEVANT PROCESS OPTIONS
-
-#### Make the features work together.
-
-Cold Heading + Secondary Machining ↗ Swiss-Type & CNC Turning ↗ Secondary & Precision Operations ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
-
-#### Related product designs
-
-Shoulder & Step Screws ↗ Double-Ended Shoulder Screws ↗ Reduced & Variable Shank Screws ↗
-
-##### Application discussions
-
-Industrial Automation ↗ Molds, Tooling & Test Fixtures ↗
-
-#### Useful technical reading
-
-Multi-step screws: controlling the axial dimension chain ↗ Sampling and 100% inspection: choosing the right coverage ↗ Cold heading or CNC turning: choosing a custom screw route ↗
-
 #### Drawing and sample checks
 
 Dimension the locating steps from the seating face
@@ -5899,6 +5927,24 @@ The drawing review should resolve step sequence; feature relationships; finish s
 Use a datum-based drawing and identify the surfaces that actually locate or carry load. Identify the drawing revision, prototype quantity and expected repeat demand. Where the first part is based on an existing sample, separately confirm material and hidden features rather than inferring them from appearance.
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
+
+#### Where this design fits
+
+Multi-level positioning, precision fixtures and custom pivot assemblies.
+
+##### What to include in the RFQ
+
+Use a datum-based drawing and identify the surfaces that actually locate or carry load.
+
+Open the complete RFQ checklist ↗
+
+#### Material and acceptance
+
+Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
+
+Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
+
+Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
 
 #### Specification reference values
 
@@ -5944,9 +5990,27 @@ Component supply-chain projects for vehicle applications
 
 Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
+RELEVANT PROCESS OPTIONS
+
+#### Make the features work together.
+
+Cold Heading + Secondary Machining ↗ Swiss-Type & CNC Turning ↗ Secondary & Precision Operations ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
+
+#### Related product designs
+
+Shoulder & Step Screws ↗ Double-Ended Shoulder Screws ↗ Reduced & Variable Shank Screws ↗
+
+##### Application discussions
+
+Industrial Automation ↗ Molds, Tooling & Test Fixtures ↗
+
+#### Useful technical reading
+
+Multi-step screws: controlling the axial dimension chain ↗ Sampling and 100% inspection: choosing the right coverage ↗ Cold heading or CNC turning: choosing a custom screw route ↗
+
 ### Custom Clinch Screws & Studs to Drawing
 Source: https://zufek.net/products/custom-clinch-fasteners/
-Last modified: 2026-11-30T15:58:33.839Z
+Last modified: 2026-12-22T11:42:55.067Z
 
 COMPOUND STRUCTURES
 
@@ -5974,40 +6038,6 @@ State sheet thickness, material, hardness and hole preparation.
 
 Agree press setup, push-out and torque-out criteria where required.
 
-#### Where this design fits
-
-Sheet-metal panels and equipment assemblies using a qualified press-in connection.
-
-##### What to include in the RFQ
-
-Provide the panel specification and acceptance tests. Do not assume a custom feature shares the ratings of a branded standard clinch part.
-
-Open the complete RFQ checklist ↗
-
-#### Material and acceptance
-
-Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
-
-Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
-
-Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
-
-RELEVANT PROCESS OPTIONS
-
-#### Make the features work together.
-
-Multi-Station Cold Heading ↗ Secondary & Precision Operations ↗ CCD Vision & Dimensional Inspection ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
-
-#### Related product designs
-
-Custom Flange Screws ↗ Screws with Integral Locating Pins ↗ Special Head Screws ↗
-
-##### Application discussions
-
-#### Useful technical reading
-
-Custom clinch studs: specify the panel as well as the fastener ↗ T-slot bolt fit: what to measure before ordering ↗ Shoulder fits, thread classes and when grinding matters ↗
-
 #### Drawing and sample checks
 
 Specify panel material, thickness and prepared hole
@@ -6031,6 +6061,24 @@ The drawing review should resolve retention geometry; panel condition; installat
 Provide the panel specification and acceptance tests. Do not assume a custom feature shares the ratings of a branded standard clinch part. Identify the drawing revision, prototype quantity and expected repeat demand. Where the first part is based on an existing sample, separately confirm material and hidden features rather than inferring them from appearance.
 
 The typical sampling lead time, including tooling, is approximately 10–15 days. The schedule is confirmed after drawing review and agreement on the sample specification; material availability, special treatment and inspection requirements can affect the confirmed date. Confirm when the agreed schedule starts in the quotation. Sample approval and repeat-production delivery are separate milestones.
+
+#### Where this design fits
+
+Sheet-metal panels and equipment assemblies using a qualified press-in connection.
+
+##### What to include in the RFQ
+
+Provide the panel specification and acceptance tests. Do not assume a custom feature shares the ratings of a branded standard clinch part.
+
+Open the complete RFQ checklist ↗
+
+#### Material and acceptance
+
+Carbon steel, 10B21, SUS304/316, aluminum, copper/brass and titanium alloy requirements can be discussed. Suitability is specific to the part, grade and process.
+
+Define material condition, coating, critical dimensions and required inspection records. A named product family does not imply a tested load, pressure or performance rating.
+
+Compare material families ↗ Specify a surface system ↗ Agree the inspection scope ↗
 
 #### Specification reference values
 
@@ -6069,6 +6117,22 @@ CCD vision inspection
 Component supply-chain projects for vehicle applications
 
 Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+
+RELEVANT PROCESS OPTIONS
+
+#### Make the features work together.
+
+Multi-Station Cold Heading ↗ Secondary & Precision Operations ↗ CCD Vision & Dimensional Inspection ↗ These routes are options for technical review. The approved drawing, quantity and material determine the actual sequence.
+
+#### Related product designs
+
+Custom Flange Screws ↗ Screws with Integral Locating Pins ↗ Special Head Screws ↗
+
+##### Application discussions
+
+#### Useful technical reading
+
+Custom clinch studs: specify the panel as well as the fastener ↗ T-slot bolt fit: what to measure before ordering ↗ Shoulder fits, thread classes and when grinding matters ↗
 
 
 ## Engineering guides
@@ -6706,7 +6770,7 @@ Start with the material ↗
 
 ### Multi-Station Cold Heading
 Source: https://zufek.net/capabilities/cold-heading/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-12-22T11:42:55.067Z
 
 ROUTE 01 / FORMING
 
@@ -6715,6 +6779,12 @@ ROUTE 01 / FORMING
 Wire is cut and formed through a sequence of dies. Head, flange and some shoulder features can be integrated into a repeatable production route.
 
 Multi-Station Cold Heading
+
+#### Two strikes, one head
+
+The blank is struck twice. Metal flows outward into the die, so the head grows without cutting the grain.
+
+Play
 
 #### Where it fits
 
@@ -7060,7 +7130,7 @@ A drawing-specific T-head engages a matching slot for positioning or clamping.
 
 ### Cold Heading & Secondary CNC Machining
 Source: https://zufek.net/capabilities/hybrid-manufacturing/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-12-22T11:42:55.067Z
 
 ROUTE 04 / HYBRID
 
@@ -7068,7 +7138,9 @@ ROUTE 04 / HYBRID
 
 A formed blank provides the basic shape; selected machined features establish critical steps, faces or holes.
 
-Compare setup cost and recurring cost separately ↓ Cold Heading + Secondary Machining
+Cold Heading + Secondary Machining
+
+Compare setup cost and recurring cost separately ↓
 
 #### Why combine processes
 
@@ -7178,7 +7250,7 @@ A reduced or stepped shank introduces a deliberate change in section between fun
 
 ### Thread Rolling, Cutting & Tapping
 Source: https://zufek.net/capabilities/threading/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-12-22T11:42:55.067Z
 
 PROCESS / THREAD GENERATION
 
@@ -7187,6 +7259,12 @@ PROCESS / THREAD GENERATION
 The thread profile, material and batch conditions determine whether rolling, cutting, grinding or an internal tapping process is appropriate.
 
 Thread Rolling, Cutting & Tapping
+
+#### Rolled, not cut
+
+Flat dies press the thread in while the part turns between them. The blank grows from pitch diameter to full size.
+
+Play
 
 #### Flat-die and cylindrical-die rolling
 
@@ -7538,7 +7616,7 @@ Slotted, cut or relieved ends can be specified around the actual material and ho
 
 ### Coatings & Surface Treatments
 Source: https://zufek.net/capabilities/surface-treatment/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-12-22T11:42:55.067Z
 
 PROCESS / SURFACE SYSTEM
 
@@ -7547,6 +7625,12 @@ PROCESS / SURFACE SYSTEM
 Specify a complete surface system: substrate condition, coating, thickness, functional surfaces and acceptance criteria.
 
 Coatings & Surface Treatments
+
+#### See the finish on the part
+
+A coating changes the look, the friction and the final size. Pick one to compare.
+
+Play
 
 #### Electroplated finishes
 
@@ -7788,7 +7872,7 @@ A radial or transverse hole provides a specified passage for a pin, wire or othe
 
 ### CCD Vision & Dimensional Inspection
 Source: https://zufek.net/capabilities/inspection/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-12-22T11:42:55.067Z
 
 PROCESS / ACCEPTANCE
 
@@ -7797,6 +7881,12 @@ PROCESS / ACCEPTANCE
 Non-contact optical checks for screw length, head diameter and visible stepped profiles, combined with the gauges and tests required by the drawing.
 
 CCD vision inspection illustration; it explains the method and is not a photograph of ZUFEK equipment.
+
+#### What gets measured
+
+Length, head, shoulder and thread are each checked against the limits on your drawing.
+
+Play
 
 #### CCD optical dimension checks
 
@@ -7924,13 +8014,19 @@ An eye or fork-style end connects a threaded shank to a pin or articulating join
 
 ### Custom Screw Manufacturing Route Examples
 Source: https://zufek.net/capabilities/process-routes/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-12-22T11:42:55.067Z
 
 ILLUSTRATIVE PROCESS PLANNING
 
 ### Three complete routes. Defined by the drawing.
 
 Use these examples to discuss the full chain. They are not fixed instructions: thread timing, heat treatment, grinding and coatings require material- and application-specific approval.
+
+#### From wire to finished screw
+
+Cutting, heading, thread rolling, finishing and inspection, in the order a formed screw goes through them.
+
+Play
 
 #### Compare manufacturing routes
 
@@ -8437,7 +8533,7 @@ A high-strength steel fastener needs a coating decision that considers both corr
 
 ### 304 vs 316 Stainless Screws: Grades & Conditions
 Source: https://zufek.net/materials/stainless-steel-304-316/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-12-22T11:44:09.091Z
 
 GRADE / CONDITION / FINAL REQUIREMENT
 
@@ -8446,8 +8542,6 @@ GRADE / CONDITION / FINAL REQUIREMENT
 Austenitic stainless choices for parts where corrosion exposure, surface condition and the specified fastener strength class need to be considered together.
 
 Material appearance reference; grade and properties require documentation.
-
-Turn the material shortlist into an order requirement ↓
 
 #### Strength reference
 

@@ -1,6 +1,6 @@
 /* Home page. Colours, fonts, header and footer come from site.css. */
 .home{--deep:#0a182d;--quiet:#51607a;--g:max(5%,20px);--gv:max(5vw,20px);display:block;font-size:17px;line-height:1.65;color:var(--ink);background:var(--paper);overflow-x:clip}
-.home *{min-width:0}html:has(.home){scroll-padding-top:var(--sticky-header-height)}
+.home *{min-width:0}html:has(main.home){scroll-padding-top:var(--sticky-header-height)}
 .home :is(h1,h2,h3,dt),.home #bars b,.home .drop b{font-family:Manrope,Arial,sans-serif;letter-spacing:-.045em}.home :is(h1,h2){margin:0;padding:0;word-spacing:.07em;font-weight:500;line-height:1.1;text-wrap:balance;color:inherit}.home h2{font-size:clamp(32px,4.3vw,62px)}.home p{margin:0;font-size:inherit;color:inherit}.home img{max-width:100%;display:block}.home a{color:inherit}.home h1 em{color:inherit}
 .home :is(button,input,textarea,select){font:inherit;color:inherit}.home :focus-visible{outline:3px solid #5aa2ff;outline-offset:3px}
 .home .row{display:flex;flex-wrap:wrap;gap:12px}.home .row .btn,.home .last .btn,.home form .btn{font-size:14px;transition:transform .35s cubic-bezier(.2,1.6,.4,1),background .2s}.home .row .btn:active,.home .last .btn:active,.home form .btn:active{transform:scaleY(.86)}.home .stage .outline{color:#fff;border-color:#ffffff80}.home .stage .outline:hover{background:#ffffff1f}
@@ -57,9 +57,9 @@
 .home #form-result,.home noscript{grid-column:1/-1}.home.flat #bench{padding-top:clamp(60px,8vw,110px)}
 @media(min-width:1600px){.home{--g:max(5%,calc((100vw - 1440px)/2));--gv:max(5vw,calc((100vw - 1440px)/2))}}
 @media(max-width:400px){.home .intro .row{flex-wrap:nowrap;gap:8px}.home .intro .row .btn{padding-inline:14px;gap:8px;white-space:nowrap}}
-html:not(.home-dock) body:has(.home) .back-top{display:none}
-body:has(.home) .quick-actions{display:none!important}
-@media(max-width:760px){html.home-dock body:has(.home) .quick-actions:not([hidden]){display:flex!important}}
+html:not(.home-dock) body:has(main.home) .back-top{display:none}
+body:has(main.home) .quick-actions{display:none!important}
+@media(max-width:760px){html.home-dock body:has(main.home) .quick-actions:not([hidden]){display:flex!important}}
 @media(max-width:900px){.home .fam,.home .reads{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.home .fam{gap:26px 14px}.home .fam h3{font-size:17px}.home .fam p{display:none}.home .reads{grid-template-columns:minmax(0,1fr)}.home .reads li{padding:16px 0 18px}.home .fields{grid-template-columns:minmax(0,1fr)}.home .panel{gap:18px}.home #autoplay{right:var(--gv);bottom:20px}.home #steps .foot p a{display:none}}
 .home .m-carbon-alloy-steel{--c:#7f8894}
@@ -71,4 +71,4 @@ body:has(.home) .quick-actions{display:none!important}
 .home .m-copper{--c:#d08560}
 .home .f-steel{--c:#c3c9cf}.home .f-zinc{--c:#c4d3e4}.home .f-black{--c:#23272d}.home .f-nickel{--c:#d8ccb6}.home .f-brass{--c:#e3a02c}.home .f-copper{--c:#d96f45}.home .f-titanium{--c:#8f9196}
 /* Without WebGL (.flat) or without JavaScript the story is plain text. */
-@media(scripting:none){.home #bench,.home form>.drop{display:none}.home #story{height:auto}.home .stage{position:relative;height:auto;padding:20px var(--g) 60px}.home #types,.home .ctl,.home .last,.home .board,.home .stage canvas,.home .hint,.home #calls,.home #rail,.home .view{display:none}.home .intro,.home #steps li{position:static;gap:24px;opacity:1;visibility:visible;margin-top:48px}.home .board{grid-template-columns:minmax(0,1fr)}}
+@media(scripting:none){.part,.home #bench,.home form>.drop{display:none}.home #story{height:auto}.home .stage{position:relative;height:auto;padding:20px var(--g) 60px}.home #types,.home .ctl,.home .last,.home .board,.home .stage canvas,.home .hint,.home #calls,.home #rail,.home .view{display:none}.home .intro,.home #steps li{position:static;gap:24px;opacity:1;visibility:visible;margin-top:48px}.home .board{grid-template-columns:minmax(0,1fr)}}

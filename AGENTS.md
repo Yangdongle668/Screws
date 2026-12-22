@@ -17,3 +17,4 @@
 - AI文章的外部来源全部可选（包括行业洞察），允许完整JSON使用 `sources: []`。技术博客、指南和普通更新不强制联网；行业洞察联网参考为默认关闭的可选项，失败不阻止写作。不得因没有外部引用降低SEO基础分，也不得恢复每篇必须来源的硬门槛。仍不虚构新闻、具体性能数据或客户业绩。
 - 可视化页面编辑器位于 `docker/builder/`，仅用于独立Docker后台，入口 `/admin/builder/`。插件约定见 `docs/BUILDER-PLUGINS.md`。编辑器发布的页面存于数据库并优先于 `scripts/` 生成的同网址页面；修改生成源前先确认该页是否已由编辑器接管。改动后运行 `node docker/build.mjs` 和 `node docker/verify-builder.mjs`。不放宽公开页面的内容安全策略，不允许数据目录中的插件执行服务端代码。
 - 首页正文在 `scripts/home-sections.mjs`，交互源码在 `scripts/home/`，生成时打包为 `public/home.js`（不要直接改该文件）；样式为 `public/home.css`。公开页面禁止 `style=` 属性，动态样式用 `element.style.setProperty`。没有WebGL、关闭动画或禁用脚本时内容仍须可读。
+- 其他公开页面的版式由 `scripts/page-layout.mjs`（区块顺序、页内导航、3D区块）和 `scripts/pages.css`、`scripts/pages.js` 控制，生成时输出到 `public/`（不要直接改输出文件）；3D尺寸与工序演示源码为 `scripts/home/part.js`，与首页共用 `bench.js`、`maker.js`。

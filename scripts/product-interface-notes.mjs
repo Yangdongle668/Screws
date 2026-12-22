@@ -254,7 +254,7 @@ export function productInterfaceHtml(slug) {
   const [drawing, acceptance] = note.copy[0].split(' → ');
   return `<section class="section compact practical-section" id="practical-interface">
     <h2>${headings[0]}</h2>
-    <figure class="practical-diagram"><svg viewBox="0 0 260 130" style="max-width:420px" aria-hidden="true" focusable="false" fill="none" stroke="#17343e" stroke-width="2" stroke-linejoin="round"><path d="${note.shape}"/></svg></figure>
+    <figure class="practical-diagram"><svg viewBox="0 0 260 130" class="diagram-small" aria-hidden="true" focusable="false" fill="none" stroke="#17343e" stroke-width="2" stroke-linejoin="round"><path d="${note.shape}"/></svg></figure>
     <ol class="practical-legend"><li>${drawing}</li><li>${acceptance}</li></ol>
     <div class="related-links"><a href="/guides/rfq-checklist/">Prepare the RFQ</a><a href="/quality/">Quality planning</a></div>
   </section>`;
