@@ -3700,7 +3700,7 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ### Custom T-Slot Bolts to Drawing
 Source: https://zufek.net/products/t-slot-bolts/
-Last modified: 2026-12-22T11:58:08.508Z
+Last modified: 2026-12-22T12:18:52.310Z
 
 SPECIAL HEADS & FUNCTIONAL BOLTS
 
@@ -3721,8 +3721,6 @@ Define anti-rotation features and transition radii.
 ##### Threaded shank
 
 State length, engagement and coating allowance.
-
-Custom T-Slot Bolts
 
 #### Review entry, rotation and bearing as separate states
 
@@ -3868,7 +3866,7 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ### Custom Eye & Articulating Bolts to Drawing
 Source: https://zufek.net/products/eye-bolts/
-Last modified: 2026-12-22T11:58:08.508Z
+Last modified: 2026-12-22T12:18:52.310Z
 
 SPECIAL HEADS & FUNCTIONAL BOLTS
 
@@ -3889,8 +3887,6 @@ Review alignment, radii and load path.
 ##### Assembly motion
 
 State articulation, adjustment range and clearances.
-
-Custom Eye & Articulating Bolts
 
 #### Drawing and sample checks
 
@@ -4026,7 +4022,7 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ### Custom Lifting Eye Bolt Designs to Drawing
 Source: https://zufek.net/products/lifting-eye-bolts/
-Last modified: 2026-12-22T11:58:08.508Z
+Last modified: 2026-12-22T12:18:52.310Z
 
 SPECIAL HEADS & FUNCTIONAL BOLTS
 
@@ -4047,8 +4043,6 @@ Include angular loading, installation and the mating component.
 ##### Verification scope
 
 Specify applicable design requirements, proof testing and traceable documentation.
-
-Custom Lifting Eye Bolt Designs
 
 #### Drawing and sample checks
 
@@ -4182,7 +4176,7 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ### Custom U-Bolts to Drawing
 Source: https://zufek.net/products/u-bolts/
-Last modified: 2026-12-22T11:58:08.508Z
+Last modified: 2026-12-22T12:18:52.310Z
 
 SPECIAL HEADS & FUNCTIONAL BOLTS
 
@@ -4203,8 +4197,6 @@ Leg length, spacing, parallelism and threaded length.
 ##### Mating hardware
 
 Define saddles, washers, nuts and contact surfaces where applicable.
-
-Custom U-Bolts
 
 #### Drawing and sample checks
 
@@ -4336,7 +4328,7 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ### Custom Square Head Bolts to Drawing
 Source: https://zufek.net/products/square-head-bolts/
-Last modified: 2026-12-22T12:00:27.756Z
+Last modified: 2026-12-22T12:18:52.310Z
 
 SPECIAL HEADS & FUNCTIONAL BOLTS
 
@@ -4357,8 +4349,6 @@ Define pocket dimensions and clearance if the head is retained.
 ##### Shank configuration
 
 Review full/partial thread, steps and thread length.
-
-Custom Square Head Bolts
 
 #### Drawing and sample checks
 
@@ -4494,7 +4484,7 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ### Custom Carriage Bolts to Drawing
 Source: https://zufek.net/products/carriage-bolts/
-Last modified: 2026-12-22T12:00:27.756Z
+Last modified: 2026-12-22T12:18:52.310Z
 
 SPECIAL HEADS & FUNCTIONAL BOLTS
 
@@ -4515,8 +4505,6 @@ Control diameter, height and under-head bearing surface.
 ##### Shank & thread
 
 Specify length, usable thread and material condition.
-
-Custom Carriage Bolts
 
 #### Drawing and sample checks
 
@@ -4648,7 +4636,7 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ### Eccentric & Angled Head Screws to Drawing
 Source: https://zufek.net/products/eccentric-screws/
-Last modified: 2026-12-22T11:58:08.508Z
+Last modified: 2026-12-22T12:18:52.310Z
 
 SPECIAL HEADS & FUNCTIONAL BOLTS
 
@@ -4669,8 +4657,6 @@ State angular relationships and any indexing requirement.
 ##### Adjustment range
 
 Review travel, stops and the mating contact surface.
-
-Eccentric & Angled Head Screws
 
 #### Define the datum axis, eccentric centre and angular reference
 
@@ -4806,7 +4792,7 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ### Custom Double-Ended Studs to Drawing
 Source: https://zufek.net/products/double-ended-studs/
-Last modified: 2026-12-22T11:58:08.508Z
+Last modified: 2026-12-22T12:18:52.310Z
 
 SPECIAL HEADS & FUNCTIONAL BOLTS
 
@@ -4827,8 +4813,6 @@ Specify plain length, wrench flats and locating steps.
 ##### Assembly orientation
 
 Identify end markings if the two ends are difficult to distinguish.
-
-Custom Double-Ended Studs
 
 #### Keep end A, the centre section and end B identifiable
 
@@ -4992,7 +4976,7 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ### Fine & Extra-Fine Pitch Screws to Drawing
 Source: https://zufek.net/products/fine-thread-screws/
-Last modified: 2026-12-22T11:58:08.508Z
+Last modified: 2026-12-22T12:18:52.310Z
 
 SPECIAL THREADS & SHANKS
 
@@ -5013,8 +4997,6 @@ Specify tolerance class, mating thread and usable engagement.
 ##### Adjustment action
 
 Define travel per turn, backlash requirements and any lock.
-
-Fine & Extra-Fine Pitch Screws
 
 #### Drawing and sample checks
 
@@ -5166,7 +5148,7 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ### Special & Compound Thread Profiles to Drawing
 Source: https://zufek.net/products/special-thread-profiles/
-Last modified: 2026-12-22T11:58:08.508Z
+Last modified: 2026-12-22T12:18:52.310Z
 
 SPECIAL THREADS & SHANKS
 
@@ -5187,8 +5169,6 @@ State direction of loading, travel and lubrication conditions.
 ##### Multiple thread zones
 
 Identify each profile and its transition on the drawing.
-
-Special & Compound Thread Profiles
 
 #### Drawing and sample checks
 
@@ -5324,7 +5304,7 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ### Modified-Tip Self-Tapping Screws to Drawing
 Source: https://zufek.net/products/modified-tip-self-tapping-screws/
-Last modified: 2026-12-22T11:58:08.508Z
+Last modified: 2026-12-22T12:18:52.310Z
 
 SPECIAL THREADS & SHANKS
 
@@ -5345,8 +5325,6 @@ Include thickness, hardness and pilot-hole details.
 ##### Installation requirement
 
 Agree drive, insertion torque and breakthrough limits.
-
-Modified-Tip Self-Tapping Screws
 
 #### Drawing and sample checks
 
@@ -5488,7 +5466,7 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ### Reduced & Variable Shank Screws to Drawing
 Source: https://zufek.net/products/reduced-shank-screws/
-Last modified: 2026-12-22T11:58:08.508Z
+Last modified: 2026-12-22T12:18:52.310Z
 
 SPECIAL THREADS & SHANKS
 
@@ -5509,8 +5487,6 @@ Explain whether the feature provides clearance, compliance or another assembly f
 ##### Mechanical verification
 
 Review stress concentration and required testing for the actual load.
-
-Reduced & Variable Shank Screws
 
 #### Drawing and sample checks
 
@@ -5634,7 +5610,7 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ### Tapered Shank & Cone Screws to Drawing
 Source: https://zufek.net/products/tapered-screws/
-Last modified: 2026-12-22T11:58:08.508Z
+Last modified: 2026-12-22T12:18:52.310Z
 
 SPECIAL THREADS & SHANKS
 
@@ -5655,8 +5631,6 @@ Include the corresponding seat or bore and contact requirements.
 ##### Thread relationship
 
 Identify datum, runout and thread engagement relative to the taper.
-
-Tapered Shank & Cone Screws
 
 #### Drawing and sample checks
 
@@ -5782,7 +5756,7 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ### Screws with Integral Locating Pins to Drawing
 Source: https://zufek.net/products/locating-pin-screws/
-Last modified: 2026-12-22T11:58:08.508Z
+Last modified: 2026-12-22T12:18:52.310Z
 
 COMPOUND STRUCTURES
 
@@ -5803,8 +5777,6 @@ State diameter, projection, end form and mating-hole fit.
 ##### Feature relationship
 
 Mark position and orientation controls that affect assembly.
-
-Screws with Integral Locating Pins
 
 #### Drawing and sample checks
 
@@ -5936,7 +5908,7 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ### Double-Ended Shoulder Screws to Drawing
 Source: https://zufek.net/products/double-ended-shoulder-screws/
-Last modified: 2026-12-22T11:58:08.508Z
+Last modified: 2026-12-22T12:18:52.310Z
 
 COMPOUND STRUCTURES
 
@@ -5957,8 +5929,6 @@ Define diameter, seating faces and total locating length.
 ##### Datum control
 
 Review coaxiality, face relationship and the assembly sequence.
-
-Double-Ended Shoulder Screws
 
 #### Drawing and sample checks
 
@@ -6086,7 +6056,7 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ### Cross-Drilled & Head-Hole Screws to Drawing
 Source: https://zufek.net/products/cross-drilled-screws/
-Last modified: 2026-12-22T11:58:08.508Z
+Last modified: 2026-12-22T12:18:52.310Z
 
 COMPOUND STRUCTURES
 
@@ -6107,8 +6077,6 @@ Specify chamfer and burr limits at both hole exits.
 ##### Functional interface
 
 Review pin/wire diameter, clearance and access.
-
-Cross-Drilled & Head-Hole Screws
 
 #### Drawing and sample checks
 
@@ -6234,7 +6202,7 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ### Multi-Step & Multi-Shoulder Screws to Drawing
 Source: https://zufek.net/products/multi-step-screws/
-Last modified: 2026-12-22T11:58:08.508Z
+Last modified: 2026-12-22T12:18:52.310Z
 
 COMPOUND STRUCTURES
 
@@ -6255,8 +6223,6 @@ Define runout, position and shoulder-face requirements.
 ##### Finish sequence
 
 Review heat-treatment movement, grinding needs and coating allowance.
-
-Multi-Step & Multi-Shoulder Screws
 
 #### Drawing and sample checks
 
@@ -6392,7 +6358,7 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ### Custom Clinch Screws & Studs to Drawing
 Source: https://zufek.net/products/custom-clinch-fasteners/
-Last modified: 2026-12-22T11:58:08.508Z
+Last modified: 2026-12-22T12:18:52.310Z
 
 COMPOUND STRUCTURES
 
@@ -6413,8 +6379,6 @@ State sheet thickness, material, hardness and hole preparation.
 ##### Installation validation
 
 Agree press setup, push-out and torque-out criteria where required.
-
-Custom Clinch Screws & Studs
 
 #### Drawing and sample checks
 
@@ -8723,7 +8687,7 @@ Shoulder & Step Screws ↗ Cold Heading + Secondary Machining ↗ Swiss-Type & C
 
 ### Custom Fastener Materials — Strength & Applications
 Source: https://zufek.net/materials/
-Last modified: 2026-12-22T12:00:27.756Z
+Last modified: 2026-12-22T12:19:32.721Z
 
 MATERIALS, STRENGTH & APPLICATIONS
 
@@ -8733,43 +8697,43 @@ Compare grade, condition, strength and application needs. A material family alon
 
 MATERIAL SELECTION
 
-#### Carbon & Alloy Steel ↗
+#### Carbon & Alloy Steel
 
 A practical choice for drawing-defined fasteners where the required mechanical class, wear behavior and surface protection can be specified together.
 
 Strength, uses & specification → MATERIAL SELECTION
 
-#### 10B21 Boron Steel ↗
+#### 10B21 Boron Steel
 
 A boron-alloyed steel grade considered for formed fastener routes when the drawing, final material condition and required properties are defined.
 
 Strength, uses & specification → MATERIAL SELECTION
 
-#### SUS304 & SUS316 Stainless Steel ↗
+#### SUS304 & SUS316 Stainless Steel
 
 Austenitic stainless choices for parts where corrosion exposure, surface condition and the specified fastener strength class need to be considered together.
 
 Strength, uses & specification → MATERIAL SELECTION
 
-#### Aluminum Alloys ↗
+#### Aluminum Alloys
 
 Lightweight metal options for custom threaded parts where the alloy, temper, engagement and surface requirements can be engineered for the application.
 
 Strength, uses & specification → MATERIAL SELECTION
 
-#### Copper ↗
+#### Copper
 
 A material family considered where electrical or thermal function is important alongside the geometry and mechanical acceptance of the custom component.
 
 Strength, uses & specification → MATERIAL SELECTION
 
-#### Brass ↗
+#### Brass
 
 Copper-zinc alloys can be useful for drawing-specific machined threaded components where machining behavior, contact conditions and the selected alloy composition fit the application.
 
 Strength, uses & specification → MATERIAL SELECTION
 
-#### Titanium & Titanium Alloys ↗
+#### Titanium & Titanium Alloys
 
 Titanium grades are considered where mass, corrosion exposure and required mechanical properties justify a grade-specific manufacturing and verification plan.
 
@@ -9988,7 +9952,7 @@ A sample is most useful when its identity, revision and acceptance scope are cle
 
 ### Industries — Custom Fasteners by Application
 Source: https://zufek.net/industries/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-12-22T12:19:32.721Z
 
 APPLICATION-FOCUSED CUSTOM FASTENERS
 
@@ -9998,49 +9962,49 @@ Start with the application, then connect the fastener geometry, material, manufa
 
 DRAWING & LOT CONTROL
 
-#### Automotive Components ↗
+#### Automotive Components
 
 Custom threaded components for brackets, equipment modules and other drawing-defined automotive component assemblies.
 
 LOCATING & MOVING INTERFACES
 
-#### Industrial Automation ↗
+#### Industrial Automation
 
 Shoulder, step and adjustment fasteners for guided mechanisms, positioning stations and automation equipment.
 
 COMPACT & ADJUSTABLE PARTS
 
-#### Electronics & Optical Equipment ↗
+#### Electronics & Optical Equipment
 
 Drawing-defined fasteners for compact housings, optical adjustment mechanisms and precision module assemblies.
 
 ENCLOSURE & CONNECTION DETAILS
 
-#### Energy, Charging & Storage Equipment ↗
+#### Energy, Charging & Storage Equipment
 
 Custom fastening and connection geometries for equipment housings, brackets, routing features and electrical interface components.
 
 STEPS, STOPS & ADJUSTMENT
 
-#### Molds, Tooling & Test Fixtures ↗
+#### Molds, Tooling & Test Fixtures
 
 Custom shoulder screws, stops and threaded locating components for mold-related mechanisms, jigs and test fixtures.
 
 DRIVE INTERFACE & SERVICE ACCESS
 
-#### Security & Access Equipment ↗
+#### Security & Access Equipment
 
 Special-drive and custom-head fasteners for access panels, protective housings and serviceable security equipment.
 
 BORES, EDGES & CLEANLINESS
 
-#### Fluid Control & Pneumatic Equipment ↗
+#### Fluid Control & Pneumatic Equipment
 
 Hollow, cross-drilled and taper-related custom components for application-specific passages, fixtures and connection interfaces.
 
 MOUNTING, LINKAGES & CUSTOM JOINTS
 
-#### General Machinery & Equipment ↗
+#### General Machinery & Equipment
 
 Special heads, studs and connection geometries for machine frames, brackets, custom linkages and equipment assemblies.
 
@@ -11372,19 +11336,19 @@ Review these related topics for this design or route. Grade, treatment, geometry
 
 MATERIAL & FINAL CONDITION
 
-##### Carbon & Alloy Steel ↗
+##### Carbon & Alloy Steel
 
 Specify the finished fastener property class, not a strength inferred from the raw grade. Common nominal class references include 8.8, 10.9 and 12.9.
 
 MATERIAL & FINAL CONDITION
 
-##### 10B21 Boron Steel ↗
+##### 10B21 Boron Steel
 
 10B21 is a grade designation, not a finished strength class. There is no single tensile strength that applies to every 10B21 screw.
 
 APPLICATION REQUIREMENTS
 
-##### Automotive Components ↗
+##### Automotive Components
 
 Custom threaded components for brackets, equipment modules and other drawing-defined automotive component assemblies.
 
@@ -11470,7 +11434,7 @@ Review these related topics for this design or route. Grade, treatment, geometry
 
 APPLICATION REQUIREMENTS
 
-##### Security & Access Equipment ↗
+##### Security & Access Equipment
 
 Special-drive and custom-head fasteners for access panels, protective housings and serviceable security equipment.
 
@@ -11628,19 +11592,19 @@ Review these related topics for this design or route. Grade, treatment, geometry
 
 MATERIAL & FINAL CONDITION
 
-##### Aluminum Alloys ↗
+##### Aluminum Alloys
 
 The same alloy in a different temper has different properties. The figures below are examples for specified extruded stock, not a finished screw rating.
 
 MATERIAL & FINAL CONDITION
 
-##### Copper ↗
+##### Copper
 
 Copper strength varies substantially with alloy, product form and temper. The following is a typical stock reference, not a screw acceptance requirement.
 
 APPLICATION REQUIREMENTS
 
-##### Electronics & Optical Equipment ↗
+##### Electronics & Optical Equipment
 
 Drawing-defined fasteners for compact housings, optical adjustment mechanisms and precision module assemblies.
 
@@ -11748,19 +11712,19 @@ Review these related topics for this design or route. Grade, treatment, geometry
 
 MATERIAL & FINAL CONDITION
 
-##### Carbon & Alloy Steel ↗
+##### Carbon & Alloy Steel
 
 Specify the finished fastener property class, not a strength inferred from the raw grade. Common nominal class references include 8.8, 10.9 and 12.9.
 
 MATERIAL & FINAL CONDITION
 
-##### 10B21 Boron Steel ↗
+##### 10B21 Boron Steel
 
 10B21 is a grade designation, not a finished strength class. There is no single tensile strength that applies to every 10B21 screw.
 
 APPLICATION REQUIREMENTS
 
-##### Automotive Components ↗
+##### Automotive Components
 
 Custom threaded components for brackets, equipment modules and other drawing-defined automotive component assemblies.
 
@@ -11950,19 +11914,19 @@ Review these related topics for this design or route. Grade, treatment, geometry
 
 MATERIAL & FINAL CONDITION
 
-##### Carbon & Alloy Steel ↗
+##### Carbon & Alloy Steel
 
 Specify the finished fastener property class, not a strength inferred from the raw grade. Common nominal class references include 8.8, 10.9 and 12.9.
 
 MATERIAL & FINAL CONDITION
 
-##### 10B21 Boron Steel ↗
+##### 10B21 Boron Steel
 
 10B21 is a grade designation, not a finished strength class. There is no single tensile strength that applies to every 10B21 screw.
 
 APPLICATION REQUIREMENTS
 
-##### Automotive Components ↗
+##### Automotive Components
 
 Custom threaded components for brackets, equipment modules and other drawing-defined automotive component assemblies.
 
@@ -12138,19 +12102,19 @@ Review these related topics for this design or route. Grade, treatment, geometry
 
 MATERIAL & FINAL CONDITION
 
-##### Carbon & Alloy Steel ↗
+##### Carbon & Alloy Steel
 
 Specify the finished fastener property class, not a strength inferred from the raw grade. Common nominal class references include 8.8, 10.9 and 12.9.
 
 MATERIAL & FINAL CONDITION
 
-##### 10B21 Boron Steel ↗
+##### 10B21 Boron Steel
 
 10B21 is a grade designation, not a finished strength class. There is no single tensile strength that applies to every 10B21 screw.
 
 APPLICATION REQUIREMENTS
 
-##### Automotive Components ↗
+##### Automotive Components
 
 Custom threaded components for brackets, equipment modules and other drawing-defined automotive component assemblies.
 
@@ -12252,13 +12216,13 @@ Review these related topics for this design or route. Grade, treatment, geometry
 
 MATERIAL & FINAL CONDITION
 
-##### SUS304 & SUS316 Stainless Steel ↗
+##### SUS304 & SUS316 Stainless Steel
 
 A2/A4 groups and classes such as 70 or 80 describe finished stainless fasteners under the applicable specification. SUS304 or SUS316 alone does not establish A2-70 or A4-80 performance.
 
 APPLICATION REQUIREMENTS
 
-##### Automotive Components ↗
+##### Automotive Components
 
 Custom threaded components for brackets, equipment modules and other drawing-defined automotive component assemblies.
 
@@ -12360,19 +12324,19 @@ Review these related topics for this design or route. Grade, treatment, geometry
 
 MATERIAL & FINAL CONDITION
 
-##### SUS304 & SUS316 Stainless Steel ↗
+##### SUS304 & SUS316 Stainless Steel
 
 A2/A4 groups and classes such as 70 or 80 describe finished stainless fasteners under the applicable specification. SUS304 or SUS316 alone does not establish A2-70 or A4-80 performance.
 
 MATERIAL & FINAL CONDITION
 
-##### Aluminum Alloys ↗
+##### Aluminum Alloys
 
 The same alloy in a different temper has different properties. The figures below are examples for specified extruded stock, not a finished screw rating.
 
 APPLICATION REQUIREMENTS
 
-##### Electronics & Optical Equipment ↗
+##### Electronics & Optical Equipment
 
 Drawing-defined fasteners for compact housings, optical adjustment mechanisms and precision module assemblies.
 
@@ -12474,19 +12438,19 @@ Review these related topics for this design or route. Grade, treatment, geometry
 
 MATERIAL & FINAL CONDITION
 
-##### Carbon & Alloy Steel ↗
+##### Carbon & Alloy Steel
 
 Specify the finished fastener property class, not a strength inferred from the raw grade. Common nominal class references include 8.8, 10.9 and 12.9.
 
 MATERIAL & FINAL CONDITION
 
-##### 10B21 Boron Steel ↗
+##### 10B21 Boron Steel
 
 10B21 is a grade designation, not a finished strength class. There is no single tensile strength that applies to every 10B21 screw.
 
 APPLICATION REQUIREMENTS
 
-##### Automotive Components ↗
+##### Automotive Components
 
 Custom threaded components for brackets, equipment modules and other drawing-defined automotive component assemblies.
 
@@ -12578,19 +12542,19 @@ Review these related topics for this design or route. Grade, treatment, geometry
 
 MATERIAL & FINAL CONDITION
 
-##### SUS304 & SUS316 Stainless Steel ↗
+##### SUS304 & SUS316 Stainless Steel
 
 A2/A4 groups and classes such as 70 or 80 describe finished stainless fasteners under the applicable specification. SUS304 or SUS316 alone does not establish A2-70 or A4-80 performance.
 
 MATERIAL & FINAL CONDITION
 
-##### Aluminum Alloys ↗
+##### Aluminum Alloys
 
 The same alloy in a different temper has different properties. The figures below are examples for specified extruded stock, not a finished screw rating.
 
 APPLICATION REQUIREMENTS
 
-##### Industrial Automation ↗
+##### Industrial Automation
 
 Shoulder, step and adjustment fasteners for guided mechanisms, positioning stations and automation equipment.
 
@@ -12716,13 +12680,13 @@ Review these related topics for this design or route. Grade, treatment, geometry
 
 MATERIAL & FINAL CONDITION
 
-##### Carbon & Alloy Steel ↗
+##### Carbon & Alloy Steel
 
 Specify the finished fastener property class, not a strength inferred from the raw grade. Common nominal class references include 8.8, 10.9 and 12.9.
 
 APPLICATION REQUIREMENTS
 
-##### Molds, Tooling & Test Fixtures ↗
+##### Molds, Tooling & Test Fixtures
 
 Custom shoulder screws, stops and threaded locating components for mold-related mechanisms, jigs and test fixtures.
 
@@ -12814,7 +12778,7 @@ Review these related topics for this design or route. Grade, treatment, geometry
 
 APPLICATION REQUIREMENTS
 
-##### Molds, Tooling & Test Fixtures ↗
+##### Molds, Tooling & Test Fixtures
 
 Custom shoulder screws, stops and threaded locating components for mold-related mechanisms, jigs and test fixtures.
 
@@ -12906,7 +12870,7 @@ Review these related topics for this design or route. Grade, treatment, geometry
 
 APPLICATION REQUIREMENTS
 
-##### General Machinery & Equipment ↗
+##### General Machinery & Equipment
 
 Special heads, studs and connection geometries for machine frames, brackets, custom linkages and equipment assemblies.
 
@@ -13158,7 +13122,7 @@ Review these related topics for this design or route. Grade, treatment, geometry
 
 APPLICATION REQUIREMENTS
 
-##### Electronics & Optical Equipment ↗
+##### Electronics & Optical Equipment
 
 Drawing-defined fasteners for compact housings, optical adjustment mechanisms and precision module assemblies.
 
@@ -13250,19 +13214,19 @@ Review these related topics for this design or route. Grade, treatment, geometry
 
 MATERIAL & FINAL CONDITION
 
-##### Carbon & Alloy Steel ↗
+##### Carbon & Alloy Steel
 
 Specify the finished fastener property class, not a strength inferred from the raw grade. Common nominal class references include 8.8, 10.9 and 12.9.
 
 MATERIAL & FINAL CONDITION
 
-##### Copper ↗
+##### Copper
 
 Copper strength varies substantially with alloy, product form and temper. The following is a typical stock reference, not a screw acceptance requirement.
 
 APPLICATION REQUIREMENTS
 
-##### Automotive Components ↗
+##### Automotive Components
 
 Custom threaded components for brackets, equipment modules and other drawing-defined automotive component assemblies.
 
@@ -13434,7 +13398,7 @@ Review these related topics for this design or route. Grade, treatment, geometry
 
 APPLICATION REQUIREMENTS
 
-##### Fluid Control & Pneumatic Equipment ↗
+##### Fluid Control & Pneumatic Equipment
 
 Hollow, cross-drilled and taper-related custom components for application-specific passages, fixtures and connection interfaces.
 
@@ -13526,7 +13490,7 @@ Review these related topics for this design or route. Grade, treatment, geometry
 
 APPLICATION REQUIREMENTS
 
-##### Industrial Automation ↗
+##### Industrial Automation
 
 Shoulder, step and adjustment fasteners for guided mechanisms, positioning stations and automation equipment.
 
@@ -13618,7 +13582,7 @@ Review these related topics for this design or route. Grade, treatment, geometry
 
 APPLICATION REQUIREMENTS
 
-##### Industrial Automation ↗
+##### Industrial Automation
 
 Shoulder, step and adjustment fasteners for guided mechanisms, positioning stations and automation equipment.
 
@@ -13808,13 +13772,13 @@ Review these related topics for this design or route. Grade, treatment, geometry
 
 MATERIAL & FINAL CONDITION
 
-##### Brass ↗
+##### Brass
 
 Strength changes with composition and temper. The example below is published typical H02 rod data and must not be applied to all brass fasteners.
 
 APPLICATION REQUIREMENTS
 
-##### Fluid Control & Pneumatic Equipment ↗
+##### Fluid Control & Pneumatic Equipment
 
 Hollow, cross-drilled and taper-related custom components for application-specific passages, fixtures and connection interfaces.
 
@@ -13906,7 +13870,7 @@ Review these related topics for this design or route. Grade, treatment, geometry
 
 APPLICATION REQUIREMENTS
 
-##### Fluid Control & Pneumatic Equipment ↗
+##### Fluid Control & Pneumatic Equipment
 
 Hollow, cross-drilled and taper-related custom components for application-specific passages, fixtures and connection interfaces.
 
@@ -13998,19 +13962,19 @@ Review these related topics for this design or route. Grade, treatment, geometry
 
 MATERIAL & FINAL CONDITION
 
-##### Carbon & Alloy Steel ↗
+##### Carbon & Alloy Steel
 
 Specify the finished fastener property class, not a strength inferred from the raw grade. Common nominal class references include 8.8, 10.9 and 12.9.
 
 MATERIAL & FINAL CONDITION
 
-##### 10B21 Boron Steel ↗
+##### 10B21 Boron Steel
 
 10B21 is a grade designation, not a finished strength class. There is no single tensile strength that applies to every 10B21 screw.
 
 APPLICATION REQUIREMENTS
 
-##### Automotive Components ↗
+##### Automotive Components
 
 Custom threaded components for brackets, equipment modules and other drawing-defined automotive component assemblies.
 
@@ -14200,19 +14164,19 @@ Review these related topics for this design or route. Grade, treatment, geometry
 
 MATERIAL & FINAL CONDITION
 
-##### Carbon & Alloy Steel ↗
+##### Carbon & Alloy Steel
 
 Specify the finished fastener property class, not a strength inferred from the raw grade. Common nominal class references include 8.8, 10.9 and 12.9.
 
 MATERIAL & FINAL CONDITION
 
-##### 10B21 Boron Steel ↗
+##### 10B21 Boron Steel
 
 10B21 is a grade designation, not a finished strength class. There is no single tensile strength that applies to every 10B21 screw.
 
 APPLICATION REQUIREMENTS
 
-##### Automotive Components ↗
+##### Automotive Components
 
 Custom threaded components for brackets, equipment modules and other drawing-defined automotive component assemblies.
 
@@ -14304,19 +14268,19 @@ Review these related topics for this design or route. Grade, treatment, geometry
 
 MATERIAL & FINAL CONDITION
 
-##### SUS304 & SUS316 Stainless Steel ↗
+##### SUS304 & SUS316 Stainless Steel
 
 A2/A4 groups and classes such as 70 or 80 describe finished stainless fasteners under the applicable specification. SUS304 or SUS316 alone does not establish A2-70 or A4-80 performance.
 
 MATERIAL & FINAL CONDITION
 
-##### Aluminum Alloys ↗
+##### Aluminum Alloys
 
 The same alloy in a different temper has different properties. The figures below are examples for specified extruded stock, not a finished screw rating.
 
 APPLICATION REQUIREMENTS
 
-##### Electronics & Optical Equipment ↗
+##### Electronics & Optical Equipment
 
 Drawing-defined fasteners for compact housings, optical adjustment mechanisms and precision module assemblies.
 
@@ -14488,19 +14452,19 @@ Review these related topics for this design or route. Grade, treatment, geometry
 
 MATERIAL & FINAL CONDITION
 
-##### Carbon & Alloy Steel ↗
+##### Carbon & Alloy Steel
 
 Specify the finished fastener property class, not a strength inferred from the raw grade. Common nominal class references include 8.8, 10.9 and 12.9.
 
 MATERIAL & FINAL CONDITION
 
-##### 10B21 Boron Steel ↗
+##### 10B21 Boron Steel
 
 10B21 is a grade designation, not a finished strength class. There is no single tensile strength that applies to every 10B21 screw.
 
 APPLICATION REQUIREMENTS
 
-##### Automotive Components ↗
+##### Automotive Components
 
 Custom threaded components for brackets, equipment modules and other drawing-defined automotive component assemblies.
 
@@ -14610,19 +14574,19 @@ Review these related topics for this design or route. Grade, treatment, geometry
 
 MATERIAL & FINAL CONDITION
 
-##### Carbon & Alloy Steel ↗
+##### Carbon & Alloy Steel
 
 Specify the finished fastener property class, not a strength inferred from the raw grade. Common nominal class references include 8.8, 10.9 and 12.9.
 
 MATERIAL & FINAL CONDITION
 
-##### 10B21 Boron Steel ↗
+##### 10B21 Boron Steel
 
 10B21 is a grade designation, not a finished strength class. There is no single tensile strength that applies to every 10B21 screw.
 
 APPLICATION REQUIREMENTS
 
-##### Automotive Components ↗
+##### Automotive Components
 
 Custom threaded components for brackets, equipment modules and other drawing-defined automotive component assemblies.
 
@@ -14810,7 +14774,7 @@ Review these related topics for this design or route. Grade, treatment, geometry
 
 APPLICATION REQUIREMENTS
 
-##### Industrial Automation ↗
+##### Industrial Automation
 
 Shoulder, step and adjustment fasteners for guided mechanisms, positioning stations and automation equipment.
 
@@ -14906,19 +14870,19 @@ Review these related topics for this design or route. Grade, treatment, geometry
 
 MATERIAL & FINAL CONDITION
 
-##### Brass ↗
+##### Brass
 
 Strength changes with composition and temper. The example below is published typical H02 rod data and must not be applied to all brass fasteners.
 
 MATERIAL & FINAL CONDITION
 
-##### Titanium & Titanium Alloys ↗
+##### Titanium & Titanium Alloys
 
 Commercially pure Grade 2 and Ti-6Al-4V are different materials. Grade, product form and condition must accompany any strength value.
 
 APPLICATION REQUIREMENTS
 
-##### Electronics & Optical Equipment ↗
+##### Electronics & Optical Equipment
 
 Drawing-defined fasteners for compact housings, optical adjustment mechanisms and precision module assemblies.
 
@@ -15014,19 +14978,19 @@ Review these related topics for this design or route. Grade, treatment, geometry
 
 MATERIAL & FINAL CONDITION
 
-##### Carbon & Alloy Steel ↗
+##### Carbon & Alloy Steel
 
 Specify the finished fastener property class, not a strength inferred from the raw grade. Common nominal class references include 8.8, 10.9 and 12.9.
 
 MATERIAL & FINAL CONDITION
 
-##### 10B21 Boron Steel ↗
+##### 10B21 Boron Steel
 
 10B21 is a grade designation, not a finished strength class. There is no single tensile strength that applies to every 10B21 screw.
 
 APPLICATION REQUIREMENTS
 
-##### Automotive Components ↗
+##### Automotive Components
 
 Custom threaded components for brackets, equipment modules and other drawing-defined automotive component assemblies.
 

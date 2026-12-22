@@ -24,9 +24,9 @@
   document.addEventListener('click',e=>{const a=e.target.closest?.('a[href^="#"]');if(a&&!box.contains(a))from(a.hash)},true);
  }
  addEventListener('beforeprint',()=>{document.querySelectorAll('.sheets-body>[hidden]').forEach(e=>e.hidden=false);document.querySelectorAll('main details').forEach(e=>e.open=true)});
- // Scroll tours: the step in the middle is lit, the picture moves in on it, numbered callouts follow.
- const spots=[[1,0,0],[1.22,-5,3],[1.22,5,-3],[1.1,0,0]],groups=[];
- for(const t of document.querySelectorAll('.tour-photo')){const steps=[...t.querySelectorAll('.step')],img=t.querySelector('.tour-view img');if(steps.length){t.classList.add('live');groups.push([steps,n=>{if(img&&!still){const [z,x,y]=spots[n%spots.length];img.style.setProperty('--zoom',z);img.style.setProperty('--px',x+'%');img.style.setProperty('--py',y+'%')}}])}}
+ // Pointing at a feature moves the photograph in a little; numbered callouts follow the text.
+ const spots=[[1.18,-4,2],[1.18,4,-2],[1.1,0,0],[1.18,-4,-2]],groups=[];
+ if(!still)for(const t of document.querySelectorAll('.tour-photo')){const img=t.querySelector('.tour-view img');if(img)t.querySelectorAll('.step').forEach((e,n)=>{const at=([z,x,y])=>{img.style.setProperty('--zoom',z);img.style.setProperty('--px',x+'%');img.style.setProperty('--py',y+'%')};e.addEventListener('pointerenter',()=>at(spots[n%spots.length]));e.addEventListener('pointerleave',()=>at([1,0,0]))})}
  for(const t of document.querySelectorAll('.tour .practical-legend')){const marks=[...t.closest('.tour').querySelectorAll('.tour-view svg text')];groups.push([[...t.children],n=>marks.forEach(m=>{const on=m.textContent.trim()===String(n+1),c=m.previousElementSibling;if(/^\d$/.test(m.textContent.trim())){m.classList.toggle('on',on&&c?.tagName==='circle');if(c?.tagName==='circle')c.classList.toggle('on',on)}})])}
  if(groups.length){let queued=false;const now=groups.map(()=>-1);
   const update=()=>{queued=false;groups.forEach(([els,act],g)=>{let n=0,best=1e9;els.forEach((e,i)=>{const r=e.getBoundingClientRect(),d=Math.abs((r.top+r.bottom)/2-innerHeight*.52);if(d<best){best=d;n=i}});if(n!==now[g]){now[g]=n;els.forEach((e,i)=>e.classList.toggle('on',i===n));act(n)}})};

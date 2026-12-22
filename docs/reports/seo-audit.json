@@ -188,7 +188,7 @@
       "description": "A shoulder screw drawing needs separate bore-fit, axial-stack, thread and final-surface requirements. Check both tolerance limits before sample approval.",
       "titleCharacters": 52,
       "descriptionCharacters": 153,
-      "bodyWords": 1018,
+      "bodyWords": 1015,
       "types": [
         "BlogPosting",
         "Organization",
@@ -203,7 +203,7 @@
       "description": "Specify a captive screw with its panel, retainer and mating thread. Review installation, released travel and tightened engagement as separate conditions.",
       "titleCharacters": 56,
       "descriptionCharacters": 153,
-      "bodyWords": 696,
+      "bodyWords": 695,
       "types": [
         "BlogPosting",
         "Organization",
@@ -233,7 +233,7 @@
       "description": "A custom screw quotation reflects the complete specification and order conditions. Understanding the cost drivers can make a design review more productive.",
       "titleCharacters": 55,
       "descriptionCharacters": 155,
-      "bodyWords": 797,
+      "bodyWords": 794,
       "types": [
         "BlogPosting",
         "Organization",
@@ -248,7 +248,7 @@
       "description": "Build a custom screw inspection plan one characteristic at a time: acceptance condition, method, stage, coverage and retained evidence, with worked rows.",
       "titleCharacters": 59,
       "descriptionCharacters": 153,
-      "bodyWords": 1006,
+      "bodyWords": 1003,
       "types": [
         "BlogPosting",
         "Organization",
@@ -278,7 +278,7 @@
       "description": "A high-strength steel fastener needs a coating decision that considers both corrosion and hydrogen exposure throughout processing.",
       "titleCharacters": 53,
       "descriptionCharacters": 130,
-      "bodyWords": 846,
+      "bodyWords": 843,
       "types": [
         "BlogPosting",
         "Organization",
@@ -308,7 +308,7 @@
       "description": "A shaft fit and a thread tolerance class control different interfaces. Write the required function clearly before deciding how the surfaces must be finished.",
       "titleCharacters": 55,
       "descriptionCharacters": 157,
-      "bodyWords": 808,
+      "bodyWords": 805,
       "types": [
         "BlogPosting",
         "Organization",
@@ -323,7 +323,7 @@
       "description": "Specify the drive profile, matching tool, finish and installed access together. A bit that fits a loose screw may still fail to engage inside the housing.",
       "titleCharacters": 53,
       "descriptionCharacters": 154,
-      "bodyWords": 866,
+      "bodyWords": 864,
       "types": [
         "BlogPosting",
         "Organization",
@@ -338,7 +338,7 @@
       "description": "Specify the complete bore, minimum remaining wall, internal edges and acceptance method. Use thread-root geometry and bore offset in the section review.",
       "titleCharacters": 53,
       "descriptionCharacters": 152,
-      "bodyWords": 910,
+      "bodyWords": 907,
       "types": [
         "BlogPosting",
         "Organization",
@@ -353,7 +353,7 @@
       "description": "Match the flange bearing face to the actual supporting surface. Compare the contact footprint, finish and grip length before replacing a separate washer.",
       "titleCharacters": 59,
       "descriptionCharacters": 153,
-      "bodyWords": 898,
+      "bodyWords": 895,
       "types": [
         "BlogPosting",
         "Organization",
@@ -368,7 +368,7 @@
       "description": "A hand-adjusted screw must be accessible, comfortable to grip and compatible with the required adjustment. Head texture alone does not define how the mechanism works.",
       "titleCharacters": 60,
       "descriptionCharacters": 166,
-      "bodyWords": 738,
+      "bodyWords": 735,
       "types": [
         "BlogPosting",
         "Organization",
@@ -383,7 +383,7 @@
       "description": "Choose a set-screw point by its contact with the mating part. Define allowable marking, adjustment and retention, then verify the complete joint.",
       "titleCharacters": 56,
       "descriptionCharacters": 145,
-      "bodyWords": 1262,
+      "bodyWords": 1260,
       "types": [
         "BlogPosting",
         "Organization",
@@ -398,7 +398,7 @@
       "description": "A T-head must enter, turn or slide inside the intended slot while retaining the required contact. The slot cross-section is therefore an essential part of the fastener RFQ.",
       "titleCharacters": 56,
       "descriptionCharacters": 172,
-      "bodyWords": 643,
+      "bodyWords": 642,
       "types": [
         "BlogPosting",
         "Organization",
@@ -413,7 +413,7 @@
       "description": "An eye-shaped end can belong to a linkage, a tensioning device or a lifting component. Similar appearance does not establish the same design requirements or approved use.",
       "titleCharacters": 56,
       "descriptionCharacters": 170,
-      "bodyWords": 654,
+      "bodyWords": 653,
       "types": [
         "BlogPosting",
         "Organization",
@@ -458,7 +458,7 @@
       "description": "An eccentric feature needs a clear reference axis. Without a datum scheme, two manufacturers can interpret an apparently simple offset drawing differently.",
       "titleCharacters": 55,
       "descriptionCharacters": 155,
-      "bodyWords": 635,
+      "bodyWords": 634,
       "types": [
         "BlogPosting",
         "Organization",
@@ -473,7 +473,7 @@
       "description": "Different threads at each end solve an interface problem but add an identification risk. Make each end clear on the drawing, inspection plan and packaging.",
       "titleCharacters": 59,
       "descriptionCharacters": 155,
-      "bodyWords": 702,
+      "bodyWords": 699,
       "types": [
         "BlogPosting",
         "Organization",
@@ -503,7 +503,7 @@
       "description": "A taper works against a corresponding surface. Its angle, axial position and relationship to the thread must be considered with the mating component.",
       "titleCharacters": 48,
       "descriptionCharacters": 149,
-      "bodyWords": 649,
+      "bodyWords": 648,
       "types": [
         "BlogPosting",
         "Organization",
@@ -518,7 +518,7 @@
       "description": "Combining a small locating pin with a screw can reduce separate components, but the locating and clamping functions still need distinct specifications.",
       "titleCharacters": 57,
       "descriptionCharacters": 151,
-      "bodyWords": 643,
+      "bodyWords": 642,
       "types": [
         "BlogPosting",
         "Organization",
@@ -533,7 +533,7 @@
       "description": "Several shoulders can locate several components. A clear dimension scheme explains which axial distances control the assembly and which are consequences of other dimensions.",
       "titleCharacters": 56,
       "descriptionCharacters": 173,
-      "bodyWords": 633,
+      "bodyWords": 632,
       "types": [
         "BlogPosting",
         "Organization",
@@ -563,7 +563,7 @@
       "description": "Thread rolling or cutting is a process choice; thread geometry and acceptance are product requirements. A complete RFQ states both clearly.",
       "titleCharacters": 54,
       "descriptionCharacters": 139,
-      "bodyWords": 861,
+      "bodyWords": 859,
       "types": [
         "BlogPosting",
         "Organization",
@@ -578,7 +578,7 @@
       "description": "A drilled cross hole creates entry and exit edges, and may intersect another feature. The RFQ should define those edges as carefully as the hole location.",
       "titleCharacters": 59,
       "descriptionCharacters": 154,
-      "bodyWords": 657,
+      "bodyWords": 656,
       "types": [
         "BlogPosting",
         "Organization",
@@ -593,7 +593,7 @@
       "description": "A coating belongs in the dimensional plan. The final fit must be evaluated in the condition that the customer receives, not only before surface treatment.",
       "titleCharacters": 53,
       "descriptionCharacters": 154,
-      "bodyWords": 703,
+      "bodyWords": 700,
       "types": [
         "BlogPosting",
         "Organization",
@@ -623,7 +623,7 @@
       "description": "A coating-family name does not define the complete supplied surface. Custom fastener RFQs should connect the coating system with fit, friction and acceptance requirements.",
       "titleCharacters": 60,
       "descriptionCharacters": 171,
-      "bodyWords": 753,
+      "bodyWords": 750,
       "types": [
         "BlogPosting",
         "Organization",
@@ -638,7 +638,7 @@
       "description": "Cleanliness is a technical requirement when contamination affects the assembly. Define what is removed, how it is measured and how it is protected.",
       "titleCharacters": 60,
       "descriptionCharacters": 147,
-      "bodyWords": 707,
+      "bodyWords": 704,
       "types": [
         "BlogPosting",
         "Organization",
@@ -668,7 +668,7 @@
       "description": "A preassembled screw is supplied as a small assembly. The washer, retention method and component sequence need the same control as the screw itself.",
       "titleCharacters": 60,
       "descriptionCharacters": 148,
-      "bodyWords": 712,
+      "bodyWords": 709,
       "types": [
         "BlogPosting",
         "Organization",
@@ -683,7 +683,7 @@
       "description": "Camera-based (CCD) inspection can check visible screw features when the image, setup and program match the requirement. It is one part of an acceptance plan.",
       "titleCharacters": 54,
       "descriptionCharacters": 157,
-      "bodyWords": 938,
+      "bodyWords": 935,
       "types": [
         "BlogPosting",
         "Organization",
@@ -713,7 +713,7 @@
       "description": "Inspection coverage should follow each characteristic and the acceptance plan. “Full inspection” alone leaves the method, features and evidence undefined.",
       "titleCharacters": 57,
       "descriptionCharacters": 154,
-      "bodyWords": 747,
+      "bodyWords": 746,
       "types": [
         "BlogPosting",
         "Organization",
@@ -728,7 +728,7 @@
       "description": "Thread acceptance begins with the specified thread system and fit. The gauge, supplied finish and inspection method should all refer to that same requirement.",
       "titleCharacters": 49,
       "descriptionCharacters": 158,
-      "bodyWords": 718,
+      "bodyWords": 715,
       "types": [
         "BlogPosting",
         "Organization",
@@ -743,7 +743,7 @@
       "description": "Tightening instructions belong to the joint, not the screw diameter. Friction, bearing surfaces and assembly method link tightening torque to clamp load.",
       "titleCharacters": 57,
       "descriptionCharacters": 153,
-      "bodyWords": 709,
+      "bodyWords": 706,
       "types": [
         "BlogPosting",
         "Organization",
@@ -981,7 +981,7 @@
       "description": "Define a custom T-slot bolt around the actual slot, entry path, rotation envelope and bearing face. Compare installed fit before releasing the head geometry.",
       "titleCharacters": 38,
       "descriptionCharacters": 157,
-      "bodyWords": 1199,
+      "bodyWords": 1196,
       "types": [
         "Organization",
         "BreadcrumbList",
@@ -996,7 +996,7 @@
       "description": "An eye or fork-style end connects a threaded shank to a pin or articulating joint. Discuss geometry, material, process and inspection requirements with ZUFEK.",
       "titleCharacters": 50,
       "descriptionCharacters": 158,
-      "bodyWords": 1068,
+      "bodyWords": 1063,
       "types": [
         "Organization",
         "BreadcrumbList",
@@ -1011,7 +1011,7 @@
       "description": "Drawing-defined ring and shank geometries for engineering review of lifting-related requirements.",
       "titleCharacters": 50,
       "descriptionCharacters": 97,
-      "bodyWords": 1101,
+      "bodyWords": 1096,
       "types": [
         "Organization",
         "BreadcrumbList",
@@ -1026,7 +1026,7 @@
       "description": "A bent shank and two threaded legs follow the dimensions of the pipe, frame or clamped component.",
       "titleCharacters": 33,
       "descriptionCharacters": 97,
-      "bodyWords": 1026,
+      "bodyWords": 1024,
       "types": [
         "Organization",
         "BreadcrumbList",
@@ -1041,7 +1041,7 @@
       "description": "A square tool interface or captured head supports application-specific access and anti-rotation needs.",
       "titleCharacters": 43,
       "descriptionCharacters": 102,
-      "bodyWords": 1042,
+      "bodyWords": 1038,
       "types": [
         "Organization",
         "BreadcrumbList",
@@ -1056,7 +1056,7 @@
       "description": "A round head and drawing-defined square neck provide an anti-rotation interface with the mating component.",
       "titleCharacters": 40,
       "descriptionCharacters": 106,
-      "bodyWords": 1039,
+      "bodyWords": 1036,
       "types": [
         "Organization",
         "BreadcrumbList",
@@ -1071,7 +1071,7 @@
       "description": "Define eccentric screws by the datum axis, offset centre and angular reference. Connect the adjustment envelope to machining setup and final inspection.",
       "titleCharacters": 49,
       "descriptionCharacters": 152,
-      "bodyWords": 1163,
+      "bodyWords": 1158,
       "types": [
         "Organization",
         "BreadcrumbList",
@@ -1086,7 +1086,7 @@
       "description": "Specify each end of a custom double-ended stud: thread system, handedness, usable engagement and identification. Coordinate wrench access, gauging and packaging.",
       "titleCharacters": 44,
       "descriptionCharacters": 161,
-      "bodyWords": 1248,
+      "bodyWords": 1245,
       "types": [
         "Organization",
         "BreadcrumbList",
@@ -1101,7 +1101,7 @@
       "description": "Drawing-defined fine pitches support adjustment and engagement requirements where a standard selection does not fit.",
       "titleCharacters": 49,
       "descriptionCharacters": 116,
-      "bodyWords": 1155,
+      "bodyWords": 1150,
       "types": [
         "Organization",
         "BreadcrumbList",
@@ -1116,7 +1116,7 @@
       "description": "Trapezoidal, buttress, high-low and compound thread arrangements require an explicit profile and matching part.",
       "titleCharacters": 53,
       "descriptionCharacters": 111,
-      "bodyWords": 1060,
+      "bodyWords": 1055,
       "types": [
         "Organization",
         "BreadcrumbList",
@@ -1131,7 +1131,7 @@
       "description": "Slotted, cut or relieved ends can be specified around the actual material and hole condition.",
       "titleCharacters": 51,
       "descriptionCharacters": 93,
-      "bodyWords": 1116,
+      "bodyWords": 1113,
       "types": [
         "Organization",
         "BreadcrumbList",
@@ -1146,7 +1146,7 @@
       "description": "A reduced or stepped shank introduces a deliberate change in section between functional features.",
       "titleCharacters": 50,
       "descriptionCharacters": 97,
-      "bodyWords": 997,
+      "bodyWords": 992,
       "types": [
         "Organization",
         "BreadcrumbList",
@@ -1161,7 +1161,7 @@
       "description": "A defined taper or conical surface establishes a locating, contact or sealing interface with a matching component.",
       "titleCharacters": 46,
       "descriptionCharacters": 114,
-      "bodyWords": 990,
+      "bodyWords": 985,
       "types": [
         "Organization",
         "BreadcrumbList",
@@ -1176,7 +1176,7 @@
       "description": "A local pin or locating extension combines a screw connection with a drawing-defined positioning feature.",
       "titleCharacters": 53,
       "descriptionCharacters": 105,
-      "bodyWords": 1017,
+      "bodyWords": 1012,
       "types": [
         "Organization",
         "BreadcrumbList",
@@ -1191,7 +1191,7 @@
       "description": "Two threaded ends and a larger central shoulder combine connection and axial location in one part.",
       "titleCharacters": 47,
       "descriptionCharacters": 98,
-      "bodyWords": 1000,
+      "bodyWords": 997,
       "types": [
         "Organization",
         "BreadcrumbList",
@@ -1206,7 +1206,7 @@
       "description": "A radial or transverse hole provides a specified passage for a pin, wire or other assembly element.",
       "titleCharacters": 51,
       "descriptionCharacters": 99,
-      "bodyWords": 984,
+      "bodyWords": 980,
       "types": [
         "Organization",
         "BreadcrumbList",
@@ -1221,7 +1221,7 @@
       "description": "Several diameters and locating faces fit a more complex stack of mating components. Discuss geometry, material, process and inspection requirements with ZUFEK.",
       "titleCharacters": 53,
       "descriptionCharacters": 159,
-      "bodyWords": 1011,
+      "bodyWords": 1007,
       "types": [
         "Organization",
         "BreadcrumbList",
@@ -1236,7 +1236,7 @@
       "description": "Drawing-specific press-in features can combine a threaded component with a sheet-metal attachment interface.",
       "titleCharacters": 47,
       "descriptionCharacters": 108,
-      "bodyWords": 988,
+      "bodyWords": 983,
       "types": [
         "Organization",
         "BreadcrumbList",
@@ -1391,7 +1391,7 @@
       "description": "Compare carbon steel, 10B21, SUS304/316, aluminum, copper, brass and titanium for custom screws, with condition-specific strength references and application guidance.",
       "titleCharacters": 59,
       "descriptionCharacters": 166,
-      "bodyWords": 1051,
+      "bodyWords": 1044,
       "types": [
         "Organization",
         "BreadcrumbList",
@@ -1447,7 +1447,7 @@
       "description": "Explore ZUFEK custom fasteners for automotive components, automation, electronics, energy equipment, tooling, security, fluid control and machinery.",
       "titleCharacters": 52,
       "descriptionCharacters": 148,
-      "bodyWords": 318,
+      "bodyWords": 310,
       "types": [
         "Organization",
         "BreadcrumbList",

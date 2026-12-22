@@ -86,7 +86,9 @@ function layoutProduct(parts,slug,url){
  if(type)links.push(['bench','Dimensions']);
  out.push(...crumbs,type?partHero(lead,type):addClass(hero,'studio'));
  const spec=take(parts,h=>h.includes('specification-panel'))[0];
- if(spec){links.push(['features','Features']);out.push(tour('features',kids(kids(spec)[0]).filter(h=>h.startsWith('<div')).map(h=>`<div class="step">${h.replace(/<span>\d+<\/span>/,'').replace(/^<div>|<\/div>$/g,'')}</div>`).join(''),type?image.replace(' fetchpriority="high"',' loading="lazy"').replace(/ loading="lazy"(?=[^>]* loading=)/,''):image.replace(' fetchpriority="high"',' loading="lazy"'),'tour-photo'));}
+ if(spec){links.push(['features','Features']);const steps=kids(kids(spec)[0]).filter(h=>h.startsWith('<div')).map(h=>`<div class="step">${h.replace(/<span>\d+<\/span>/,'').replace(/^<div>|<\/div>$/g,'')}</div>`).join('');
+  // Without a 3D part the photograph has just been shown at the top, so it is not repeated.
+  out.push(type?tour('features',steps,image.replace(' fetchpriority="high"',' loading="lazy"').replace(/ loading="lazy"(?=[^>]* loading=)/,''),'tour-photo'):`<section class="facts" id="features">${steps}</section>`);}
  for(const [test,id,name] of [[h=>/practical-section/.test(first(h)),'practical-interface','Interfaces'],[h=>/buyer-decision/.test(first(h)),'buyer-decision','Worked check']])
   for(const h of take(parts,test)){const [html,own]=withId(h,id),list=kids(html),figure=list.filter(x=>/^<figure/.test(x));links.push([own,name]);
    const wide=list.filter(x=>/responsive-table|table-scroll/.test(first(x))),copy=list.filter(x=>!figure.includes(x)&&!wide.includes(x));
@@ -170,7 +172,8 @@ export function layoutPages(pages){
   const next=area==='products'?layoutProduct(parts,slug,url):area==='capabilities'?layoutProcess(parts,slug,url,pages):area==='materials'?layoutTopic(parts,url,'material'):area==='industries'?layoutTopic(parts,url,'industry'):null;
   parts=next??layoutIndex(parts);
   const three=(area==='products'&&partTypes[slug])||(area==='capabilities'&&runs[slug]);
-  const body=parts.join('').replace(/<h1>([\s\S]*?)T-Slot/,'<h1>$1<span class="nb">T-Slot</span>').replace(/<h1>([\s\S]*?)<\/h1>/,(m,t)=>plain(t).length>38?m.replace('<h1>','<h1 class="long">'):m).replace(/(<a class="article-card"[^>]*href="([^"]+)"[^>]*>)(?!<img)/g,(m,open,href)=>{const c=covers[href];return c?`${open}<img src="${c[1]}-small.webp" width="560" height="374" alt="${c[2]}" loading="lazy" decoding="async">`:m;});
+  const fit=(html,width)=>html.replace(/ sizes="[^"]*"/g,` sizes="(max-width:1000px) 100vw, ${width}"`);
+  const body=parts.map(x=>/^<(?:div|section) class="[^"]*\b(?:scene|studio)\b/.test(x)?fit(x,'min(54vw, 900px)'):/^<section class="tour|class="article-visual/.test(x)?fit(x,'46vw'):/catalog-card/.test(x)?fit(x,'31vw').replaceAll('(max-width:1000px) 100vw','(max-width:1000px) 46vw'):x).join('').replace(/ ↗(?=<\/h[23]>)/g,'').replace(/<h1>([\s\S]*?)T-Slot/,'<h1>$1<span class="nb">T-Slot</span>').replace(/<h1>([\s\S]*?)<\/h1>/,(m,t)=>plain(t).length>38?m.replace('<h1>','<h1 class="long">'):m).replace(/(<a class="article-card"[^>]*href="([^"]+)"[^>]*>)(?!<img)/g,(m,open,href)=>{const c=covers[href];return c?`${open}<img src="${c[1]}-small.webp" width="560" height="374" alt="${c[2]}" loading="lazy" decoding="async">`:m;});
   html=html.replace(/<main id="main">[\s\S]*<\/main>/,()=>'<main id="main">'+body+'</main>')
    .replace(/(<link rel="stylesheet" href="\/responsive\.css[^>]*>)/,`$1${three?`<link rel="stylesheet" href="/home.css?v=${version('home.css')}">`:''}<link rel="stylesheet" href="/pages.css?v=${version('pages.css')}"><script src="/pages.js?v=${version('pages.js')}" defer></script>${three?`<script src="/part.js?v=${version('part.js')}" defer></script>`:''}`);
   pages[url]=html;fs.writeFileSync(path.join('static-site',url,'index.html'),html);if(url in runtime)runtime[url]=html;
