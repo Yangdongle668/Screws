@@ -29,17 +29,17 @@ function story(){
  // Flat dies: teeth face the part, the block runs across it.
  const sh=new T.Shape(),n=16,P=DONE.P,A=.62*P;sh.moveTo(6,0);sh.lineTo(0,0);for(let i=0;i<n;i++)for(const [q,x]of [[.1,0],[.42,-A],[.58,-A],[.9,0]])sh.lineTo(x,-(i+q)*P);sh.lineTo(0,-n*P);sh.lineTo(6,-n*P);
  const dg=new T.ExtrudeGeometry(sh,{depth:30,bevelEnabled:false});dg.translate(0,0,-15);const dies=[0,1].map(k=>{const m=new T.Mesh(dg,tool);m.rotation.y=k*Math.PI;part.add(m);return m});
- const steps=[...document.querySelectorAll('#steps li')],hero=$('.hero'),hint=$('.hint'),stage=$('.stage'),calls=$('#calls'),strike=$('#steps li:nth-child(2) h2'),svg=calls.querySelector('svg'),C=['#0a4aa3','#0a4aa3','#062a63','#062a63','#0a4aa3','#ffffff'].map(c=>new T.Color(c)),bg=new T.Color();
+ const steps=[...document.querySelectorAll('#steps li')],hero=$('.hero'),hint=$('.hint'),stage=$('.stage'),calls=$('#calls'),strike=$('#steps li:nth-child(2) h2'),svg=calls.querySelector('svg'),C=['#102c37','#102c37','#0b2029','#0b2029','#102c37','#fbfaf7'].map(c=>new T.Color(c)),bg=new T.Color();
  $('#rail').innerHTML=['Cut','Head','Thread','Finish','Inspect'].map((n,k)=>`<a href="#process" data-k="${k+1}"><i></i>${n}</a>`).join('');const rail=document.querySelectorAll('#rail i');$('#rail').onclick=e=>{const a=e.target.closest('a');if(a){e.preventDefault();go(+a.dataset.k)}};
  const box=$('#finish');box.innerHTML=['zinc','black','nickel'].map(swatch).join('');box.onclick=e=>{const b=e.target.closest('button');if(b){pick=b.dataset.v;press(box,pick)}};press(box,pick);
  // Poses: x, y (share of the view), length share of the view, axis turn, tilt toward the viewer.
- const wide=[[.15,-.1,.54,-1.33,.5],[.02,-.02,.52,-1.571,.14],[-.04,-.02,.46,-1.571,-.3],[.12,-.04,.5,-1.571,.24],[.12,.0,.5,-.98,.5],[.17,-.02,.5,-1.571,0]],
+ const wide=[[.16,-.07,.51,-1.33,.5],[.02,.02,.5,-1.571,.14],[-.04,.03,.43,-1.571,-.3],[.12,.03,.44,-1.571,.24],[.13,.03,.46,-.98,.5],[.18,.035,.45,-1.571,0]],
  tall=[[.02,-.02,1.02,-.8,.55],[0,.03,.8,-1.571,.14],[-.07,.03,.68,-1.571,-.3],[0,.03,.76,-1.571,.24],[.02,.05,.94,-.9,.5],[0,.03,.76,-1.571,0]];
  let t=0,last=-1,mix4=0;const cur=new T.Color(FINISH[pick].c);
  const labels=[['Ø'+(DONE.R*2).toFixed(1),'head'],['Ø'+DONE.rs*2,'sh'],['M8×1.25','th'],[(DONE.H+DONE.Ls+DONE.Ln+DONE.Lt).toFixed(1),'len']].map(([x])=>{const b=document.createElement('b');b.textContent=x;calls.append(b);return b});
  const V=new T.Vector3(),pt=(x,y)=>{V.set(x,y,0);part.localToWorld(V);V.project(v.cam);return[(V.x+1)/2*v.w,(1-V.y)/2*v.h]};
  return now=>{
-  const el=$('#story'),raw=clamp((scrollY-el.offsetTop)/(el.offsetHeight-innerHeight))*5.7,goal=raw;if(!v.on)return;v.size();
+  const el=$('#story'),raw=clamp((scrollY-el.offsetTop+head$.offsetHeight)/(el.offsetHeight-stage.offsetHeight))*5.7,goal=raw;if(!v.on)return;v.size();
   t=still||Math.abs(goal-t)<.0005?goal:mix(t,goal,.11);v.coast();
   // 0 finished, 0.35–1 back to a blank, 1.4–2.3 two strikes, 2.6–3.5 thread, 3.7–4.4 finish, 4.6–5 inspect
   const un=smooth(seg(t,.3,.95)),h1=smooth(seg(t,1.5,1.66)),h2=smooth(seg(t,1.95,2.1)),head=h1*.5+h2*.5,th=smooth(seg(t,2.72,3.4));
@@ -56,11 +56,11 @@ function story(){
   const near=smooth(seg(t,2.5,2.75))*(1-smooth(seg(t,3.42,3.62)));dies.forEach((d,k)=>{const q=k?-1:1;d.visible=near>0;d.position.set(q*(p.rp-p.amp/2+A+(1-near)*34+(1-th)*A*.5),screw.z0-k*P/2,q*(th-.5)*26)});
   // finish sweep, tip to head
   const fin=seg(t,3.72,4.2)*(1-seg(t,4.62,4.86));mat.sweep.value=t>3.6&&t<4.95?mix(screw.end-2,screw.top+2,fin):-1000;cur.lerp(new T.Color(FINISH[pick].c),still?1:.12);mat.to.value.copy(cur);mat.toR.value=FINISH[pick].r;
-  bg.copy(C[i]).lerp(C[Math.min(5,i+1)],smooth(seg(t-i,.45,.75)));stage.style.backgroundColor='#'+bg.getHexString();const light=t>4.6;stage.style.color=light?'#0b1626':'#fff';head$.classList.toggle('on',light||scrollY>el.offsetTop+el.offsetHeight-60);
+  bg.copy(C[i]).lerp(C[Math.min(5,i+1)],smooth(seg(t-i,.45,.75)));stage.style.backgroundColor='#'+bg.getHexString();const light=t>4.6;stage.style.color=light?'#17343e':'#fff';
   const show=(e,o)=>{e.style.opacity=o;e.style.visibility=o>.01?'visible':'hidden'};show(hero,1-seg(t,.08,.35));show(hint,1-seg(t,.05,.2));hero.style.transform=`translateY(${-seg(t,0,.4)*60}px)`;
   steps.forEach((e,k)=>{const c=k+1,o=seg(t,c-.55,c-.38)*(k===4?1:1-seg(t,c+.3,c+.43));show(e,o);e.style.transform=`translateY(${(1-seg(t,c-.55,c-.3))*36}px)`});
   // the title is upset by the same strikes as the head
-  strike.style.fontStretch=mix(75,112,head)+'%';strike.style.transform=`scaleY(${1-.12*Math.max(st(seg(t,1.55,1.75)),st(seg(t,2,2.2)))})`;strike.style.transformOrigin='0 100%';strike.style.width='max-content';
+  strike.style.fontWeight=Math.round(mix(200,600,head));strike.style.transform=`scaleY(${1-.12*Math.max(st(seg(t,1.55,1.75)),st(seg(t,2,2.2)))})`;strike.style.transformOrigin='0 100%';strike.style.width='max-content';
   rail.forEach((e,k)=>e.style.transform=`scaleX(${seg(t,k+.45,k+1.45)})`);
   const m=smooth(seg(t,4.95,5.3));calls.style.opacity=m;if(m>0){part.updateWorldMatrix(true,true);
    const k=s=>s,q=screw.p,top=q.H,e=screw.end,L=[[pt(q.R,q.H*.5),pt(-q.R,q.H*.5)],[pt(q.rs,-q.Ls/2),pt(-q.rs,-q.Ls/2)],[pt(q.rp+q.amp/2,screw.z0-q.Lt/2),pt(-q.rp-q.amp/2,screw.z0-q.Lt/2)]],gap=clamp(v.h*.07,34,70),[x1,yh]=pt(-q.R,top),[x2]=pt(-q.R,e),up=Math.min(...L.flat().map(z=>z[1])),lo=Math.max(...L.flat().map(z=>z[1]));let d='';
@@ -80,7 +80,7 @@ function bench(){
  const fit=()=>{const g=$('#dwg svg'),k=Math.min(g.clientWidth/g.dataset.w,g.clientHeight/g.dataset.h);g.style.setProperty('--fs',(small()?14:16)/k+'px')};new ResizeObserver(fit).observe($('#dwg'));
  types.onclick=e=>{const b=e.target.closest('button');if(b){st.type=b.dataset.v;change()}};$('#drive').onclick=e=>{const b=e.target.closest('button');if(b){st.drive=b.dataset.v;change()}};mats.onclick=e=>{const b=e.target.closest('button');if(b){st.mat=b.dataset.v;change()}};
  for(const k of ['m','t','s'])$('#'+k).oninput=e=>{st[k]=+e.target.value;change()};change();
- $('#use').onclick=()=>{const n=TYPES.find(x=>x[0]===st.type)[1];$('#msg').value=`${n} screw, M${st.m}×${pitchOf(st.m)}, thread length ${st.t} mm${$('#s').disabled?'':', shoulder length '+st.s+' mm'}, ${FINISH[st.mat].name.toLowerCase()}. Quantity: `;$('#quote').scrollIntoView();$('#msg').focus({preventScroll:true})};
+ $('#use').onclick=()=>{const n=TYPES.find(x=>x[0]===st.type)[1];$('#msg').value=`${(n).replace(/ screw$/,'')} screw, M${st.m}×${pitchOf(st.m)}, thread length ${st.t} mm${$('#s').disabled?'':', shoulder length '+st.s+' mm'}, ${FINISH[st.mat].name.toLowerCase()}. Quantity: `;$('#quote').scrollIntoView();$('#msg').focus({preventScroll:true})};
  return now=>{if(!v?.on)return;v.size();v.coast();if(!done){let k=still?1:clamp((now-t0)/520);done=k>=1;k=done?1:1-Math.pow(1-k,3)*Math.cos(k*5);p=lerp(from,to,k);if(done)p=to;screw.build(p)}
   col.lerp(new T.Color(FINISH[st.mat].c),still?1:.12);mat.color.copy(col);mat.roughness=mix(mat.roughness,FINISH[st.mat].r,.12);
   const [W,H]=v.world(),len=p.H+p.Ls+p.Ln+p.Lt,s=Math.min(W*.86/(len*.72+p.R*1.3),H*.88/(len*.5+p.R*1.9));rig.scale.setScalar(mix(rig.scale.x,s,still?1:.14));const a=.98;rig.rotation.set(.3,.62,a,'YXZ');screw.position.y=mix(screw.position.y,-(screw.top+screw.end)/2,still?1:.2);screw.rotation.y=v.spin+(still?0:now*.0003);v.r.render(v.scene,v.cam)}}
@@ -91,12 +91,12 @@ $('#ind').innerHTML=IND.map(([k,n],i)=>`<li${i?'':' class="on"'}><a href="https:
 const pickInd=e=>{const li=e.target.closest('li');if(!li||li.classList.contains('on'))return;const all=[...$('#ind').children];all.forEach(x=>x.classList.remove('was'));all.find(x=>x.classList.contains('on')).classList.replace('on','was');li.classList.add('on')};$('#ind').addEventListener('pointerover',pickInd);$('#ind').addEventListener('focusin',pickInd);
 const METALS=[['carbon-alloy-steel','Carbon and alloy steel','#7f8894'],['10b21-boron-steel','10B21 boron steel','#99a1aa'],['stainless-steel-304-316','Stainless 304 and 316','#c3cad1'],['aluminum-alloys','Aluminum alloys','#dde1e5'],['titanium-alloys','Titanium alloys','#a5a3a2'],['brass','Brass','#dcae4c'],['copper','Copper','#d08560']];
 $('#bars').innerHTML=METALS.map(([k,n,c])=>`<li style="--c:${c}"><a href="https://zufek.net/materials/${k}/"><b>${n}</b></a></li>`).join('');
-const LINKS={Products:[['products/shoulder-screws','Shoulder screws'],['products/captive-screws','Captive screws'],['products/security-screws','Security screws'],['products','All products']],Processes:[['capabilities/cold-heading','Cold heading'],['capabilities/threading','Threading'],['capabilities/surface-treatment','Surface treatment'],['capabilities/inspection','Inspection']],Resources:[['blog','Technical articles'],['guides','Guides'],['applications','Application studies'],['faq','FAQ']],Company:[['about','About'],['quality','Quality'],['request-a-quote','Request a quote'],['privacy','Privacy']]};
-$('#links').innerHTML=Object.entries(LINKS).map(([t,l])=>`<div><b>${t}</b>${l.map(([p,n])=>`<a href="https://zufek.net/${p}/">${n}</a>`).join('')}</div>`).join('');
 const drop=$('.drop'),file=$('#file');file.onchange=()=>$('#fn').textContent=file.files[0]?.name||'Drop a drawing here, or choose a file';for(const [n,o]of [['dragover',1],['dragleave',0],['drop',0]])drop.addEventListener(n,()=>drop.classList.toggle('over',!!o));
 $('form').onsubmit=e=>{e.preventDefault();$('#note').textContent='This is a design prototype, so nothing was sent.'};
-const head$=$('header');
-const go=k=>{const s=$('#story');scrollTo({top:(s.offsetHeight-innerHeight)*(k===5?5.5:k+.05)/5.7,behavior:still?'auto':'smooth'})};
-$('header nav [href="#process"]').onclick=e=>{if(document.body.classList.contains('flat'))return;e.preventDefault();go(1)};
+const head$=$('.site-header'),nav=$('.main-nav'),burger=$('.menu-toggle');
+burger.onclick=()=>burger.setAttribute('aria-expanded',nav.classList.toggle('open'));nav.addEventListener('click',e=>{if(e.target.closest('a')){nav.classList.remove('open');burger.setAttribute('aria-expanded',false)}});
+new ResizeObserver(()=>document.documentElement.style.setProperty('--hh',head$.offsetHeight+'px')).observe(head$);
+document.querySelectorAll('.nav-resources').forEach(p=>{const b=p.querySelector('button'),m=p.querySelector('.resource-menu'),set=o=>{m.hidden=!o;b.setAttribute('aria-expanded',o);requestAnimationFrame(()=>p.classList.toggle('is-open',o))},wide=()=>matchMedia('(min-width:1241px) and (hover:hover)').matches;b.onclick=()=>set(m.hidden);p.onpointerenter=()=>wide()&&set(true);p.onpointerleave=()=>wide()&&set(false);p.addEventListener('focusout',e=>{if(!p.contains(e.relatedTarget))set(false)});p.addEventListener('keydown',e=>{if(e.key==='Escape'){set(false);b.focus()}})});
+const go=k=>{const s=$('#story');scrollTo({top:s.offsetTop-head$.offsetHeight+(s.offsetHeight-$('.stage').offsetHeight)*(k===5?5.5:k+.05)/5.7,behavior:still?'auto':'smooth'})};
 let frames=[];for(const f of [story,bench])try{{const x=f();if(x)frames.push(x)}}catch(e){console.error(e)}
-const loop=now=>{frames.forEach(f=>f(now));const el=$('#story');head$.classList.toggle('bg',scrollY>el.offsetHeight-innerHeight+2);requestAnimationFrame(loop)};requestAnimationFrame(loop);
+const loop=now=>{frames.forEach(f=>f(now));requestAnimationFrame(loop)};requestAnimationFrame(loop);
