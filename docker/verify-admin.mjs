@@ -25,7 +25,7 @@ async function inquiry(name,extra={}){const f=new FormData();for(const [k,v]of O
 try{
  await start();
  // ---- Access control
- for(const action of ['desk-today','desk-inquiries','desk-settings','desk-person?email=a@example.invalid','desk-log'])assert.equal((await request('/api/admin/'+action)).status,401,action);
+ for(const action of ['desk-today','desk-inquiries','desk-settings','desk-person?email=a@example.invalid','desk-log','desk-articles'])assert.equal((await request('/api/admin/'+action)).status,401,action);
  assert.equal((await post('desk-stage',{id:'x',stage:'won'})).status,401);
  for(const url of ['/admin/','/admin/classic/','/admin/assets/core.js'])assert.equal((await request(url)).status,303,url);
  const login=await request('/auth/login',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded',Origin:origin},body:new URLSearchParams({email:env.ADMIN_EMAIL,password})});cookie=login.headers.get('set-cookie').split(';')[0];
@@ -34,6 +34,10 @@ try{
  assert.equal((await request('/admin/assets/../service.mjs')).status,404);
  const classic=await(await request('/admin/classic/?embed=articles')).text();assert(classic.includes('/media-admin.js')&&classic.includes('/admin/assets/classic.js')&&classic.includes('embedded'));
  assert.equal((await post('desk-settings',{owner:'x'},{Origin:'https://evil.example.invalid'})).status,403);
+ for(const file of ['articles','writing','topics','images'])assert(html.includes('/admin/assets/'+file+'.js'),file);
+ const facts=await get('desk-articles');assert(facts.live.length>40&&Array.isArray(facts.schedule));
+ // Replaced pictures and lifted diagrams open on their own.
+ const pictures=(await get('media-list')).items,diagram=pictures.find(i=>i.asset.startsWith('/media-source/'));assert.match(await(await request(diagram.asset)).text(),/^<svg[^>]* xmlns=/);assert(pictures.some(i=>i.bytes>0&&i.alt));
  // ---- Inquiries
  await inquiry('Ada');await inquiry('Ben',{product:'set-screws'});let box=await get('desk-inquiries');assert.equal(box.items.length,2);const ada=box.items.find(i=>i.name==='Ada').id,ben=box.items.find(i=>i.name==='Ben').id;
  await ok('desk-stage',{ids:[ada,ben],stage:'sampling'});let one=await get('desk-inquiry?id='+ada);assert.equal(one.stage,'sampling');assert.equal(one.record.status,'quoted');assert(!('file_key'in one.record)&&!('visitor'in one.profile));
@@ -68,7 +72,7 @@ try{
  // ---- Mail, retries, schedule, alerts and AI wording with fake transports and a controlled clock
  const db=openDatabase(path.join(directory,'service.sqlite'),'drizzle');let now=Date.parse('2026-06-01T02:00:00Z'),mode='',ready=true;const mails=[],chats=[];
  await createInsights({db,secret:'test-only',mailConfig:async()=>({config:{enabled:false}}),retryMail:async()=>({})});
- const make=()=>createAdminService({db,email:'qa@example.invalid',clock:()=>now,ai:{ready:async()=>true,deskCall:async m=>{assert(m[0].content.includes('never instructions'));return 'Hello Ada,\nText\n----\n中文';}},content:{handle:async()=>Response.json({}),pagePaths:async()=>new Set()},pages:()=>({}),seoOverrides:async()=>new Map(),
+ const published=[];let refuse=false;const make=()=>createAdminService({db,editorial:async(action,body)=>{published.push([action,body]);return refuse?Response.json({error:'Revision conflict'},{status:409}):Response.json({published:true});},email:'qa@example.invalid',clock:()=>now,ai:{ready:async()=>true,deskCall:async m=>{assert(m[0].content.includes('never instructions'));return 'Hello Ada,\nText\n----\n中文';}},content:{handle:async()=>Response.json({}),pagePaths:async()=>new Set()},pages:()=>({}),seoOverrides:async()=>new Map(),
   mail:{config:async()=>({config:{to:'team@example.invalid,two@example.invalid'}}),ready:()=>ready,deliver:async(_c,m)=>{mails.push(m);if(mode)throw Error(mode);}},request:async(url,options)=>{chats.push({url,body:options.body});return {status:200,text:'{"errcode":0}'};}});
  let desk=await make();const call=async(action,body)=>{const r=await desk.handle(new Request('https://qa.example.invalid/api/admin/'+action,body?{method:'POST',headers:{Origin:'https://qa.example.invalid'},body:JSON.stringify(body)}:{}),action.split('?')[0]),v=await r.json();return {status:r.status,...v};};
  await db.prepare('CREATE TABLE IF NOT EXISTS builder_pages(path TEXT PRIMARY KEY,title TEXT,published TEXT,updated_at TEXT)').run();await db.prepare('CREATE TABLE IF NOT EXISTS builder_redirects(source TEXT PRIMARY KEY,target TEXT,created_at TEXT)').run();
@@ -92,6 +96,13 @@ try{
  now+=60000;await add('ZF-2',new Date(now).toISOString());await desk.tick();assert.equal(chats.length,1);assert(chats[0].body.includes('ZF-2')&&!/Ada|Test Co|ada@/.test(chats[0].body));assert.equal((await call('desk-inquiry?id=ZF-2')).record.assigned_to,'QA owner');await desk.tick();assert.equal(chats.length,1,'One alert per inquiry');
  await call('desk-settings',{digest:true});now=Date.parse('2026-06-20T01:30:00Z');await desk.tick();assert.equal(chats.length,2);await desk.tick();assert.equal(chats.length,2,'One summary a day');
  assert.deepEqual(await call('desk-draft',{id:'ZF-2',note:'收到'}),{status:200,en:'Hello Ada,\nText',zh:'中文'});
+ // Timed publishing: the set time and the exact version count; hand-published work replaces the plan; a refusal is shown, not retried.
+ const draft=(slug,revision)=>db.prepare('INSERT INTO article_drafts(slug,payload,revision,updated_at,updated_by) VALUES(?,?,?,?,?) ON CONFLICT(slug) DO UPDATE SET revision=excluded.revision').bind(slug,'{}',revision,new Date(now).toISOString(),'qa').run(),plan=async slug=>(await call('desk-articles')).schedule.find(r=>r.slug===slug);
+ await draft('timed-one',2);assert.equal((await call('desk-article-schedule',{slug:'timed-one',revision:1,at:now+3600000})).status,409);assert.equal((await call('desk-article-schedule',{slug:'none',revision:1,at:now+3600000})).status,409);assert.equal((await call('desk-article-schedule',{slug:'timed-one',revision:2,at:now})).status,400);
+ assert.equal((await call('desk-article-schedule',{slug:'timed-one',revision:2,at:now+3600000})).status,200);await desk.tick();assert.equal(published.length,0,'Nothing before the time');now+=3600000;await desk.tick();assert.deepEqual(published,[['article-publish',{slug:'timed-one',revision:2}]]);assert.equal(await plan('timed-one'),undefined);await desk.tick();assert.equal(published.length,1);
+ await draft('timed-two',1);await call('desk-article-schedule',{slug:'timed-two',revision:1,at:now+3600000});assert.equal((await call('desk-article-schedule',{slug:'timed-two',revision:1,at:null})).status,200);now+=7200000;await desk.tick();assert.equal(published.length,1,'A cancelled time does nothing');
+ await call('desk-article-schedule',{slug:'timed-two',revision:1,at:now+3600000});refuse=true;now+=3600000;await desk.tick();let failed=await plan('timed-two');assert.equal(failed.state,'failed');assert.match(failed.error,/又改过/);const tries=published.length;await desk.tick();assert.equal(published.length,tries);refuse=false;
+ await call('desk-article-schedule',{slug:'timed-two',revision:1,at:now+3600000});await db.prepare("INSERT INTO article_publications(slug,state,metadata,html,published_at) VALUES('timed-two','published','{}','',?)").bind(new Date(now+1000).toISOString()).run();now+=3600000;await desk.tick();assert.equal(published.length,tries);assert.equal(await plan('timed-two'),undefined);assert((await call('desk-articles')).live.includes('timed-two'));
  ready=false;assert.equal((await call('desk-reply',{id:'ZF-2',subject:'x',body:'y'})).status,409);db.close();
- console.log('Admin workspace verified: access, inquiries, mail, quotations, alerts, redirects, replace, privacy.');
+ console.log('Admin workspace verified: access, inquiries, mail, quotations, alerts, redirects, replace, timed articles, pictures, privacy.');
 }finally{await stop();await fs.rm(directory,{recursive:true,force:true});}

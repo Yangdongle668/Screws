@@ -53,7 +53,7 @@ const content=await createContentService({db,render:pathname=>api.staticResponse
 const contentTimer=setInterval(()=>void content.tick().catch(()=>{}),2000);contentTimer.unref();
 const builder=await createBuilderService({db,data,origin:buildOrigin,publicRoot,staticResponse:api.staticResponse,withTextEdits:content.transform});
 const seoOverrides=async()=>new Map((await db.prepare("SELECT key,value FROM site_settings WHERE key LIKE 'seo:page:%'").all()).results.map(r=>[r.key.slice(9),JSON.parse(r.value)]));
-const desk=await createAdminService({db,email,ai,content,pages:()=>api.contentPages,seoOverrides,mail:{config:api.loadMailConfig,ready:api.mailConfigured,deliver:api.deliverMail}});
+const desk=await createAdminService({db,email,ai,content,editorial:aiEditorial,pages:()=>api.contentPages,seoOverrides,mail:{config:api.loadMailConfig,ready:api.mailConfigured,deliver:api.deliverMail}});
 const attempts=new Map();
 const cookie=request=>{const name=sessionCookieName(new URL(request.url));return (request.headers.get('cookie')||'').split(';').map(x=>x.trim()).find(x=>x.startsWith(name+'='))?.slice(name.length+1);};
 const types={'.woff2':'font/woff2','.jpg':'image/jpeg','.jpeg':'image/jpeg','.csv':'text/csv; charset=utf-8','.xsl':'application/xslt+xml; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.svg':'image/svg+xml','.webp':'image/webp','.png':'image/png','.txt':'text/plain; charset=utf-8','.ico':'image/x-icon','.json':'application/json; charset=utf-8'};
@@ -69,7 +69,7 @@ async function adminRequest(request,action){
  if(action.startsWith('paa-'))return paa.handle(request,action);  if(action.startsWith('gsc-'))return gsc.handle(request,action);  if(action.startsWith('studio-'))return studio.handle(request,action);
  if(action==='inquiries'&&request.method==='GET')return insights.handle(request,'crm-inquiries');
  if(action.startsWith('traffic-')||action.startsWith('crm-'))return insights.handle(request,action);
- if(action==='backup'&&request.method==='GET')return api.backupResponse(['traffic_hits','crm_profiles','desk_state','desk_messages','desk_quotes','desk_templates','desk_customers','desk_log']);
+ if(action==='backup'&&request.method==='GET')return api.backupResponse(['traffic_hits','crm_profiles','desk_state','desk_messages','desk_quotes','desk_templates','desk_customers','desk_schedule','desk_log']);
  if(action==='export'&&request.method==='GET')return insights.handle(request,'crm-export');
  if(action==='recovery-status'&&request.method==='GET')return Response.json(await recovery.status(),{headers:{'Cache-Control':'no-store'}});
  if(action==='recovery-retry'&&request.method==='POST'){if(request.headers.get('origin')!==new URL(request.url).origin)return new Response('Forbidden',{status:403});await recovery.replay();return Response.json(await recovery.status(),{headers:{'Cache-Control':'no-store'}});}

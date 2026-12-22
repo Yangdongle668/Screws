@@ -7,6 +7,8 @@ let sharp;try{sharp=require('/opt/zufek-media/node_modules/sharp');}catch{sharp=
 const basePage=p=>p.replace(/^\/(de|es|fr|it|zh)(?=\/)/,'');
 const family=p=>p.replace(/-small(?=\.[^.]+$)/,'');
 const json=(value,status=200)=>Response.json(value,{status,headers:{'Cache-Control':'no-store'}});
+// a diagram lifted out of a page needs its own namespace to open as a picture
+const standalone=svg=>/^<svg[^>]*\sxmlns=/.test(svg)?svg:svg.replace('<svg','<svg xmlns="http://www.w3.org/2000/svg"');
 export async function createMediaService({db,data,publicRoot,index}){
  await db.prepare('CREATE TABLE IF NOT EXISTS media_versions (id TEXT PRIMARY KEY, asset TEXT NOT NULL, scope TEXT NOT NULL, created_at TEXT NOT NULL, width INTEGER NOT NULL, height INTEGER NOT NULL, alt TEXT NOT NULL, fit TEXT NOT NULL)').run();
  await db.prepare('CREATE TABLE IF NOT EXISTS media_active (asset TEXT NOT NULL, scope TEXT NOT NULL, version TEXT, revision INTEGER NOT NULL DEFAULT 0, PRIMARY KEY(asset,scope))').run();
@@ -44,7 +46,7 @@ export async function createMediaService({db,data,publicRoot,index}){
     if(!['jpeg','png','webp','avif','heif','tiff','gif','svg'].includes(meta.format))throw Error('图片格式无法转换，请使用JPG、PNG、WebP、AVIF或SVG');
     const fit=get('fit')==='cover'?'cover':'inside';
     const position=['centre','north','south','east','west'].includes(get('position'))?get('position'):'centre';
-    let target={};if(fit==='cover'){const original=await sharp(item.inline?Buffer.from(item.inline[0]):path.join(publicRoot,asset)).metadata();target={width:Math.min(original.width||1600,2400),height:Math.min(original.height||1200,2400),fit:'cover',position};}else target={width:2400,height:2400,fit:'inside',withoutEnlargement:true};
+    let target={};if(fit==='cover'){const original=await sharp(item.inline?Buffer.from(standalone(item.inline[0])):path.join(publicRoot,asset)).metadata();target={width:Math.min(original.width||1600,2400),height:Math.min(original.height||1200,2400),fit:'cover',position};}else target={width:2400,height:2400,fit:'inside',withoutEnlargement:true};
     const large=await image.rotate().resize(target).webp({quality:88}).toBuffer({resolveWithObject:true});
     const small=await sharp(large.data).resize({width:640,withoutEnlargement:true}).webp({quality:84}).toBuffer();
     id=randomUUID();await fs.writeFile(path.join(directory,id+'.webp'),large.data,{flag:'wx'});await fs.writeFile(path.join(directory,id+'-small.webp'),small,{flag:'wx'});
@@ -61,7 +63,7 @@ export async function createMediaService({db,data,publicRoot,index}){
  async function serve(request){
   const pathname=new URL(request.url).pathname;
   const global=(await active()).find(s=>s.asset===family(pathname)&&s.scope==='*');if(global)return new Response(null,{status:302,headers:{Location:url(global.version,pathname!==family(pathname)),'Cache-Control':'no-cache'}});
-  const source=catalog.get(pathname);if(source?.inline)return new Response(source.inline[0],{headers:{'Content-Type':'image/svg+xml','Content-Security-Policy':"default-src 'none'; style-src 'unsafe-inline'",'Cache-Control':'no-cache'}});
+  const source=catalog.get(pathname);if(source?.inline)return new Response(standalone(source.inline[0]),{headers:{'Content-Type':'image/svg+xml','Content-Security-Policy':"default-src 'none'; style-src 'unsafe-inline'",'Cache-Control':'no-cache'}});
   const match=pathname.match(/^\/media\/([a-f0-9-]{36})(-small)?\.webp$/);if(!match)return null;
   try{const bytes=await fs.readFile(path.join(directory,match[1]+(match[2]||'')+'.webp'));return new Response(request.method==='HEAD'?null:bytes,{headers:{'Content-Type':'image/webp','Cache-Control':'public,max-age=31536000,immutable','X-Content-Type-Options':'nosniff'}});}catch{return new Response('Not found',{status:404});}
  }

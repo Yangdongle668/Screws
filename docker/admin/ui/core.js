@@ -1,4 +1,4 @@
-// Shared helpers, menu, data loading and event wiring. Screens live in customers.js, site.js, numbers.js and setup.js.
+// Shared helpers, menu, data loading and event wiring. Each other file holds the screens of one part of the menu.
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],app=$('#app'),dlg=$('#dlg');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
 const ms=t=>typeof t==='number'?t:Date.parse(t);
@@ -10,23 +10,26 @@ const regions=new Intl.DisplayNames(['zh-CN'],{type:'region'}),land=c=>{if(!c||c
 const label=s=>String(s||'').replace(/-/g,' ').replace(/^./,c=>c.toUpperCase());
 const S={view:'',data:{},sel:[],flt:{},badges:{},box:'active',stage:'',pages:{}};
 const V={},L={},D={},C={},I={},after=[];
-const FRAMES={'articles':'articles','articles-workshop':'studio','articles-jobs':'ai','articles-topics':'paa','images':'media','site-text':'content','setup-mailmore':'mail'};
+const FRAMES={'site-text':'content','setup-mailmore':'mail'};
 const MENU=[
 ['today','今天'],
 ['inquiries','询盘',[['','收件箱'],['board','看板'],['customers','客户'],['quotes','报价单'],['templates','回复模板'],['queue','发信记录']]],
 ['site','网站',[['','页面'],['text','文字修改'],['replace','全站替换'],['redirects','跳转']]],
-['articles','文章',[['','全部文章'],['workshop','文章工坊'],['jobs','AI 任务和设置'],['topics','选题']]],
+['articles','文章',[['','全部文章'],['workshop','文章工坊'],['jobs','AI 任务'],['topics','选题']]],
 ['images','图片'],
 ['seo','搜索优化',[['','页面体检'],['queries','搜索表现'],['similar','内容重复'],['files','robots 和 AI 说明']]],
 ['numbers','数据',[['','概况'],['live','实时'],['visits','访问记录'],['funnel','询盘转化']]],
 ['setup','设置',[['','发信'],['alerts','通知和自动化'],['log','操作记录'],['privacy','隐私请求'],['backup','备份']]]];
 const base=v=>v.split('-')[0];
-class ApiError extends Error{constructor(m,status){super(m);this.status=status}}
+class ApiError extends Error{constructor(m,status,data={}){super(m);this.status=status;this.data=data}}
+// article checks answer in English; say it in Chinese here
+const SAY={'Use sections with a heading and body.':'每一节都要有标题和正文','Include an article introduction.':'还没有写引言','Related links need an existing page and descriptive anchor.':'站内链接要写显示文字，并选一个已有的页面','Check article keywords.':'检查一下搜索词，最多 20 个','Existing article route cannot change':'文章保存后网址不能再改','Check social metadata.':'分享标题和简介不完整','Check schema content.':'结构化数据主题不完整'};
+const inZh=m=>!m?'':/[\u3400-\u9fff]/.test(m)?m:/ENOTFOUND|ECONNREFUSED|ECONNRESET|ETIMEDOUT|fetch failed/.test(m)?'连不上对方的服务器，请稍后再试':SAY[m]||window.ZufekAdmin?.error(m)||m;
 async function api(action,body,method){
  let r;try{r=await fetch('/api/admin/'+action,body||method?{method:method||'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body||{})}:{cache:'no-store'})}catch{throw new ApiError('连不上服务器，请检查网络后重试',0)}
  if(r.status===401){location.href='/auth/login';throw new ApiError('登录已过期',401)}
  let v={};try{v=await r.json()}catch{}
- if(!r.ok||v.error)throw new ApiError(v.error||'操作没有完成（'+r.status+'）',r.status);return v;
+ if(!r.ok||v.error&&!v.id)throw new ApiError(inZh(v.error||'操作没有完成（'+r.status+'）'),r.status,v);return v;
 }
 let tt;
 const toast=(m,undo)=>{const t=$('#toast');t.innerHTML='<span>'+esc(m)+'</span>'+(undo?'<button>撤回</button>':'');const b=$('button',t);if(b)b.onclick=async()=>{t.classList.remove('on');await attempt(undo);await reload()};t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),undo?7000:3600)};
@@ -54,7 +57,7 @@ const badges=async()=>{try{S.badges=await api('desk-badges');menu()}catch{}};
 D.more=()=>show(`<h2>全部功能</h2><div class="all">${MENU.map(([k,t,s])=>`<div><a href="#${k}" data-do="go:${k}">${t}</a>${(s||[]).filter(x=>x[0]).map(([a,n])=>`<a href="#${k}-${a}" data-do="go:${k}-${a}">${n}</a>`).join('')}</div>`).join('')}</div><div class="btns" style="margin-top:20px"><a class="btn" href="/admin/builder/">可视化编辑器</a><a class="btn" href="/admin/classic/">旧版后台</a><form method="post" action="/auth/logout"><button class="btn">退出</button></form></div>`);
 // earlier screens stay loaded once opened, so unsaved work in them survives switching screens
 const frame=v=>{const box=$('#frames'),name=FRAMES[v];let f=$(`iframe[data-name="${name}"]`,box);if(!f){f=document.createElement('iframe');f.dataset.name=name;f.title=MENU.flatMap(([k,t,s])=>(s||[['',t]]).map(([a,n])=>[a?k+'-'+a:k,n])).find(r=>r[0]===v)?.[1]||'旧版功能';f.src='/admin/classic/?embed='+name;box.append(f)}$$('iframe',box).forEach(i=>i.hidden=i!==f)};
-const draw=()=>{const ys=$$('[data-keep]',app).map(e=>[e.dataset.keep,e.scrollTop]),y=app.scrollTop;app.innerHTML=V[S.view](S.data[S.view]);app.classList.toggle('full',!!$('.inq,.duo',app));app.scrollTop=y;ys.forEach(([k,t])=>{const e=$(`[data-keep="${k}"]`);if(e)e.scrollTop=t});after.forEach(f=>f())};
+const draw=()=>{const ys=$$('[data-keep]',app).map(e=>[e.dataset.keep,e.scrollTop]),y=app.scrollTop,op=$$('details[data-k][open]',app).map(e=>e.dataset.k);app.innerHTML=V[S.view](S.data[S.view]);app.classList.toggle('full',!!$('.inq,.duo,.wrt',app));app.scrollTop=y;op.forEach(k=>{const e=$(`details[data-k="${k}"]`,app);if(e)e.open=true});ys.forEach(([k,t])=>{const e=$(`[data-keep="${k}"]`);if(e)e.scrollTop=t});after.forEach(f=>f())};
 let turn=0;
 const reload=async()=>{const v=S.view,n=++turn;if(FRAMES[v]||!V[v])return;try{const d=L[v]?await L[v]():{};if(n!==turn||v!==S.view)return;S.data[v]=d;draw()}catch(e){if(n===turn&&v===S.view)app.innerHTML=pad(`<p class="empty">${esc(e.message)}</p><div class="btns" style="justify-content:center">${btn('重试','reload')}</div>`)}};
 D.reload=()=>reload();

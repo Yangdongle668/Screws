@@ -24,9 +24,9 @@ const TEMPLATES=[
  ['样品交期说明','含模具打样一般约 10–15 天，具体以技术评审和报价确认为准。','Hello {name},\n\nTooling and samples typically take about 10–15 days. The confirmed date follows our technical review and comes with the quotation.'],
  ['报价后跟进','想确认报价是否收到，有没有需要调整的地方。','Hello {name},\n\nI wanted to check that our quotation for the {part} reached you, and whether anything needs to change.'],
  ['暂时做不了','这款目前不适合我们做，说明原因并感谢。','Hello {name},\n\nThank you for sending the {part}. After review we do not think we are the right source for this part, and we would rather tell you early.']];
-const ACTIONS={'inquiries':'更新了询盘','notes':'记了一条备注','record':'删除了询盘','desk-stage':'移动了询盘阶段','desk-update':'更新了询盘','desk-reply':'写了回复','desk-message-cancel':'取消了一封邮件','desk-message-retry':'重发了邮件','crm-update':'调整了询盘分类','crm-mail-retry':'重发了询盘通知','retry':'重发了询盘通知','desk-quote-save':'保存了报价单','desk-quote-send':'发出了报价单','desk-quote-state':'更新了报价结果','desk-quote-delete':'删除了报价单','desk-template-save':'保存了回复模板','desk-template-delete':'删除了回复模板','desk-customer-note':'更新了客户备注','desk-settings':'修改了自动化设置','desk-channel':'修改了通知渠道','desk-channel-test':'测试了通知渠道','desk-redirect-save':'添加了跳转','desk-redirect-delete':'删除了跳转','desk-replace':'做了全站替换','desk-replace-undo':'撤回了全站替换','mail-settings':'修改了发信设置','mail-test':'发了测试邮件','traffic-settings':'修改了访问统计设置','seo-page':'修改了页面标题或描述','seo-settings':'修改了 robots 设置','seo-reset':'恢复了默认 robots','seo-restore':'恢复了旧的 robots','article-save':'保存了文章草稿','article-publish':'发布了文章','article-withdraw':'下线了文章','content-save':'保存了页面文字','content-publish':'发布了页面文字','content-restore':'恢复了页面文字','content-reset':'重置了页面文字','media-upload':'更换了图片','media-restore':'恢复了图片','builder-save':'保存了页面草稿','builder-publish':'发布了页面','builder-create':'新建了页面','builder-move':'改了页面网址','builder-unpublish':'撤下了页面','builder-restore':'恢复了页面版本','builder-discard':'放弃了页面改动','builder-globals':'改了公共区块','builder-upload':'上传了图片','builder-plugin':'开关了插件','ai-settings':'修改了 AI 设置','ai-enqueue':'新建了 AI 任务','ai-publish':'批准发布 AI 文章','ai-delete':'删除了 AI 任务','studio-create':'新建了工坊文章','studio-approve':'批准了工坊文章','studio-discard':'放弃了工坊文章','studio-config':'修改了工坊设置','paa-settings':'修改了选题设置','paa-run':'开始了选题采集','gsc-settings':'修改了搜索数据设置','gsc-sync':'同步了搜索数据','login':'登录了后台','login-failed':'登录失败'};
+const ACTIONS={'inquiries':'更新了询盘','notes':'记了一条备注','record':'删除了询盘','desk-stage':'移动了询盘阶段','desk-update':'更新了询盘','desk-reply':'写了回复','desk-message-cancel':'取消了一封邮件','desk-message-retry':'重发了邮件','crm-update':'调整了询盘分类','crm-mail-retry':'重发了询盘通知','retry':'重发了询盘通知','desk-quote-save':'保存了报价单','desk-quote-send':'发出了报价单','desk-quote-state':'更新了报价结果','desk-quote-delete':'删除了报价单','desk-template-save':'保存了回复模板','desk-template-delete':'删除了回复模板','desk-customer-note':'更新了客户备注','desk-settings':'修改了自动化设置','desk-channel':'修改了通知渠道','desk-channel-test':'测试了通知渠道','desk-redirect-save':'添加了跳转','desk-redirect-delete':'删除了跳转','desk-replace':'做了全站替换','desk-replace-undo':'撤回了全站替换','mail-settings':'修改了发信设置','mail-test':'发了测试邮件','traffic-settings':'修改了访问统计设置','seo-page':'修改了页面标题或描述','seo-settings':'修改了 robots 设置','seo-reset':'恢复了默认 robots','seo-restore':'恢复了旧的 robots','article-save':'保存了文章草稿','article-publish':'发布了文章','article-withdraw':'下线了文章','article-restore':'恢复了文章旧稿','article-rollback-release':'回滚了文章','desk-article-schedule':'改了文章的定时发布','ai-article-audit':'让 AI 检查了文章','ai-review':'审核了 AI 稿件','ai-publish-current':'批准发布当前草稿','studio-save-text':'改了工坊稿件','studio-copyscape-settings':'修改了查重设置','paa-seeds':'改了采集关键词','content-save':'保存了页面文字','content-publish':'发布了页面文字','content-restore':'恢复了页面文字','content-reset':'重置了页面文字','media-upload':'更换了图片','media-restore':'恢复了图片','builder-save':'保存了页面草稿','builder-publish':'发布了页面','builder-create':'新建了页面','builder-move':'改了页面网址','builder-unpublish':'撤下了页面','builder-restore':'恢复了页面版本','builder-discard':'放弃了页面改动','builder-globals':'改了公共区块','builder-upload':'上传了图片','builder-plugin':'开关了插件','ai-settings':'修改了 AI 设置','ai-enqueue':'新建了 AI 任务','ai-publish':'批准发布 AI 文章','ai-delete':'删除了 AI 任务','studio-create':'新建了工坊文章','studio-approve':'批准了工坊文章','studio-discard':'放弃了工坊文章','studio-config':'修改了工坊设置','paa-settings':'修改了选题设置','paa-run':'开始了选题采集','gsc-settings':'修改了搜索数据设置','gsc-sync':'同步了搜索数据','login':'登录了后台','login-failed':'登录失败'};
 
-export async function createAdminService({db,email,ai,content,mail,pages,seoOverrides,request:send=publicRequest,clock=()=>Date.now()}){
+export async function createAdminService({db,email,ai,content,mail,editorial,pages,seoOverrides,request:send=publicRequest,clock=()=>Date.now()}){
  for(const sql of [
   'CREATE TABLE IF NOT EXISTS desk_state (id TEXT PRIMARY KEY REFERENCES inquiries(id) ON DELETE CASCADE, stage TEXT NOT NULL DEFAULT \'\', translation TEXT NOT NULL DEFAULT \'\', updated_at TEXT NOT NULL)',
   'CREATE TABLE IF NOT EXISTS desk_messages (id TEXT PRIMARY KEY, inquiry_id TEXT NOT NULL REFERENCES inquiries(id) ON DELETE CASCADE, quote_id TEXT NOT NULL DEFAULT \'\', recipient TEXT NOT NULL, subject TEXT NOT NULL, body TEXT NOT NULL, state TEXT NOT NULL, send_at INTEGER NOT NULL, attempts INTEGER NOT NULL DEFAULT 0, error TEXT NOT NULL DEFAULT \'\', created_at TEXT NOT NULL, sent_at TEXT)',
@@ -40,6 +40,7 @@ export async function createAdminService({db,email,ai,content,mail,pages,seoOver
   'CREATE TABLE IF NOT EXISTS desk_missing (path TEXT PRIMARY KEY, hits INTEGER NOT NULL, first_at TEXT NOT NULL, last_at TEXT NOT NULL, hidden INTEGER NOT NULL DEFAULT 0)',
   'CREATE TABLE IF NOT EXISTS desk_alerts (id TEXT PRIMARY KEY, channel TEXT NOT NULL, body TEXT NOT NULL, state TEXT NOT NULL, attempts INTEGER NOT NULL DEFAULT 0, next_at INTEGER NOT NULL, error TEXT NOT NULL DEFAULT \'\', created_at TEXT NOT NULL)',
   'CREATE TABLE IF NOT EXISTS desk_replaces (id TEXT PRIMARY KEY, at TEXT NOT NULL, find TEXT NOT NULL, replacement TEXT NOT NULL, pages TEXT NOT NULL, undone INTEGER NOT NULL DEFAULT 0)',
+  "CREATE TABLE IF NOT EXISTS desk_schedule (slug TEXT PRIMARY KEY, revision INTEGER NOT NULL, send_at INTEGER NOT NULL, state TEXT NOT NULL DEFAULT 'waiting', error TEXT NOT NULL DEFAULT '', created_at TEXT NOT NULL)",
   'CREATE TABLE IF NOT EXISTS desk_settings (key TEXT PRIMARY KEY, value TEXT NOT NULL)'])await db.prepare(sql).run();
  const at=()=>new Date(clock()).toISOString();
  const all=async(sql,...values)=>(await db.prepare(sql).bind(...values).all()).results;
@@ -267,6 +268,33 @@ export async function createAdminService({db,email,ai,content,mail,pages,seoOver
  let similar;
  async function health(){return auditPages(pages(),await seoOverrides());}
 
+ // ---- Articles: visits, the inquiries that followed, and timed publishing -------------------
+ const ARTICLE="(path LIKE '/blog/%/' OR path LIKE '/guides/%/' OR path LIKE '/industry-insights/%/')";
+ async function articleFacts(){
+  const since=new Date(clock()-30*86400000).toISOString();
+  // Pages shipped with the site are online unless withdrawn; everything else is online once published.
+  const state=new Map((await all('SELECT slug,state FROM article_publications')).map(r=>[r.slug,r.state])),live=new Set(Object.keys(pages()).filter(p=>/^\/(blog|guides|industry-insights)\/[a-z0-9-]+\/$/.test(p)).map(p=>p.split('/')[2]));
+  for(const [slug,s]of state)if(s==='published')live.add(slug);else live.delete(slug);
+  return {live:[...live],hits:Object.fromEntries((await all('SELECT path,COUNT(*) AS n FROM traffic_hits WHERE at>=? AND is_bot=0 AND '+ARTICLE+' GROUP BY path',since)).map(r=>[r.path,r.n])),
+   inquiries:Object.fromEntries((await all("SELECT t.path,COUNT(DISTINCT p.inquiry_id) AS n FROM crm_profiles p JOIN inquiries i ON i.id=p.inquiry_id JOIN traffic_hits t ON t.visitor=p.visitor AND t.at<=i.created_at WHERE p.visitor<>'' AND COALESCE(p.classification,'active')<>'spam' AND "+ARTICLE.replaceAll('path','t.path')+' GROUP BY t.path')).map(r=>[r.path,r.n])),
+   schedule:(await all('SELECT slug,revision,send_at,state,error FROM desk_schedule ORDER BY send_at'))};
+ }
+ async function schedule(b){
+  const slug=line(b.slug,120,'文章');if(b.at===null){await run('DELETE FROM desk_schedule WHERE slug=?',slug);return {saved:true};}
+  const draft=await first('SELECT revision FROM article_drafts WHERE slug=?',slug);if(!draft)throw new Problem('请先保存这篇文章',409);if(draft.revision!==b.revision)throw new Problem('文章已经改过，请重新打开再定时间',409);
+  if(!Number.isInteger(b.at)||b.at<clock()+60000||b.at>clock()+366*86400000)throw new Problem('时间要选在一年以内的以后');
+  await run("INSERT INTO desk_schedule VALUES(?,?,?,'waiting','',?) ON CONFLICT(slug) DO UPDATE SET revision=excluded.revision,send_at=excluded.send_at,state='waiting',error='',created_at=excluded.created_at",slug,b.revision,b.at,at());return {saved:true};
+ }
+ async function publishDue(){
+  for(const row of await all("SELECT * FROM desk_schedule WHERE state='waiting' AND send_at<=? ORDER BY send_at LIMIT 5",clock())){
+   // Publishing or withdrawing by hand after the time was set replaces the plan.
+   const live=await first('SELECT state,published_at FROM article_publications WHERE slug=?',row.slug);if(live?.published_at>row.created_at){await run('DELETE FROM desk_schedule WHERE slug=?',row.slug);continue;}
+   const step=async(action,body)=>{const r=await editorial(action,body),v=await r.json().catch(()=>({}));if(!r.ok)throw new Problem(r.status===409&&!/[\u3400-\u9fff]/.test(v.error||'')?'定好时间后文章又改过，没有发布':/[\u3400-\u9fff]/.test(v.error||'')?v.error:'文章内容没有通过检查');};
+   try{if(live?.state==='published')await step('article-capture-release',{slug:row.slug});await step('article-publish',{slug:row.slug,revision:row.revision});await run('DELETE FROM desk_schedule WHERE slug=? AND revision=?',row.slug,row.revision);await audit('article-publish',row.slug);}
+   catch(error){await run("UPDATE desk_schedule SET state='failed',error=? WHERE slug=? AND revision=?",error instanceof Problem?error.message:'发布没有完成',row.slug,row.revision);}
+  }
+ }
+
  // ---- Privacy requests ---------------------------------------------------------------------
  async function person(value){const who=line(value??'',254,'邮箱').toLowerCase();if(!/^\S+@\S+\.\S+$/.test(who))throw new Problem('请填写完整的邮箱');return all('SELECT id,name,company,product,created_at,file_name FROM inquiries WHERE lower(email)=? ORDER BY created_at',who);}
 
@@ -284,14 +312,14 @@ export async function createAdminService({db,email,ai,content,mail,pages,seoOver
   return {fresh,newTotal:(await first("SELECT COUNT(*) AS n"+JOIN+" WHERE i.status='new' AND COALESCE(c.classification,'active')='active'")).n,due,failed,quotes:open,days,drafts,missing:(await first('SELECT COUNT(*) AS n,COALESCE(SUM(hits),0) AS hits FROM desk_missing WHERE hidden=0 AND last_at>=? AND path NOT IN (SELECT source FROM builder_redirects)',new Date(clock()-7*86400000).toISOString())),log:await log(6),mailReady:await mailReady(),quoteDays:s.quoteDays};
  }
  const log=async(limit=100,before='9999')=>(await all('SELECT * FROM desk_log WHERE at<? ORDER BY at DESC,rowid DESC LIMIT ?',before,limit)).map(r=>({at:r.at,label:ACTIONS[r.action]||r.action,target:r.target}));
- const badges=async()=>({inquiries:(await first("SELECT COUNT(*) AS n"+JOIN+" WHERE i.status='new' AND COALESCE(c.classification,'active')='active'")).n,'inquiries-queue':(await first("SELECT COUNT(*) AS n FROM desk_messages WHERE state='failed'")).n});
+ const badges=async()=>({inquiries:(await first("SELECT COUNT(*) AS n"+JOIN+" WHERE i.status='new' AND COALESCE(c.classification,'active')='active'")).n,'inquiries-queue':(await first("SELECT COUNT(*) AS n FROM desk_messages WHERE state='failed'")).n,articles:(await first("SELECT COUNT(*) AS n FROM desk_schedule WHERE state='failed'")).n});
 
  // ---- Background work: due mail, alerts, morning summary ------------------------------------
  let ticking=false;
  async function tick(){
   if(ticking)return;ticking=true;
   try{
-   await sendDue();const s=await settings(),on=Object.values(await channels()).some(c=>c.on);
+   await sendDue();if(editorial)await publishDue().catch(()=>console.error('Timed article publishing deferred.'));const s=await settings(),on=Object.values(await channels()).some(c=>c.on);
    const cursor=await setting('cursor',null);const now=at();
    if(!cursor)await put('cursor',now);
    else{
@@ -345,7 +373,7 @@ export async function createAdminService({db,email,ai,content,mail,pages,seoOver
   'desk-quotes':async()=>({quotes:await quotes(),settings:await settings()}),'desk-quote':async u=>({quote:await oneQuote(u.searchParams.get('id')),settings:await settings()}),
   'desk-templates':async()=>({templates:await all('SELECT id,name,zh,en FROM desk_templates ORDER BY position,name')}),'desk-mail':mailbox,
   'desk-log':async u=>({items:await log(100,u.searchParams.get('before')||'9999')}),'desk-settings':readSettings,'desk-redirects':redirects,'desk-health':health,
-  'desk-similar':async()=>({pairs:similar??=await similarPages(pages())}),'desk-find':u=>find(u.searchParams.get('q')||''),
+  'desk-articles':articleFacts,'desk-similar':async()=>({pairs:similar??=await similarPages(pages())}),'desk-find':u=>find(u.searchParams.get('q')||''),
   'desk-replaces':async()=>({items:(await all('SELECT id,at,find,replacement,pages,undone FROM desk_replaces ORDER BY at DESC LIMIT 20')).map(r=>({...r,pages:JSON.parse(r.pages).map(p=>p.scope)}))}),
   'desk-visit':async u=>{const hit=await first('SELECT visitor,at FROM traffic_hits WHERE id=?',u.searchParams.get('id')||'');if(!hit)throw new Problem('这条访问记录已经过期清理',404);return {items:await all('SELECT at,path,source,device FROM traffic_hits WHERE visitor=? ORDER BY at LIMIT 200',hit.visitor)};},
   'desk-person':async u=>({items:await person(u.searchParams.get('email'))}),
@@ -365,7 +393,7 @@ export async function createAdminService({db,email,ai,content,mail,pages,seoOver
   'desk-customer-note':async b=>{const id=line(b.id,254,'客户'),note=plain(b.note??'',4000,'备注',false);await run('INSERT INTO desk_customers VALUES(?,?,?) ON CONFLICT(id) DO UPDATE SET note=excluded.note,updated_at=excluded.updated_at',id,note,at());return {saved:true};},
   'desk-settings':saveSettings,'desk-channel':saveChannel,
   'desk-channel-test':async b=>{const c=(await channels())[b.kind];if(!c)throw new Problem('请先保存这个渠道');await deliverAlert(b.kind,unseal(c.secret),'ZUFEK 网站后台：通知渠道测试，收到这条就说明设置好了。');return {sent:true};},
-  'desk-redirect-save':saveRedirect,'desk-redirect-delete':async b=>{await run('DELETE FROM builder_redirects WHERE source=?',String(b.source));return {deleted:true};},
+  'desk-article-schedule':schedule,'desk-redirect-save':saveRedirect,'desk-redirect-delete':async b=>{await run('DELETE FROM builder_redirects WHERE source=?',String(b.source));return {deleted:true};},
   'desk-missing-hide':async b=>{await run('UPDATE desk_missing SET hidden=1 WHERE path=?',String(b.path));return {saved:true};},
   'desk-replace':replaceAll,'desk-replace-undo':b=>undoReplace(b.id)
  };
