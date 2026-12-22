@@ -18,3 +18,4 @@
 - 可视化页面编辑器位于 `docker/builder/`，仅用于独立Docker后台，入口 `/admin/builder/`。插件约定见 `docs/BUILDER-PLUGINS.md`。编辑器发布的页面存于数据库并优先于 `scripts/` 生成的同网址页面；修改生成源前先确认该页是否已由编辑器接管。改动后运行 `node docker/build.mjs` 和 `node docker/verify-builder.mjs`。不放宽公开页面的内容安全策略，不允许数据目录中的插件执行服务端代码。
 - 首页正文在 `scripts/home-sections.mjs`，交互源码在 `scripts/home/`，生成时打包为 `public/home.js`（不要直接改该文件）；样式为 `public/home.css`。公开页面禁止 `style=` 属性，动态样式用 `element.style.setProperty`。没有WebGL、关闭动画或禁用脚本时内容仍须可读。
 - 其他公开页面的版式由 `scripts/page-layout.mjs`（区块顺序、页内导航、3D区块）和 `scripts/pages.css`、`scripts/pages.js` 控制，生成时输出到 `public/`（不要直接改输出文件）；3D尺寸与工序演示源码为 `scripts/home/part.js`，与首页共用 `bench.js`、`maker.js`。产品与工艺页在生成时会重排原有区块（参数表并入标签页，关联链接并入横向图片条），新增内容仍写在原内容源里，不要在版式文件里写正文。字号只用 `pages.css` 顶部的一套变量（`--t1`、`--t2`、`--t3`、`--lead`），照片保持3:2完整显示，不整屏裁切放大。
+- 独立Docker后台在 `docker/admin/`，说明见 `docs/ADMIN.md`；原后台保留在 `/admin/classic/`，新后台里尚未重做的栏目由它嵌入。操作记录不得写入客户资料，工作群通知默认不含客户姓名和公司。改动后运行 `node docker/verify-admin.mjs`。

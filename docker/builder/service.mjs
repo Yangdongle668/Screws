@@ -59,7 +59,7 @@ export async function createBuilderService({db,data,origin,publicRoot,staticResp
   const target=isNew?new Request(new URL('/about/',request.url),{headers:request.headers}):pathname===page.path?request:new Request(new URL(page.path,request.url),{headers:request.headers});
   const shell=await staticResponse(target);if(!shell.ok)return shell;
   const style=await styles();
-  const body=api.assembleBuilderPage(await shell.text(),{path:page.path,title:page.title,description:page.description,noindex:!!page.noindex,html:await api.renderDynamic(page.html,renderDynamicPart),isNew,bodyClass:page.body_class,styles:[...(style.plugins?['/builder-assets/plugins.css?v='+style.pluginHash]:[]),...css]},origin);
+  const body=api.assembleBuilderPage(await shell.text(),{path:page.path,title:page.title,description:page.description,noindex:!!page.noindex,html:await api.renderDynamic(page.html,(name,options)=>renderDynamicPart(name,{...options,page:page.path})),isNew,bodyClass:page.body_class,styles:[...(style.plugins?['/builder-assets/plugins.css?v='+style.pluginHash]:[]),...css]},origin);
   const headers=new Headers(shell.headers);headers.delete('Content-Length');headers.set('Cache-Control','no-cache');
   return new Response(body,{status:200,headers});
  }

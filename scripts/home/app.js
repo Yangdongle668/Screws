@@ -43,11 +43,13 @@ function industries(){
   if(spent>=HOLD&&pics[(cur+1)%pics.length].complete)show((cur+1)%tabs.length);if(seen)tabs[cur].style.setProperty('--p',playing?Math.min(1,spent/HOLD):1)}}
 
 // ---- Quote ----
-const drop=$('.drop'),file=drop.querySelector('input'),named=()=>$('#fn').textContent=file.files[0]?.name||'Drop a drawing here, or choose a file';file.onchange=named;$('#quote-form').addEventListener('reset',()=>setTimeout(named));
-for(const [n,o]of [['dragover',1],['dragleave',0],['drop',0]])drop.addEventListener(n,()=>drop.classList.toggle('over',!!o));
+// Sections can be removed in the visual editor, so every part of this script works without the others.
+const drop=$('.drop');
+if(drop){const file=drop.querySelector('input'),named=()=>$('#fn').textContent=file.files[0]?.name||'Drop a drawing here, or choose a file';file.onchange=named;file.form?.addEventListener('reset',()=>setTimeout(named));
+for(const [n,o]of [['dragover',1],['dragleave',0],['drop',0]])drop.addEventListener(n,()=>drop.classList.toggle('over',!!o))}
 // The mobile contact bar would cover the process steps, so it waits until the story has passed.
-const dock=new IntersectionObserver(e=>{for(const x of e)seen[x.target.id]=x.isIntersecting;document.documentElement.classList.toggle('home-dock',!seen.story&&!seen.quote)}),seen={story:true};for(const id of ['story','quote'])dock.observe($('#'+id));
+const dock=new IntersectionObserver(e=>{for(const x of e)seen[x.target.id]=x.isIntersecting;document.documentElement.classList.toggle('home-dock',!seen.story&&!seen.quote)}),seen={story:!!$('#story')};for(const id of ['story','quote'])if($('#'+id))dock.observe($('#'+id));
 const go=k=>{const s=$('#story');scrollTo({top:s.offsetTop-head$.offsetHeight+(s.offsetHeight-$('.stage').offsetHeight)*(k===5?5.5:k+.05)/5.7,behavior:still?'auto':'smooth'})};
-let frames=[];const quote=(product,text)=>{const f=$('#quote-form').elements;f.product.value=product;f.message.value=text;$('#quote').scrollIntoView({behavior:still?'auto':'smooth'});f.message.focus({preventScroll:true})};
+let frames=[];const quote=(product,text)=>{const f=$('#quote-form')?.elements;if(!f?.product||!f.message){try{sessionStorage.setItem('zufek_part',text)}catch{}location.href='/request-a-quote/?product='+product;return}f.product.value=product;f.message.value=text;$('#quote-form').scrollIntoView({behavior:still?'auto':'smooth'});f.message.focus({preventScroll:true})};
 for(const f of [story,()=>bench({quote}),industries])try{{const x=f();if(x)frames.push(x)}}catch(e){console.error(e)}
-const loop=now=>{frames.forEach(f=>f(now));requestAnimationFrame(loop)};requestAnimationFrame(loop);
+const loop=now=>{frames=frames.filter(f=>{try{f(now);return true}catch(e){console.error(e)}});requestAnimationFrame(loop)};requestAnimationFrame(loop);

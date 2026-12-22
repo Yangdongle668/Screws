@@ -515,6 +515,7 @@ export async function createContentService({
     handle,
     transform,
     tick,
+    pagePaths: async () => new Set((await pages()).map((p) => p.path)),
     async close() {
       closed = true;
       while (busy) await new Promise((resolve) => setTimeout(resolve, 20));

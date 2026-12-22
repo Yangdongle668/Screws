@@ -5,7 +5,7 @@ export {analyticsEvent} from '../lib/analytics-api';
 export {sitemapResponse} from '../lib/sitemap-response';
 export {createBridge} from '../smtp-bridge/core.mjs';
 export {translate,splitLocale} from '../lib/i18n/runtime';
-export {loadMailConfig} from '../lib/mail-settings';
+export {loadMailConfig,deliverMail,mailConfigured} from '../lib/mail-settings';
 export {crawlResponse} from '../lib/seo/response';
 
 export {Reader as CountryReader} from 'mmdb-lib';

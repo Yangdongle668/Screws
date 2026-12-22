@@ -4,7 +4,7 @@ const backupTables=['inquiries','inquiry_notes','article_drafts','article_public
 function header(name:string,size:number){const b=new Uint8Array(512);const put=(offset:number,length:number,value:string)=>b.set(encoder.encode(value).slice(0,length),offset);put(0,100,name);put(100,8,'0000600\0');put(108,8,'0000000\0');put(116,8,'0000000\0');put(124,12,size.toString(8).padStart(11,'0')+'\0');put(136,12,Math.floor(Date.now()/1000).toString(8).padStart(11,'0')+'\0');put(148,8,'        ');put(156,1,'0');put(257,6,'ustar\0');put(263,2,'00');const checksum=b.reduce((s,n)=>s+n,0);put(148,8,checksum.toString(8).padStart(6,'0')+'\0 ');return b;}
 const padding=(size:number)=>new Uint8Array((512-size%512)%512);
 export function backupResponse(extraTables:string[]=[]){
- const allowed=new Set(['traffic_hits','crm_profiles']);if(extraTables.some(t=>!allowed.has(t)))throw Error('Invalid backup table');const tables=[...backupTables,...extraTables];
+ const allowed=new Set(['traffic_hits','crm_profiles','desk_state','desk_messages','desk_quotes','desk_templates','desk_customers','desk_log']);if(extraTables.some(t=>!allowed.has(t)))throw Error('Invalid backup table');const tables=[...backupTables,...extraTables];
  const startedAt=new Date().toISOString();
  async function* entries(){
   const counts:Record<string,number>={};let drawings=0;const meta=encoder.encode(JSON.stringify({format:'zufek-backup-v1',startedAt,consistency:'Live export, not a transactional database snapshot. Avoid editing records during download.',tables,excludes:['Runtime secrets','Encrypted mail settings','SMTP bridge receipts','Platform accounts','Prior emails','Hosting logs','Rate-limit keys']}));yield header('backup-info.json',meta.length);yield meta;yield padding(meta.length);

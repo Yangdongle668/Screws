@@ -82,6 +82,9 @@ try{
  assert.equal(main.match(/class="article-card"/g)?.length,2);
  assert(main.includes('href="/products/set-screws/"'));
  assert.equal(built.match(/id="quote-form"/g)?.length,1);
+ // The homepage has its own inquiry form; its script needs those fields, so saving must not swap in another form.
+ const formOf=h=>h.match(/<form\b[^>]*id="quote-form"[\s\S]*?<\/form>/)[0].replace(/\s+/g,' '),names=h=>[...formOf(h).matchAll(/\sname="([^"]+)/g)].map(m=>m[1]);
+ {const opened=await page('/'),saved=await ok('save',{...opened,path:'/'});await ok('publish',{path:'/',revision:saved.revision});const now=await text('/');assert.deepEqual(names(now),names(originalHome));assert(now.includes('class="drop"')&&now.includes('id="c3"')&&now.includes('id="b3"')&&now.includes('/home.js?'));await ok('unpublish',{path:'/'});await ok('discard',{path:'/'});}
  for(const m of built.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g))JSON.parse(m[1]);
  const sitemap=async()=>{const index=await text('/sitemap_index.xml');return (await Promise.all([...index.matchAll(/<loc>([^<]+)/g)].map(m=>text(new URL(m[1]).pathname)))).join('');};
  assert((await sitemap()).includes(origin+'/qa/first/')&&!(await sitemap()).includes('/qa/draft/'));

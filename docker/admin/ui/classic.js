@@ -1,0 +1,2 @@
+// Opens the requested panel once the earlier admin has confirmed the sign-in.
+(()=>{const name=new URLSearchParams(location.search).get('embed');if(!name)return;let tries=0;const go=()=>{const work=document.querySelector('#admin-workspace'),tab=[...document.querySelectorAll('[data-admin-tab]')].find(b=>b.dataset.adminTab===name);if(work&&!work.hidden&&tab){tab.click();return;}if(++tries<100)setTimeout(go,100);};go();})();

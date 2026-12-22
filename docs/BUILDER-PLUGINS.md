@@ -83,7 +83,7 @@ export const dynamic = {
 };
 ```
 
-第二个参数提供 `escape`、`page(path)`（取本站页面 HTML）、`db`、`origin`。返回的 HTML 不再过滤，`options` 必须先 `escape`。这类代码拥有整个后台的权限，所以只能随源码发布。
+第二个参数提供 `escape`、`page(path)`（取本站页面 HTML）、`db`、`origin`。`options.page` 是正在显示的页面网址，不可信，只能用来查找。返回的 HTML 不再过滤，`options` 必须先 `escape`。这类代码拥有整个后台的权限，所以只能随源码发布。
 
 ## 公开页面的限制
 

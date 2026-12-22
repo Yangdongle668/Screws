@@ -83,6 +83,7 @@
       async load() {
         const attributes = this.model.getAttributes(), query = new URLSearchParams({ name: attributes['data-zb-dynamic'] || '' });
         for (const [key, value] of Object.entries(attributes)) if (key.startsWith('data-') && key !== 'data-zb-dynamic') query.set(key.slice(5), value);
+        query.set('page', page.path);
         try { const { html } = await request('dynamic', undefined, '?' + query); this.el.innerHTML = html || '<p>此内容由插件生成。插件未启用或没有数据。</p>'; } catch { this.el.innerHTML = '<p>自动内容暂时无法预览</p>'; }
         this.el.inert = false; $$('a,button,input,select,textarea,label', this.el).forEach((n) => { n.style.pointerEvents = 'none'; n.tabIndex = -1; });
       },
