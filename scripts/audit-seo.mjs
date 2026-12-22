@@ -1,3 +1,4 @@
+import {publicLocales} from '../lib/i18n/public-locales.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {textOf,splitPath,sections,validatePolicy} from '../lib/seo/templates.mjs';
@@ -12,7 +13,7 @@ for(const [path,h]of indexed){
  assert.equal((h.match(/<h1[ >]/g)||[]).length,1,'H1 '+path);
  for(const key of ['og:title','og:description','og:url','og:image','og:image:alt','og:locale','twitter:card','twitter:title','twitter:description','twitter:image'])assert(meta(key),'Missing '+key+' '+path);
  assert.equal(meta('og:url'),canonical,'OG URL '+path);
- assert.equal((h.match(/rel="alternate" hreflang=/g)||[]).length,7,'Language alternatives '+path);
+ assert.equal((h.match(/rel="alternate" hreflang=/g)||[]).length,publicLocales.length>1?publicLocales.length+1:0,'Language alternatives '+path);
  const graph=[...h.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g)].flatMap(m=>{const g=JSON.parse(m[1]);return g['@graph']??(Array.isArray(g)?g:[g]);});
  const types=graph.map(g=>g['@type']);for(const t of new Set(types))totals[t]=(totals[t]??0)+1;
  const org=graph.find(g=>g['@type']==='Organization');assert(org?.logo&&org?.address&&org?.contactPoint,'Company entity '+path);
@@ -23,7 +24,7 @@ for(const [path,h]of indexed){
  const main=h.match(/<main[^>]*>([\s\S]*?)<\/main>/)?.[1]??'';
  rows.push({path,locale,title,description:textOf(meta('description')),titleCharacters:title.length,descriptionCharacters:textOf(meta('description')).length,bodyWords:textOf(main).split(/\s+/).length,types});
 }
-for(const locale of ['en','de','es','it','zh','fr']){const local=rows.filter(r=>r.locale===locale);assert.equal(new Set(local.map(r=>r.title)).size,local.length,'Duplicate titles '+locale);assert.equal(new Set(local.map(r=>r.description)).size,local.length,'Duplicate descriptions '+locale);}
+for(const locale of publicLocales){const local=rows.filter(r=>r.locale===locale);assert.equal(new Set(local.map(r=>r.title)).size,local.length,'Duplicate titles '+locale);assert.equal(new Set(local.map(r=>r.description)).size,local.length,'Duplicate descriptions '+locale);}
 const xmlIndex=fs.readFileSync('static-site/sitemap_index.xml','utf8');assert.equal((xmlIndex.match(/<sitemap>/g)||[]).length,sections.length);assert(!/<xhtml:(?:a|span|header|div|h1|p)[ >]/.test(xmlIndex),'No display HTML in sitemap');assert(xmlIndex.includes('/sitemap.xsl'));assert(!fs.existsSync('static-site/sitemap/index.html'),'Standalone sitemap HTML must stay removed');
 const paths=[];for(const s of sections){const xml=fs.readFileSync('static-site/'+s.id+'-sitemap.xml','utf8');const locations=[...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>new URL(m[1]).pathname);assert(!/<xhtml:(?:a|span|header|div|h1|p)[ >]/.test(xml),'No display HTML: '+s.id);paths.push(...locations);}
 assert.equal(paths.length,indexed.length);assert.equal(new Set(paths).size,indexed.length);for(const [p]of indexed)assert(paths.includes(p),'Sitemap '+p);

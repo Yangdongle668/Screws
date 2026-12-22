@@ -1,7 +1,7 @@
 {
   "scope": "Build-time content and crawl-hint review. Topic labels are editorial choices, not observed PAA, search volumes, ranking difficulty or guaranteed rankings.",
   "baselineSource": "User-supplied full audit, 2026-11-03: 987 requests, 162 RFQ parameter variants, 825 paths including production database articles.",
-  "indexableBaselineURLs": 780,
+  "indexableBaselineURLs": 130,
   "sitemapGroups": 8,
   "validatedContextLinks": 2247,
   "pages": [
@@ -1785,7 +1785,7 @@
     },
     {
       "path": "/products/core-custom-screws/",
-      "title": "Core Custom Screws | ZUFEK",
+      "title": "Custom Shoulder, Security & Set Screws to Drawing | ZUFEK",
       "indexable": true,
       "intent": {
         "type": "供应商评估／询价",
@@ -1863,7 +1863,7 @@
     },
     {
       "path": "/products/special-thread-screws/",
-      "title": "Special Threads & Shanks | ZUFEK",
+      "title": "Special Thread & Shank Screws: Fine Pitch, Tapered | ZUFEK",
       "indexable": true,
       "intent": {
         "type": "供应商评估／询价",
@@ -1900,7 +1900,7 @@
     },
     {
       "path": "/products/compound-structure-screws/",
-      "title": "Compound Structures | ZUFEK",
+      "title": "Multi-Feature Custom Screws: Cross Holes & Press-In | ZUFEK",
       "indexable": true,
       "intent": {
         "type": "供应商评估／询价",
@@ -3212,7 +3212,7 @@
     },
     {
       "path": "/guides/drive-types/",
-      "title": "Special Screw Drive & Security Recess Guide | ZUFEK",
+      "title": "Special Screw Drive Types: Pentalobe, Y-Type, Pin-In | ZUFEK",
       "indexable": true,
       "intent": {
         "type": "采购准备／技术决策",

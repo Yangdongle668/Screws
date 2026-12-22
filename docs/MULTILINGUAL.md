@@ -1,4 +1,16 @@
-# 多语言维护
+# 语言设置（目前只发布英文）
+
+2026-12起公开网站只有英文。开关在 `lib/i18n/public-locales.mjs` 的 `translationLocales`，空数组表示只发布英文。
+
+- `/de/`、`/es/`、`/it/`、`/zh/`、`/fr/` 旧地址由 `lib/static-response.ts` 一次301到同一页的英文地址，查询参数保留；没有对应英文页的返回404，不跳首页。对照表：`docs/redirects/locale-redirects.csv`。
+- 不再生成语言目录、语言菜单、hreflang，也不再按浏览器语言自动切换。站点地图与 `llms.txt` 只列英文。
+- 文章审核通过后直接发布英文，不调用翻译模型；后台翻译按钮已移除，旧的排队翻译任务不再执行。
+- `translations/`、数据库里的已有译文和询盘的语言记录都保留，没有删除。
+- 检查：`node scripts/verify-english-only.mjs`；构建后 `node docker/verify-redirects.mjs` 逐条验证重定向。
+
+若以后恢复某种语言：在 `translationLocales` 加入语言代码，补齐该语言字典（缺译会报错）后重新生成，并恢复 `public/i18n.js` 的语言菜单脚本、后台翻译入口和对应测试（见Git历史）。恢复后旧地址的301可能仍留在搜索引擎和浏览器缓存中。
+
+以下为六语言时期的维护说明，仅供恢复语言时参考。
 
 英文保留根路径；德语 `/de/`、西班牙语 `/es/`、意大利语 `/it/`、简体中文 `/zh/`、法语 `/fr/`。公开页面共135个基础路径，每种语言各一份；后台仍为中文。没有 `.html` 后缀。
 

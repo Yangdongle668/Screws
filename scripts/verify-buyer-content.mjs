@@ -1,3 +1,4 @@
+import {publicLocales} from '../lib/i18n/public-locales.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {buyerPaths,buyerCopy,buyerMetadata} from './buyer-content.mjs';
@@ -6,7 +7,7 @@ import {industryInterfaces,industryInterfaceCopy} from './industry-interface-con
 const pages=JSON.parse(fs.readFileSync('lib/generated-pages.json','utf8'));
 const origin=JSON.parse(fs.readFileSync('lib/site-config.json','utf8')).origin;
 const reviewed=JSON.parse(fs.readFileSync('translations/buyer-review.json','utf8'));
-for(const locale of ['en','de','es','it','zh','fr']){
+for(const locale of publicLocales){
  for(const path of buyerPaths){
   const url=localePath(path,locale),html=pages[url];
   assert(html,'Missing decision page '+url);
@@ -32,7 +33,6 @@ for(const locale of ['en','de','es','it','zh','fr']){
 }
 assert(pages['/admin/'].includes('noindex,nofollow'));
 assert(pages['/404/'].includes('noindex,nofollow'));
-for(const bad of ['细节让','让我们回顾一下','讨论您的定制部分','外加螺钉','浏览应用程序设计研究'])assert(!pages['/zh/'].includes(bad),'Literal homepage translation '+bad);
 const shortest=8.20-0.03-(8.00+0.05),longest=8.20+0.03-(8.00-0.05);
 assert.equal(shortest.toFixed(2),'0.12');assert.equal(longest.toFixed(2),'0.28');
 assert.equal(Math.ceil((2000-100)/(0.25-0.08)),11177);
@@ -46,7 +46,7 @@ for(const [path,html]of Object.entries(pages)){
 }
 assert(buyerCopy.routeIntro.includes('not ZUFEK prices'));
 const industryReview=JSON.parse(fs.readFileSync('translations/industry-interface-review.json','utf8'));
-for(const [slug,r]of Object.entries(industryInterfaces))for(const locale of ['en','de','es','it','zh','fr']){
+for(const [slug,r]of Object.entries(industryInterfaces))for(const locale of publicLocales){
  const base='/industries/'+slug+'/',url=localePath(base,locale),html=pages[url],block=html.match(/<section class="section compact industry-interfaces"[\s\S]*?<\/section>/)?.[0];
  assert(block,'Industry decision aid '+url);assert.equal((block.match(/<tr>/g)||[]).length,4);assert(block.includes('<caption>')&&block.includes('<th scope="row">'));
  assert(!html.includes('Translate the application into a fastener specification'),'Generic appendix replaced '+url);

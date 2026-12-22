@@ -1,5 +1,7 @@
 # Approved article publication and editorial analysis
 
+> 2026-12起网站只发布英文：审核通过后直接发布英文文章，不再翻译。下文提到的五种翻译和六语言步骤已停用，见 `docs/MULTILINGUAL.md`。
+
 ## Approval authorizes publication
 
 For complete **technical blogs, industry insights, engineering guides and existing-article reviews**, the English approval action now authorizes this server workflow: save the validated English article, translate German/Spanish/Italian/Chinese/French through the saved model API, save each structured translation, then publish all six language versions in one database transaction. The existing model request/token budgets still apply. Generation of a draft alone never publishes it; existing-article reviews overwrite the approved target at its existing route. Non-article product/company page patches remain outside this article renderer.

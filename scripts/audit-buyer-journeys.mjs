@@ -1,3 +1,4 @@
+import {publicLocales} from '../lib/i18n/public-locales.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {splitLocale,localePath} from '../lib/i18n/core.mjs';
@@ -24,9 +25,9 @@ const rows=Object.entries(pages).filter(([path])=>splitLocale(path).locale==='en
  for(const link of links){assert(pages[link],path+' broken journey link '+link);validatedLinks++;}
  return {path,title:textOf(html.match(/<title>(.*?)<\/title>/)?.[1]),indexable:indexed.has(path),intent:searchIntent(path),...(sourceNotes[path]||{}),contextualDestinations:links,decisionAid:buyerPaths.includes(path),evidenceStatus:'Repository content only; production publication and customer performance are not asserted.'};
 });
-for(const locale of ['en','de','es','it','zh','fr'])for(const [path,html]of Object.entries(pages).filter(([p])=>splitLocale(p).locale==='en'&&indexed.has(p))){
+for(const locale of publicLocales)for(const [path,html]of Object.entries(pages).filter(([p])=>splitLocale(p).locale==='en'&&indexed.has(p))){
  const local=localePath(path,locale),h=pages[local];assert(h.includes('href="'+origin+local+'"'),'Canonical '+local);
- for(const other of ['en','de','es','it','zh','fr'])assert(h.includes('href="'+origin+localePath(path,other)+'"'),'Canonical language alternate '+local);
+ for(const other of publicLocales)assert(h.includes('href="'+origin+localePath(path,other)+'"'),'Canonical language alternate '+local);
 }
 const locs=sections.flatMap(s=>[...fs.readFileSync('static-site/'+s.id+'-sitemap.xml','utf8').matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>new URL(m[1]).pathname));
 assert.equal(locs.length,indexed.size);assert.equal(new Set(locs).size,indexed.size);

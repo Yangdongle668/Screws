@@ -6,14 +6,20 @@ import path from "node:path";
 import { openDatabase } from "./storage.mjs";
 import { contentPages, editableFields } from "../dist/docker/api.mjs";
 import { createContentService } from "./content-service.mjs";
+// The translation path is dormant (English only) but kept; it is tested with an explicit language list.
+const allLocales = ["en", "de", "es", "fr", "it", "zh"];
 const data = await fs.mkdtemp(path.join(os.tmpdir(), "zufek-content-"));
 const db = openDatabase(path.join(data, "qa.sqlite"), "drizzle");
 const render = async (p) =>
   new Response(
-    await fs.readFile(path.join("static-site", p, "index.html"), "utf8"),
+    await fs.readFile(
+      path.join("static-site", p.replace(/^\/(?:de|es|fr|it|zh)\//, "/"), "index.html"),
+      "utf8",
+    ),
     { headers: { "Content-Type": "text/html" } },
   );
 let service = await createContentService({
+  locales: allLocales,
   db,
   render,
   translateFields: async (fields, locale) =>
@@ -104,6 +110,7 @@ try {
   assert(!(await front("/zh/")).includes("New cookie copy"));
   await service.close();
   service = await createContentService({
+    locales: allLocales,
     db,
     render,
     translateFields: async (fields, locale) =>
@@ -218,6 +225,7 @@ try {
     )
     .run();
   service = await createContentService({
+    locales: allLocales,
     db,
     render,
     translateFields: async (fields) => {
@@ -244,6 +252,7 @@ try {
   );
   await service.close();
   service = await createContentService({
+    locales: allLocales,
     db,
     render,
     translateFields: async (fields) => {
@@ -274,6 +283,29 @@ try {
         .first()
     ).state,
     "complete",
+  );
+  // The live setting is English only: jobs left over from before must not call the model.
+  await service.close();
+  await db
+    .prepare("UPDATE content_translation_jobs SET state='queued'")
+    .run();
+  service = await createContentService({
+    db,
+    render,
+    translateFields: async () => {
+      throw Error("English only must not translate");
+    },
+  });
+  await service.tick();
+  assert.equal(
+    (
+      await db
+        .prepare(
+          "SELECT COUNT(*) n FROM content_translation_jobs WHERE state<>'queued'",
+        )
+        .first()
+    ).n,
+    0,
   );
   console.log(
     "PASS drafts, publish, preview, escaping, cookie controls, locale isolation, restart, history restore, queued translations, six-language publish, page scope, JSON-LD and URL validation",

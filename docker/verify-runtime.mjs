@@ -23,19 +23,16 @@ try{
  await start();
  assert.equal((await request('/')).status,200);
  // Exercise the real shared response path, not just the crawl-hint helper.
- for(const prefix of ['','/de','/es','/it','/zh','/fr']){
-  const path=prefix+'/request-a-quote/';
+ {
+  const path='/request-a-quote/';
   const base=await(await request(path)).text();
-  assert(base.split('</head>')[0].includes('hreflang='));
   const variant=await request(path+'?product=shoulder-screws');
   assert.equal(variant.status,200);
   const html=await variant.text();
-  assert(html.includes('rel="canonical" href="'+origin+path+'"'));
-  assert(!html.split('</head>')[0].includes('hreflang='));
+  for(const page of [base,html]){assert(page.includes('rel="canonical" href="'+origin+path+'"'));assert(!page.includes('hreflang=')&&!page.includes('data-language='));}
   assert(html.includes('id="quote-form"')&&html.includes('value="shoulder-screws"'));
-  assert(html.includes('data-language="de"'));
-  const privacy=await(await request(prefix+'/privacy/')).text();
-  assert(privacy.includes('content="noindex,follow"'));
+  assert((await(await request('/privacy/')).text()).includes('content="noindex,follow"'));
+  const old=await request('/de/request-a-quote/?product=shoulder-screws');assert.equal(old.status,301);assert.equal(old.headers.get('location'),origin+path+'?product=shoulder-screws');
  }
  assert.equal((await request('/admin/')).status,303);
  assert.equal((await request('/api/admin/inquiries',{headers:{'oai-authenticated-user-id':'forged','oai-authenticated-user-email':'qa@example.invalid','CF-Connecting-IP':'forged'}})).status,401);
@@ -52,13 +49,13 @@ try{
 
  const pagePath='/products/shoulder-screws/';const getPage=()=>request('/api/admin/seo-page?path='+pagePath,{headers});let pageSEO=await(await getPage()).json();assert(pageSEO.schema.length>0);assert.equal((await request('/api/admin/seo-page?path='+pagePath)).status,401);
  const pagePost=b=>post('seo-page?path='+pagePath,b);const title='Shoulder screw drawing review & RFQ | ZUFEK';assert.equal((await pagePost({...pageSEO,title,description:'Specify shoulder fit, thread engagement and inspection before requesting a drawing-based quote.'})).status,200);assert((await(await request(pagePath)).text()).includes('Shoulder screw drawing review &amp; RFQ'));assert((await(await request('/llms.txt')).text()).includes('Shoulder screw drawing review & RFQ'));assert(!(await(await request('/de'+pagePath)).text()).includes('Shoulder screw drawing review'));assert.equal((await pagePost({...pageSEO,title})).status,409);pageSEO=await(await getPage()).json();assert.equal(pageSEO.title,title);assert.equal((await pagePost({...pageSEO,schema:[]})).status,400);assert.equal((await pagePost({revision:pageSEO.revision,reset:true})).status,200);assert(!(await(await request(pagePath)).text()).includes('Shoulder screw drawing review'));
- const frenchPath='/fr/products/shoulder-screws/';const frenchSEO=await(await request('/api/admin/seo-page?path='+frenchPath,{headers})).json();assert(frenchSEO.schema.some(n=>n['@type']==='Service'));const legacySchema=frenchSEO.schema.map(n=>n['@type']==='Service'?{...n,'@type':'Product','@id':n['@id'].replace('#manufacturing-service','#product'),manufacturer:n.provider,provider:undefined}:n);for(const n of legacySchema)if(n.mainEntity?.['@id'])n.mainEntity['@id']=n.mainEntity['@id'].replace('#manufacturing-service','#product');const legacyDB=openDatabase(path.join(directory,'website.sqlite'),'drizzle');await legacyDB.prepare('INSERT INTO site_settings(key,value,revision,updated_at,updated_by) VALUES(?,?,1,?,?)').bind('seo:page:'+frenchPath,JSON.stringify({title:'French custom title',description:frenchSEO.description,schema:legacySchema}),new Date().toISOString(),'local-test').run();legacyDB.close();const upgraded=await(await request('/api/admin/seo-page?path='+frenchPath,{headers})).json();assert.equal(upgraded.title,'French custom title');assert(upgraded.schema.some(n=>n['@type']==='Service'));assert(!upgraded.schema.some(n=>n['@type']==='Product'));const frenchHTML=await(await request(frenchPath)).text();assert(frenchHTML.includes('French custom title'));assert(!frenchHTML.includes('"@type":"Product"'));assert.equal((await post('seo-page?path='+frenchPath,upgraded)).status,200);assert.equal((await post('seo-page?path='+frenchPath,{revision:2,reset:true})).status,200);
+ const legacyPath='/products/hollow-screws/';const legacySEO=await(await request('/api/admin/seo-page?path='+legacyPath,{headers})).json();assert(legacySEO.schema.some(n=>n['@type']==='Service'));const legacySchema=legacySEO.schema.map(n=>n['@type']==='Service'?{...n,'@type':'Product','@id':n['@id'].replace('#manufacturing-service','#product'),manufacturer:n.provider,provider:undefined}:n);for(const n of legacySchema)if(n.mainEntity?.['@id'])n.mainEntity['@id']=n.mainEntity['@id'].replace('#manufacturing-service','#product');const legacyDB=openDatabase(path.join(directory,'website.sqlite'),'drizzle');await legacyDB.prepare('INSERT INTO site_settings(key,value,revision,updated_at,updated_by) VALUES(?,?,1,?,?)').bind('seo:page:'+legacyPath,JSON.stringify({title:'Legacy custom title',description:legacySEO.description,schema:legacySchema}),new Date().toISOString(),'local-test').run();legacyDB.close();const upgraded=await(await request('/api/admin/seo-page?path='+legacyPath,{headers})).json();assert.equal(upgraded.title,'Legacy custom title');assert(upgraded.schema.some(n=>n['@type']==='Service'));assert(!upgraded.schema.some(n=>n['@type']==='Product'));const legacyHTML=await(await request(legacyPath)).text();assert(legacyHTML.includes('Legacy custom title'));assert(!legacyHTML.includes('"@type":"Product"'));assert.equal((await post('seo-page?path='+legacyPath,upgraded)).status,200);assert.equal((await post('seo-page?path='+legacyPath,{revision:2,reset:true})).status,200);
  const initialSEO=await(await request('/api/admin/seo-settings',{headers})).json();assert.equal(initialSEO.revision,0);
  assert.equal((await request('/api/admin/seo-settings')).status,401);
  assert.equal((await post('seo-settings',{revision:0,robots:'User-agent: *\nDisallow: /',llmsNote:''})).status,422);
  assert.equal((await post('seo-settings',{revision:0,robots:'User-agent: *\n<script>',llmsNote:''})).status,400);
  const seoSaved=await post('seo-settings',{revision:0,robots:initialSEO.policy.robots+'\n# Local QA policy',llmsNote:'Local QA context'});assert.equal(seoSaved.status,200);
- assert((await(await request('/robots.txt')).text()).includes('# Local QA policy'));assert((await(await request('/llms.txt')).text()).includes('Local QA context'));assert((await(await request('/zh/llms-full.txt')).text()).includes('Local QA context'));
+ assert((await(await request('/robots.txt')).text()).includes('# Local QA policy'));assert((await(await request('/llms.txt')).text()).includes('Local QA context'));assert((await(await request('/llms-full.txt')).text()).includes('Local QA context'));
  assert.equal((await post('seo-settings',{revision:0,robots:initialSEO.policy.robots,llmsNote:''})).status,409);
  const currentSEO=await(await request('/api/admin/seo-settings',{headers})).json();assert.equal(currentSEO.history.length,1);
  assert.equal((await post('seo-restore',{revision:1,versionId:currentSEO.history[0].id})).status,200);assert(!(await(await request('/robots.txt')).text()).includes('# Local QA policy'));

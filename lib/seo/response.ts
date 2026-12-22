@@ -1,4 +1,5 @@
 import config from '../site-config.json';
+import {publicLocales} from '../i18n/public-locales.mjs';
 import texts from './texts.json';
 import {crawlRecords} from './snapshot';
 import {readSeoPolicy} from './settings';
@@ -9,6 +10,8 @@ export const isCrawlPath=(path:string)=>['/sitemap','/sitemap/','/sitemap.xml','
 export async function crawlResponse(request:Request):Promise<Response|null>{
  const url=new URL(request.url);if(!isCrawlPath(url.pathname))return null;
  if(url.pathname==='/sitemap'||url.pathname==='/sitemap/')return Response.redirect(new URL('/sitemap_index.xml',request.url).href,308);
+ const old=url.pathname.match(llmPath)?.[1];
+ if(old&&!(publicLocales as string[]).includes(old))return new Response(null,{status:301,headers:{Location:url.origin+url.pathname.slice(3),'Cache-Control':'public, max-age=3600'}});
  try{
   const origin=config.origin,headers={'Cache-Control':'public, max-age=60','X-Content-Type-Options':'nosniff','X-Robots-Tag':'noindex, follow'};
   if(url.pathname==='/robots.txt'){const {policy}=await readSeoPolicy();return new Response(robotsText(policy.robots,origin),{headers:{...headers,'Content-Type':'text/plain; charset=utf-8'}});}

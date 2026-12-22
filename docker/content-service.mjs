@@ -1,3 +1,4 @@
+import { publicLocales } from "../lib/i18n/public-locales.mjs";
 import { normalizeContentTranslations } from "./content-translation.mjs";
 import { randomUUID } from "node:crypto";
 import {
@@ -5,7 +6,6 @@ import {
   patchEditable,
   contentPages,
 } from "../dist/docker/api.mjs";
-const locales = ["en", "de", "es", "fr", "it", "zh"];
 const globals = ["@header", "@footer", "@cookie", "@contact", "@messages"];
 const json = (v, status = 200) =>
   Response.json(v, {
@@ -13,7 +13,12 @@ const json = (v, status = 200) =>
     headers: { "Cache-Control": "no-store", "X-Robots-Tag": "noindex" },
   });
 const localized = (p, l) => (l === "en" ? p : "/" + l + p);
-export async function createContentService({ db, render, translateFields }) {
+export async function createContentService({
+  db,
+  render,
+  translateFields,
+  locales = publicLocales,
+}) {
   await db
     .prepare(
       "CREATE TABLE IF NOT EXISTS content_documents (scope TEXT NOT NULL, locale TEXT NOT NULL, revision INTEGER NOT NULL, draft TEXT NOT NULL, published TEXT, change_id TEXT NOT NULL, updated_at TEXT NOT NULL, PRIMARY KEY(scope,locale))",
@@ -385,7 +390,7 @@ export async function createContentService({ db, render, translateFields }) {
     try {
       job = await db
         .prepare(
-          "SELECT * FROM content_translation_jobs WHERE state='queued' ORDER BY created_at LIMIT 1",
+          `SELECT * FROM content_translation_jobs WHERE state='queued' AND locale IN (${locales.map((l) => `'${l}'`).join(",")}) ORDER BY created_at LIMIT 1`,
         )
         .first();
       if (!job) return;

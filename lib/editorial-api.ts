@@ -1,3 +1,4 @@
+import {translationLocales} from './i18n/public-locales.mjs';
 import correctionPacks from './editorial-corrections.json';
 import articleQualityAids from './article-quality-aids.json';
 import {inspectPublishedArticle,articleContentKey} from './article-publication-state.mjs';
@@ -86,7 +87,7 @@ export async function editorialAPI(request:Request,action:string):Promise<Respon
   const b=await request.json() as {slug:string;revision:number;sourceFingerprint:string;translations:{locale:string;revision:number}[]};
   const row=await db().prepare('SELECT payload,revision FROM article_drafts WHERE slug=?').bind(b.slug).first<{payload:string;revision:number}>();if(!row||row.revision!==b.revision)return json({error:'英文文章已变化，请重新审核'},409);
   const a=validate(JSON.parse(row.payload));await validateLiveLinks(a);if((await generationState(a))?.status==='seo_pending')return json({error:'此稿正文已保存，但SEO尚未完成，不能发布'},409);const sourceFingerprint=await fingerprint(a);if(sourceFingerprint!==b.sourceFingerprint)return json({error:'英文批准版本指纹不一致'},409);
-  const locales=['de','es','it','zh','fr'];if(!Array.isArray(b.translations)||b.translations.length!==5||new Set(b.translations.map(x=>x.locale)).size!==5||b.translations.some(x=>!locales.includes(x.locale)))return json({error:'需要五种完整译文'},400);
+  const locales:string[]=translationLocales;if(!Array.isArray(b.translations)||b.translations.length!==locales.length||new Set(b.translations.map(x=>x.locale)).size!==locales.length||b.translations.some(x=>!locales.includes(x.locale)))return json({error:'译文与当前公开语言不一致'},400);
   const now=new Date().toISOString(),statements=[];const prior=await db().prepare('SELECT html FROM article_publications WHERE slug=?').bind(b.slug).first<{html:string}>();const oldHTML=prior?.html||(pages as Record<string,string>)[articlePath(a)];const first=oldHTML?.match(/"datePublished":"([^"]+)"/)?.[1]||(!oldHTML?now:undefined);
   const english=renderArticle(a,now,false,'en',['en',...locales],first);
   statements.push(db().prepare("INSERT INTO article_publications(slug,html,metadata,state,published_at) SELECT slug,?,?,'published',? FROM article_drafts WHERE slug=? AND revision=? ON CONFLICT(slug) DO UPDATE SET html=excluded.html,metadata=excluded.metadata,state='published',published_at=excluded.published_at").bind(english,JSON.stringify(a),now,b.slug,b.revision));

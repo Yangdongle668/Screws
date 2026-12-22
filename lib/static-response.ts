@@ -22,8 +22,20 @@ export const normalizeLegacyAuthor=(html:string)=>!(html.includes('theo-wan')&&h
  if(!json.includes('#editorial'))return whole;
  try{return open+JSON.stringify(replaceLegacyAuthor(JSON.parse(json))).replaceAll('<','\\u003c')+close;}catch{return whole;}
 });
-export async function staticResponse(request:Request,path?:string){
+/** Old language addresses go to the same English page in one hop; pages without an English version are 404, never the home page. */
+async function retiredLanguage(request:Request,pathname:string){
+ const {locale,path:rest}=splitLocale(pathname);if(locale==='en'||(locales as string[]).includes(locale))return null;
+ const u=new URL(request.url),target=rest==='/'?rest:rest.replace(/\/+$/,'')+'/';
+ if(target==='/resources/visual-library/')return languageRedirect(u,'/products/');
+ if(/^\/(?:admin|404)\//.test(target))return notFound();
+ const english=await staticResponse(new Request(u.origin+target));
+ return english.status===200?languageRedirect(u,target):english;
+}
+const languageRedirect=(u:URL,target:string)=>new Response(null,{status:301,headers:{Location:u.origin+target+u.search,'Cache-Control':'public, max-age=3600'}});
+const notFound=()=>staticResponse(new Request('https://site.invalid/404/'));
+export async function staticResponse(request:Request,path?:string):Promise<Response>{
  const crawl=await crawlResponse(request);if(crawl)return crawl;
+ const retired=await retiredLanguage(request,path??new URL(request.url).pathname);if(retired)return retired;
  const u=new URL(request.url),pathname=path??u.pathname;
  const normalized=pathname==='/'?'/':pathname.replace(/\/$/,'')+'/';
  // English lives at the root; send /en and /en/... links to the canonical root URL in one hop.

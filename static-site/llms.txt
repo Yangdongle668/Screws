@@ -25,14 +25,6 @@ HTML pages are the primary source. This directory lists current indexable public
 - [Language homepage](https://zufek.net/)
 - [Full text](https://zufek.net/llms-full.txt)
 
-## Language editions
-- [English](https://zufek.net/llms.txt)
-- [Deutsch](https://zufek.net/de/llms.txt)
-- [Español](https://zufek.net/es/llms.txt)
-- [Italiano](https://zufek.net/it/llms.txt)
-- [中文](https://zufek.net/zh/llms.txt)
-- [Français](https://zufek.net/fr/llms.txt)
-
 ## Company & core pages
 
 - [Custom Screw Manufacturer in Dongguan, China](https://zufek.net/): Drawing-defined metal screws from ZUFEK. Compare structures, materials and manufacturing routes, then send your drawing for a quotation.

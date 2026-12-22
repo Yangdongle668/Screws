@@ -62,7 +62,7 @@ try{
  assert(live.includes('Builder QA')&&live.includes('<header class="site-header">')&&live.includes('rel="canonical" href="'+origin+'/about/"')&&!live.includes('/admin/builder'));
  assert((await text(sheet)).includes('#0a0b0c'));
  assert(!(await request('/about/')).headers.get('content-security-policy')?.includes('unsafe-inline'));
- assert(!(await text('/de/about/')).includes('Builder QA'));assert.equal((await request('/about')).status,308);
+ const german=await request('/de/about/');assert.equal(german.status,301);assert.equal(new URL(german.headers.get('location')).pathname,'/about/');assert.equal((await request('/about')).status,308);
  // Publish checks, then restore and return to the original page.
  await ok('save',{...draft,path:'/about/',revision:draft.revision,html:draft.html.replace('</main>','<h1>Second</h1><a href="/no-such-page/">x</a></main>')});
  const bad=await page('/about/');await failed('publish',{path:'/about/',revision:bad.revision},422,/H1.*no-such-page/s);

@@ -1,13 +1,14 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import {locales,localePath,localizeHtml,collectStrings} from '../lib/i18n/core.mjs';
+import {localePath,localizeHtml} from '../lib/i18n/core.mjs';
+import {publicLocales as locales} from '../lib/i18n/public-locales.mjs';
 function writeFile(file,value){const temp=file+'.generating';fs.writeFileSync(temp,value);fs.renameSync(temp,file);}
 export function generateLanguages(pages,origin){
  const base=Object.entries(pages).filter(([url])=>url!=='/admin/');const paths=new Set(base.map(([url])=>url));
  const dictionaries=Object.fromEntries(locales.filter(l=>l!=='en').map(l=>[l,JSON.parse(fs.readFileSync('translations/'+l+'.json','utf8'))]));
  const clientSource=JSON.parse(fs.readFileSync('translations/client-source.json','utf8'));const ui={en:Object.fromEntries(clientSource.map(s=>[s,s]))};for(const l of locales.filter(l=>l!=='en'))ui[l]=Object.fromEntries(clientSource.map(s=>{if(dictionaries[l][s]===undefined)throw Error('Missing UI translation '+l+': '+s);return [s,dictionaries[l][s]];}));
  const routeMap={};for(const [url]of base)routeMap[url]=Object.fromEntries(locales.map(l=>[l,localePath(url,l)]));
- for(const [url,html]of base)for(const locale of locales){let translated=localizeHtml(html,{locale,base:url,origin,dictionary:dictionaries[locale],paths,strict:true});
+ for(const [url,html]of base)for(const locale of locales){let translated=localizeHtml(html,{locale,base:url,origin,dictionary:dictionaries[locale],paths,available:locales,strict:true});
   translated=translated.replace('</head>','<script id="locale-ui" type="application/json">'+JSON.stringify({locale,messages:ui[locale]}).replaceAll('<','\\u003c')+'</script></head>');
   if(url==='/request-a-quote/')translated=translated.replace('<form id="quote-form"','<form data-locale="'+locale+'" id="quote-form"');
   const localized=localePath(url,locale);pages[localized]=translated;const output=path.join('static-site',localized,'index.html');fs.mkdirSync(path.dirname(output),{recursive:true});writeFile(output,translated);

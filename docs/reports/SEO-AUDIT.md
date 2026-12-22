@@ -4,26 +4,26 @@ Source audit, not a search-engine indexing or rich-result validation.
 
 ```json
 {
-  "generatedPages": 811,
-  "indexablePages": 780,
-  "metadataComplete": 780,
+  "generatedPages": 136,
+  "indexablePages": 130,
+  "metadataComplete": 130,
   "uniqueTitlesAndDescriptionsPerLanguage": true,
   "languageAlternates": 7,
   "schemas": {
-    "Organization": 780,
-    "WebSite": 6,
-    "WebPage": 744,
-    "BreadcrumbList": 774,
-    "CollectionPage": 30,
-    "Service": 162,
-    "BlogPosting": 288,
-    "FAQPage": 78,
-    "ProfilePage": 6,
-    "TechArticle": 30
+    "Organization": 130,
+    "WebSite": 1,
+    "WebPage": 124,
+    "BreadcrumbList": 129,
+    "CollectionPage": 5,
+    "Service": 27,
+    "BlogPosting": 48,
+    "FAQPage": 13,
+    "ProfilePage": 1,
+    "TechArticle": 5
   },
   "sitemapSections": 8,
-  "sitemapURLs": 780,
-  "descriptionOver200": 70
+  "sitemapURLs": 130,
+  "descriptionOver200": 0
 }
 ```
 
