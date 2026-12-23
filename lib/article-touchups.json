@@ -1,0 +1,106 @@
+[
+ {
+  "id": "2026-12-touchup-aluminum-screws-vs-steel",
+  "slug": "aluminum-screws-vs-steel-or-stainless-when-aluminum-makes-sense",
+  "fields": {
+   "metaTitle": {
+    "from": "Aluminum Screws vs Steel or Stainless: When Aluminum Makes Sense",
+    "to": "Aluminum Screws vs Steel or Stainless Steel"
+   },
+   "description": {
+    "from": "Aluminum alloy screws exist, and custom machined screws in 6061-T6 or 6082-T6 are a normal request. The useful question is not whether they exist but whether aluminum is the right choice for your joint. Compared with coated steel or a specified stainless grade, aluminum usually trades load capacity and thread durabilit",
+    "to": "Compare aluminum screws with coated steel and stainless: where the lower weight helps, what thread durability costs, and what to state in the RFQ."
+   }
+  },
+  "links": [
+   {
+    "path": "/blog/self-locking-thread-prevailing-torque-specification/",
+    "label": "self-locking threads and prevailing torque"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-touchup-self-locking-thread-prev",
+  "slug": "self-locking-thread-prevailing-torque-specification",
+  "fields": {
+   "metaTitle": {
+    "from": "Self-locking screw threads: specifying prevailing torque in the RFQ",
+    "to": "Self-Locking Threads: Prevailing Torque in RFQs"
+   },
+   "description": {
+    "from": "How to write a self-locking (prevailing-torque) screw requirement the supplier can quote and check: locking zone, final coated condition, reuse statement and a functional torque check kept separate from thread gauging.",
+    "to": "Write a prevailing-torque screw requirement a supplier can quote and check: locking zone, coated condition, reuse and a separate torque check."
+   }
+  },
+  "links": [
+   {
+    "path": "/blog/thread-runout-undercut-transition-drawing/",
+    "label": "thread runout, relief and geometric runout"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-touchup-schrauben-nach-zeichnung",
+  "slug": "schrauben-nach-zeichnung-custom-screw-drawing-buyers",
+  "fields": {
+   "title": {
+    "from": "Schrauben nach Zeichnung: Custom Screw Drawing Guide for Buyers",
+    "to": "Custom Screws to Drawing: A Drawing Guide for Buyers"
+   },
+   "metaTitle": {
+    "from": "Schrauben nach Zeichnung: Custom Screw Drawing Guide",
+    "to": "Custom Screws to Drawing: A Buyer’s Drawing Guide"
+   }
+  },
+  "links": [
+   {
+    "path": "/blog/thread-runout-undercut-transition-drawing/",
+    "label": "thread runout, relief and geometric runout"
+   },
+   {
+    "path": "/blog/aluminum-screws-vs-steel-or-stainless-when-aluminum-makes-sense/",
+    "label": "aluminum screws compared with steel and stainless"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-touchup-custom-screw-quotation-c",
+  "slug": "custom-screw-quotation-checklist",
+  "fields": {
+   "description": {
+    "from": "A useful quotation starts with a clear specification. A drawing is the best starting point, but a sample, sketch or assembly description can also help define the next questions.",
+    "to": "What a custom screw RFQ needs: drawing or sample, material, finish, quantity and acceptance requirements, so the first quotation is usable."
+   }
+  },
+  "links": [
+   {
+    "path": "/blog/schrauben-nach-zeichnung-custom-screw-drawing-buyers/",
+    "label": "drawing guide for custom screws"
+   },
+   {
+    "path": "/blog/aluminum-screws-vs-steel-or-stainless-when-aluminum-makes-sense/",
+    "label": "aluminum screws compared with steel and stainless"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-touchup-thread-runout-undercut-t",
+  "slug": "thread-runout-undercut-transition-drawing",
+  "fields": {
+   "description": {
+    "from": "Distinguish incomplete thread regions, relief grooves and datum-based geometric runout. Define seating clearance, usable engagement and separate acceptance checks.",
+    "to": "Separate incomplete threads, relief grooves and geometric runout on a drawing. Define seating clearance, usable engagement and acceptance checks."
+   }
+  },
+  "links": [
+   {
+    "path": "/blog/schrauben-nach-zeichnung-custom-screw-drawing-buyers/",
+    "label": "drawing guide for custom screws"
+   },
+   {
+    "path": "/blog/self-locking-thread-prevailing-torque-specification/",
+    "label": "self-locking threads and prevailing torque"
+   }
+  ]
+ }
+]

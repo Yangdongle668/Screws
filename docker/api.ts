@@ -14,6 +14,7 @@ export {backupResponse} from '../lib/backup-api';
 
 export {validate as validateArticle} from '../lib/editorial-api';
 
+export {applyArticleTouchups} from '../lib/article-touchups';
 export {applyEditorialCorrections,correctionFingerprint} from '../lib/editorial-corrections';
 
 export {editableFields,patchEditable} from '../lib/content-html';
