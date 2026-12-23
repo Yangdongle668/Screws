@@ -1,31 +1,31 @@
 {
  "/": {
-  "hash": "6f038420457bf4f0",
-  "lastmod": "2026-12-22T11:13:58.652Z"
+  "hash": "90939155c7061e5e",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/products/": {
   "hash": "835739cffbfd786a",
   "lastmod": "2026-12-22T12:00:27.756Z"
  },
  "/products/custom-screws/": {
-  "hash": "faf8f910618b667d",
-  "lastmod": "2026-12-22T11:58:08.508Z"
+  "hash": "29e027f84b5451fa",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/products/shoulder-screws/": {
-  "hash": "fb0321a036d8cdae",
-  "lastmod": "2026-12-23T01:03:17.924Z"
+  "hash": "581708c85e7a4fd7",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/products/captive-screws/": {
-  "hash": "755cea759a0743a7",
-  "lastmod": "2026-12-23T01:03:17.924Z"
+  "hash": "752f02156f51598e",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/products/special-head-screws/": {
-  "hash": "16d4086bd6e6dfa2",
-  "lastmod": "2026-12-22T12:05:40.284Z"
+  "hash": "8552bcc11397a7bc",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/capabilities/": {
-  "hash": "cad19f9a4a19f646",
-  "lastmod": "2026-12-22T12:00:27.756Z"
+  "hash": "0ccb90c0420b1769",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/quality/": {
   "hash": "2c6d392c73349184",
@@ -220,112 +220,112 @@
   "lastmod": "2026-11-23T08:50:12+08:00"
  },
  "/products/core-custom-screws/": {
-  "hash": "85e488c94dbf462c",
-  "lastmod": "2026-12-22T12:00:27.756Z"
+  "hash": "2df25dd5bc716ab6",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/products/special-head-bolts/": {
-  "hash": "95c7ef714f501c9f",
-  "lastmod": "2026-12-22T12:00:27.756Z"
+  "hash": "f5479a83e447860c",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/products/special-thread-screws/": {
-  "hash": "1fb90080ffd074e3",
-  "lastmod": "2026-12-22T12:00:27.756Z"
+  "hash": "366b1fd40ebb9549",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/products/compound-structure-screws/": {
-  "hash": "79ab1558be8a7a71",
-  "lastmod": "2026-12-22T12:00:27.756Z"
+  "hash": "f21b76948cdde380",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/products/security-screws/": {
-  "hash": "9f38c89166cf1c5e",
-  "lastmod": "2026-12-23T01:03:17.924Z"
+  "hash": "1e7b535bdff396c1",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/products/hollow-screws/": {
-  "hash": "981734095060044b",
-  "lastmod": "2026-12-23T01:03:17.924Z"
+  "hash": "68e83cd436b14a06",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/products/flange-screws/": {
-  "hash": "92b9c746dbf41e00",
-  "lastmod": "2026-12-23T01:03:17.924Z"
+  "hash": "d239a6b291b12d0a",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/products/knurled-thumb-screws/": {
-  "hash": "d3f7e171dbfb3cc0",
-  "lastmod": "2026-12-23T01:03:17.924Z"
+  "hash": "43282b4657a66eed",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/products/set-screws/": {
-  "hash": "594a1e93332d3721",
-  "lastmod": "2026-12-22T12:05:40.284Z"
+  "hash": "224fe9bc0065b5b3",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/products/t-slot-bolts/": {
-  "hash": "de69859af5e1410f",
-  "lastmod": "2026-12-22T12:18:52.310Z"
+  "hash": "9c000e8b04441b52",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/products/eye-bolts/": {
-  "hash": "6537cd76b7854897",
-  "lastmod": "2026-12-22T12:18:52.310Z"
+  "hash": "b798e02c7fde323d",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/products/lifting-eye-bolts/": {
-  "hash": "780c5de3e8e2a566",
-  "lastmod": "2026-12-22T12:18:52.310Z"
+  "hash": "4f8a1e3b822fa135",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/products/u-bolts/": {
-  "hash": "2afcfc00c645e7f5",
-  "lastmod": "2026-12-22T12:18:52.310Z"
+  "hash": "0fb4138edb20625a",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/products/square-head-bolts/": {
-  "hash": "8526873a9cf1e84f",
-  "lastmod": "2026-12-22T12:18:52.310Z"
+  "hash": "6004ddd455936660",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/products/carriage-bolts/": {
-  "hash": "af6ab942580e1a37",
-  "lastmod": "2026-12-22T12:18:52.310Z"
+  "hash": "b59197939c7fdb8f",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/products/eccentric-screws/": {
-  "hash": "a6184ace2fc1c2ea",
-  "lastmod": "2026-12-22T12:18:52.310Z"
+  "hash": "8738c6f32ab1be55",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/products/double-ended-studs/": {
-  "hash": "2acec5c392914dc3",
-  "lastmod": "2026-12-22T12:18:52.310Z"
+  "hash": "7cdf7ff1a1c59d96",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/products/fine-thread-screws/": {
-  "hash": "bc8903d2a86cee13",
-  "lastmod": "2026-12-22T12:18:52.310Z"
+  "hash": "cd2046e1171ba269",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/products/special-thread-profiles/": {
-  "hash": "b8dd9d4efb29ec88",
-  "lastmod": "2026-12-22T12:18:52.310Z"
+  "hash": "c763c4c4bc022619",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/products/modified-tip-self-tapping-screws/": {
-  "hash": "c9a48a44420cbf0c",
-  "lastmod": "2026-12-22T12:18:52.310Z"
+  "hash": "948cfb1abccd2a0a",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/products/reduced-shank-screws/": {
-  "hash": "4a06d6f3ca44e149",
-  "lastmod": "2026-12-22T12:18:52.310Z"
+  "hash": "4b6cd33ba16e270f",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/products/tapered-screws/": {
-  "hash": "16b14c2e103cc580",
-  "lastmod": "2026-12-22T12:18:52.310Z"
+  "hash": "d9dfa97768c34301",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/products/locating-pin-screws/": {
-  "hash": "8aadf201197cbf55",
-  "lastmod": "2026-12-22T12:18:52.310Z"
+  "hash": "8907ba00395e594d",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/products/double-ended-shoulder-screws/": {
-  "hash": "33a734988331d607",
-  "lastmod": "2026-12-22T12:18:52.310Z"
+  "hash": "eaac8630939dcc93",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/products/cross-drilled-screws/": {
-  "hash": "8ef36542ac106bcb",
-  "lastmod": "2026-12-22T12:18:52.310Z"
+  "hash": "8897597ecfe48837",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/products/multi-step-screws/": {
-  "hash": "c68479f256eb0a39",
-  "lastmod": "2026-12-22T12:18:52.310Z"
+  "hash": "631e0ad6c6c21372",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/products/custom-clinch-fasteners/": {
-  "hash": "03df3cbe18a49b41",
-  "lastmod": "2026-12-22T12:18:52.310Z"
+  "hash": "8a407b302dab90d6",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/capabilities/cold-heading/": {
   "hash": "2379cea51a738fbe",
@@ -344,8 +344,8 @@
   "lastmod": "2026-12-22T11:58:08.508Z"
  },
  "/capabilities/threading/": {
-  "hash": "e75035323537cffb",
-  "lastmod": "2026-12-22T12:02:50.608Z"
+  "hash": "deced5543b06d1f1",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/capabilities/secondary-machining/": {
   "hash": "561c47ba0ccb8a24",
@@ -364,8 +364,8 @@
   "lastmod": "2026-12-23T01:03:17.924Z"
  },
  "/capabilities/inspection/": {
-  "hash": "f3a4ef84bc422d37",
-  "lastmod": "2026-12-22T11:58:08.508Z"
+  "hash": "d74aebbf5f8c6eae",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/materials/": {
   "hash": "2f493e38d090331e",
@@ -380,8 +380,8 @@
   "lastmod": "2026-12-22T12:04:01.387Z"
  },
  "/authors/theo-wan/": {
-  "hash": "cb7ba7ab4c80a4d7",
-  "lastmod": "2026-11-23T08:50:12+08:00"
+  "hash": "a9fa2033e01d54c2",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/industries/": {
   "hash": "3c7c85762e4a31df",
@@ -508,8 +508,8 @@
   "lastmod": "2026-11-30T16:02:53.992Z"
  },
  "/faq/": {
-  "hash": "3c6e586a208b4e0f",
-  "lastmod": "2026-11-23T08:50:12+08:00"
+  "hash": "84a4c8414adf732c",
+  "lastmod": "2026-12-23T01:28:19.051Z"
  },
  "/guides/": {
   "hash": "1087277e59dca674",

@@ -2684,3 +2684,26 @@ main:not(.home) .catalog-grid:has(.catalog-card > figure):has(> :nth-child(2):la
     color: #000;
   }
 }
+main:not(.home) .limits .company-facts {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+main:not(.home) .limits .company-facts small {
+  text-transform: none;
+}
+@media (max-width: 760px) {
+  main:not(.home) .limits .company-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 16px;
+  }
+  main:not(.home) .limits .company-facts p {
+    font-size: 15px;
+  }
+  main:not(.home) .catalog-grid:has(.catalog-card > figure):has(> :is(:nth-child(4), :nth-child(7), :nth-child(8)):last-child) {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 20px 16px;
+  }
+  main:not(.home) .section-top {
+    align-items: flex-start;
+    text-align: left;
+  }
+}

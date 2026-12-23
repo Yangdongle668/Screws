@@ -14,7 +14,7 @@ A sample or clear photograph can help start a discussion, but it does not establ
 
 ### Is there one minimum order quantity for every custom part?
 
-No single quantity is promised for all custom screws. Feasibility and the practical order quantity depend on geometry, material, tooling, route, treatment and the requested evidence. State the prototype quantity and expected production demand so that the team can review a suitable proposal. A minimum or economic quantity quoted for one design should not be applied to another without review.
+Engineering prototypes start from 10 pcs, small batches from 100 pcs and mass production from 5,000 pcs. Within that range, the practical order quantity depends on geometry, material, tooling, route, treatment and the requested evidence. State the prototype quantity and expected production demand so that the team can propose a suitable route. A minimum or economic quantity quoted for one design should not be applied to another without review.
 
 ## Samples and manufacturing
 

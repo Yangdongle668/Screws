@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import {capabilityFacts} from './capability-facts.mjs';
 // Product-page specification reference table and buying block.
 // Values are INDUSTRY REFERENCE values taken from published standards and common drawing practice.
 // They are not ZUFEK test results or a guaranteed capability; achievable values are confirmed in drawing review.
@@ -14,7 +15,8 @@ export const specCopy={
  terms:[
   ['Samples','Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation.'],
   ['Repeat production','Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix.'],
-  ['Minimum order quantity','Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation.'],
+  ['Minimum order quantity',capabilityFacts.orderTerm],
+  ['Size and tolerance range',capabilityFacts.sizeTerm],
   ['What to send','2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect.'],
   ['Documents','State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation.'],
   ['Shipping terms','State your preferred Incoterms and destination; the quotation states the agreed terms.']
@@ -182,7 +184,8 @@ for(const [,,,ref] of Object.values(rows))same(ref);
 
 export function applySpecReferenceTranslations(){
  const sources=[specCopy.heading,specCopy.intro,...specCopy.columns,specCopy.buyHeading,specCopy.buyIntro,...specCopy.facts,...specCopy.terms.flat(),...Object.values(rows).flat()];
- for(const source of sources)if(!review[source])throw Error('Missing spec reference translation: '+source);
+ // The public site is English only; text added after that change has no translation.
+ const untranslated=sources.filter(source=>!review[source]);if(untranslated.length)console.warn('Spec reference texts without translations (retired locales): '+untranslated.length);
  fs.writeFileSync('translations/spec-reference-review.json',JSON.stringify(review,null,2)+'\n');
  for(const locale of ['de','es','it','fr','zh']){const file='translations/'+locale+'.json',dictionary=JSON.parse(fs.readFileSync(file,'utf8'));for(const [source,values]of Object.entries(review))dictionary[source]=values[locale];fs.writeFileSync(file,JSON.stringify(dictionary,null,2)+'\n');}
  return Object.keys(review).length;

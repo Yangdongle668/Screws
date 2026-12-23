@@ -153,7 +153,7 @@ function layoutIndex(parts){
  parts=[...parts];const h=parts.findIndex(x=>/^<header class="page-heading/.test(x)),visual=take(parts,x=>/^<div class="process-visual/.test(x))[0];if(h<0)return visual?null:parts;
  if(visual)parts[h]=`<div class="detail-hero process-hero scene">${parts[h]}${visual}</div>`;
  const walls=take(parts,x=>/catalog-card/.test(x)&&/<figure/.test(x)),jump=take(parts,x=>/buyer-jump/.test(first(x)));
- let at=h+1;while(/^<nav/.test(parts[at]??''))at++;parts.splice(at,0,...walls);
+ let at=h+1;while(/^<nav|^<section class="[^"]*\blimits\b/.test(parts[at]??''))at++;parts.splice(at,0,...walls);
  return jump.length&&visual?parts:[...parts.slice(0,h+1),...jump,...parts.slice(h+1)];
 }
 

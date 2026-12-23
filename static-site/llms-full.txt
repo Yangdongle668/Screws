@@ -29,7 +29,7 @@ HTML pages are the primary source. This directory lists current indexable public
 
 ### Custom Screw Manufacturer in Dongguan, China
 Source: https://zufek.net/
-Last modified: 2026-12-22T11:13:58.652Z
+Last modified: 2026-12-23T01:28:19.051Z
 
 ### Custom metal screws manufacturer.
 
@@ -179,7 +179,7 @@ Screws for this industry Pause
 
 #### Making screws in Dalang since 2005
 
-10–15 days Typical tooling and samples, once the drawing is reviewed Millions Several million parts a month, depending on the product mix Parts that do not suit cold heading alone can take another route: heading with secondary machining , CNC turning or hot forging . Read about the company and samples or how checks are agreed .
+10–15 days Typical tooling and samples, once the drawing is reviewed Millions Several million parts a month, depending on the product mix M1–M24 Lengths from 2 to 200 mm. Sizes and tolerances From 10 pcs For prototypes, with engineering support Parts that do not suit cold heading alone can take another route: heading with secondary machining , CNC turning or hot forging . Read about the company and samples or how checks are agreed .
 
 #### Before you send a drawing
 
@@ -1039,13 +1039,39 @@ Prepare the RFQ checklist ↗ Compare complete manufacturing routes ↗
 
 ### Theo Wan — Engineering Lead
 Source: https://zufek.net/authors/theo-wan/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-12-23T01:28:19.051Z
 
 TW ZUFEK ENGINEERING
 
 ### Theo Wan 万天恩
 
-Theo Wan leads engineering at ZUFEK and writes the company’s practical guides on custom fastener specifications, manufacturing choices, inspection and procurement.
+Theo Wan leads engineering at ZUFEK. He has worked in the fastener industry since 2005 and writes the company’s technical guides.
+
+#### From the shop floor to engineering
+
+Theo began his career in 2005 in Dalang, Dongguan, on the manufacturing floor. There he learned how fasteners are made: material selection, cold heading, thread rolling, tooling, heat treatment and quality control.
+
+His work later grew from conventional fastener production to precision engineering, custom fastener development and more complex fastening solutions.
+
+With more than 20 years in the industry, he now works between the engineering concept and the production line, helping customers turn an idea into a part that is reliable, cost-effective and ready for volume production.
+
+Theo sees a fastener as more than a mechanical component: the right one improves product reliability, assembly efficiency and security.
+
+#### What Theo works on
+
+Custom and precision fastener development
+
+Non-standard screw design and manufacturing
+
+Anti-theft and security fasteners
+
+Material selection and mechanical performance
+
+Tooling and manufacturing process development
+
+Engineering support and mass production management
+
+Engineering and R&D at ZUFEK ↗
 
 #### Focus of the articles
 
@@ -1121,7 +1147,7 @@ By Theo Wan Read technical guide → View the complete technical blog ↗
 
 ### Custom fastener FAQ
 Source: https://zufek.net/faq/
-Last modified: 2026-11-23T08:50:12+08:00
+Last modified: 2026-12-23T01:28:19.051Z
 
 TECHNICAL INSIGHTS
 
@@ -1135,7 +1161,7 @@ RFQ checklist Request a quote What information is needed for a useful custom scr
 
 Can you work from a sample or a photograph? A sample or clear photograph can help start a discussion, but it does not establish hidden geometry, material condition, tolerances or performance requirements. The team must clarify those details and confirm a controlled drawing or specification before production. A similar external appearance is not evidence that two parts will be interchangeable in the intended assembly.
 
-Is there one minimum order quantity for every custom part? No single quantity is promised for all custom screws. Feasibility and the practical order quantity depend on geometry, material, tooling, route, treatment and the requested evidence. State the prototype quantity and expected production demand so that the team can review a suitable proposal. A minimum or economic quantity quoted for one design should not be applied to another without review.
+Is there one minimum order quantity for every custom part? Engineering prototypes start from 10 pcs, small batches from 100 pcs and mass production from 5,000 pcs. Within that range, the practical order quantity depends on geometry, material, tooling, route, treatment and the requested evidence. State the prototype quantity and expected production demand so that the team can propose a suitable route. A minimum or economic quantity quoted for one design should not be applied to another without review.
 
 #### Samples and manufacturing
 
@@ -1394,7 +1420,7 @@ Manufacturing routes & operations ↗ Material families & finishes ↗ Drive int
 
 ### Custom Screws from Your Drawing — Tooling & Samples
 Source: https://zufek.net/products/custom-screws/
-Last modified: 2026-12-22T11:58:08.508Z
+Last modified: 2026-12-23T01:28:19.051Z
 
 BUILT AROUND YOUR DRAWING
 
@@ -1448,7 +1474,7 @@ CCD vision inspection
 
 Component supply-chain projects for vehicle applications
 
-Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity From 10 pcs for engineering prototypes, 100 pcs for small batches and 5,000 pcs for mass production. The quantity for your part follows the manufacturing route and is confirmed in the quotation. Size and tolerance range Threads from M1 to M24 and lengths from 2 to 200 mm. Standard dimensional tolerance is ±0.05 mm; precision machining reaches ±0.01 mm after engineering review of the feature. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 #### Design notes
 
@@ -1584,7 +1610,7 @@ Threaded shanks, shoulders and tubular components photographed together
 
 ### Custom Shoulder Screws to Drawing
 Source: https://zufek.net/products/shoulder-screws/
-Last modified: 2026-12-23T01:03:17.924Z
+Last modified: 2026-12-23T01:28:19.051Z
 
 CORE CUSTOM SCREWS
 
@@ -1708,7 +1734,7 @@ CCD vision inspection
 
 Component supply-chain projects for vehicle applications
 
-Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity From 10 pcs for engineering prototypes, 100 pcs for small batches and 5,000 pcs for mass production. The quantity for your part follows the manufacturing route and is confirmed in the quotation. Size and tolerance range Threads from M1 to M24 and lengths from 2 to 200 mm. Standard dimensional tolerance is ±0.05 mm; precision machining reaches ±0.01 mm after engineering review of the feature. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 #### Design notes
 
@@ -1828,7 +1854,7 @@ Drawing and sample checks Quality planning Building a custom fastener inspection
 
 ### Captive Screws to Drawing
 Source: https://zufek.net/products/captive-screws/
-Last modified: 2026-12-23T01:03:17.924Z
+Last modified: 2026-12-23T01:28:19.051Z
 
 DESIGNED FOR RETENTION
 
@@ -1892,7 +1918,7 @@ CCD vision inspection
 
 Component supply-chain projects for vehicle applications
 
-Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity From 10 pcs for engineering prototypes, 100 pcs for small batches and 5,000 pcs for mass production. The quantity for your part follows the manufacturing route and is confirmed in the quotation. Size and tolerance range Threads from M1 to M24 and lengths from 2 to 200 mm. Standard dimensional tolerance is ±0.05 mm; precision machining reaches ±0.01 mm after engineering review of the feature. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 #### Design notes
 
@@ -1986,7 +2012,7 @@ Connect repair access, replacement-part control and evidence-backed product info
 
 ### Special Head Screws to Drawing
 Source: https://zufek.net/products/special-head-screws/
-Last modified: 2026-12-22T12:05:40.284Z
+Last modified: 2026-12-23T01:28:19.051Z
 
 APPLICATION-SPECIFIC GEOMETRY
 
@@ -2042,7 +2068,7 @@ CCD vision inspection
 
 Component supply-chain projects for vehicle applications
 
-Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity From 10 pcs for engineering prototypes, 100 pcs for small batches and 5,000 pcs for mass production. The quantity for your part follows the manufacturing route and is confirmed in the quotation. Size and tolerance range Threads from M1 to M24 and lengths from 2 to 200 mm. Standard dimensional tolerance is ±0.05 mm; precision machining reaches ±0.01 mm after engineering review of the feature. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 #### Design notes
 
@@ -2150,7 +2176,7 @@ Special-drive and custom-head fasteners for access panels, protective housings a
 
 ### Custom Shoulder, Security & Set Screws to Drawing
 Source: https://zufek.net/products/core-custom-screws/
-Last modified: 2026-12-22T12:00:27.756Z
+Last modified: 2026-12-23T01:28:19.051Z
 
 PRODUCT FAMILY COLLECTION
 
@@ -2262,11 +2288,11 @@ CCD vision inspection
 
 Component supply-chain projects for vehicle applications
 
-Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity From 10 pcs for engineering prototypes, 100 pcs for small batches and 5,000 pcs for mass production. The quantity for your part follows the manufacturing route and is confirmed in the quotation. Size and tolerance range Threads from M1 to M24 and lengths from 2 to 200 mm. Standard dimensional tolerance is ±0.05 mm; precision machining reaches ±0.01 mm after engineering review of the feature. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 ### Special Heads & Functional Bolts
 Source: https://zufek.net/products/special-head-bolts/
-Last modified: 2026-12-22T12:00:27.756Z
+Last modified: 2026-12-23T01:28:19.051Z
 
 PRODUCT FAMILY COLLECTION
 
@@ -2390,11 +2416,11 @@ CCD vision inspection
 
 Component supply-chain projects for vehicle applications
 
-Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity From 10 pcs for engineering prototypes, 100 pcs for small batches and 5,000 pcs for mass production. The quantity for your part follows the manufacturing route and is confirmed in the quotation. Size and tolerance range Threads from M1 to M24 and lengths from 2 to 200 mm. Standard dimensional tolerance is ±0.05 mm; precision machining reaches ±0.01 mm after engineering review of the feature. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 ### Special Thread & Shank Screws: Fine Pitch, Tapered
 Source: https://zufek.net/products/special-thread-screws/
-Last modified: 2026-12-22T12:00:27.756Z
+Last modified: 2026-12-23T01:28:19.051Z
 
 PRODUCT FAMILY COLLECTION
 
@@ -2500,11 +2526,11 @@ CCD vision inspection
 
 Component supply-chain projects for vehicle applications
 
-Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity From 10 pcs for engineering prototypes, 100 pcs for small batches and 5,000 pcs for mass production. The quantity for your part follows the manufacturing route and is confirmed in the quotation. Size and tolerance range Threads from M1 to M24 and lengths from 2 to 200 mm. Standard dimensional tolerance is ±0.05 mm; precision machining reaches ±0.01 mm after engineering review of the feature. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 ### Multi-Feature Custom Screws: Cross Holes & Press-In
 Source: https://zufek.net/products/compound-structure-screws/
-Last modified: 2026-12-22T12:00:27.756Z
+Last modified: 2026-12-23T01:28:19.051Z
 
 PRODUCT FAMILY COLLECTION
 
@@ -2608,11 +2634,11 @@ CCD vision inspection
 
 Component supply-chain projects for vehicle applications
 
-Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity From 10 pcs for engineering prototypes, 100 pcs for small batches and 5,000 pcs for mass production. The quantity for your part follows the manufacturing route and is confirmed in the quotation. Size and tolerance range Threads from M1 to M24 and lengths from 2 to 200 mm. Standard dimensional tolerance is ±0.05 mm; precision machining reaches ±0.01 mm after engineering review of the feature. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 ### Security & Tamper-Resistant Screws to Drawing
 Source: https://zufek.net/products/security-screws/
-Last modified: 2026-12-23T01:03:17.924Z
+Last modified: 2026-12-23T01:28:19.051Z
 
 CORE CUSTOM SCREWS
 
@@ -2714,7 +2740,7 @@ CCD vision inspection
 
 Component supply-chain projects for vehicle applications
 
-Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity From 10 pcs for engineering prototypes, 100 pcs for small batches and 5,000 pcs for mass production. The quantity for your part follows the manufacturing route and is confirmed in the quotation. Size and tolerance range Threads from M1 to M24 and lengths from 2 to 200 mm. Standard dimensional tolerance is ±0.05 mm; precision machining reaches ±0.01 mm after engineering review of the feature. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 #### Design notes
 
@@ -2842,7 +2868,7 @@ Connect repair access, replacement-part control and evidence-backed product info
 
 ### Custom Hollow & Through-Hole Screws
 Source: https://zufek.net/products/hollow-screws/
-Last modified: 2026-12-23T01:03:17.924Z
+Last modified: 2026-12-23T01:28:19.051Z
 
 CORE CUSTOM SCREWS
 
@@ -2960,7 +2986,7 @@ CCD vision inspection
 
 Component supply-chain projects for vehicle applications
 
-Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity From 10 pcs for engineering prototypes, 100 pcs for small batches and 5,000 pcs for mass production. The quantity for your part follows the manufacturing route and is confirmed in the quotation. Size and tolerance range Threads from M1 to M24 and lengths from 2 to 200 mm. Standard dimensional tolerance is ±0.05 mm; precision machining reaches ±0.01 mm after engineering review of the feature. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 #### Design notes
 
@@ -3062,7 +3088,7 @@ Review data-centre equipment fasteners for service access, captive retention, co
 
 ### Custom Flange Screws to Drawing
 Source: https://zufek.net/products/flange-screws/
-Last modified: 2026-12-23T01:03:17.924Z
+Last modified: 2026-12-23T01:28:19.051Z
 
 CORE CUSTOM SCREWS
 
@@ -3162,7 +3188,7 @@ CCD vision inspection
 
 Component supply-chain projects for vehicle applications
 
-Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity From 10 pcs for engineering prototypes, 100 pcs for small batches and 5,000 pcs for mass production. The quantity for your part follows the manufacturing route and is confirmed in the quotation. Size and tolerance range Threads from M1 to M24 and lengths from 2 to 200 mm. Standard dimensional tolerance is ±0.05 mm; precision machining reaches ±0.01 mm after engineering review of the feature. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 #### Design notes
 
@@ -3294,7 +3320,7 @@ Review EV charging enclosure screws through joint function, gasket stack, securi
 
 ### Knurled Thumb & Adjustment Screws to Drawing
 Source: https://zufek.net/products/knurled-thumb-screws/
-Last modified: 2026-12-23T01:03:17.924Z
+Last modified: 2026-12-23T01:28:19.051Z
 
 CORE CUSTOM SCREWS
 
@@ -3394,7 +3420,7 @@ CCD vision inspection
 
 Component supply-chain projects for vehicle applications
 
-Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity From 10 pcs for engineering prototypes, 100 pcs for small batches and 5,000 pcs for mass production. The quantity for your part follows the manufacturing route and is confirmed in the quotation. Size and tolerance range Threads from M1 to M24 and lengths from 2 to 200 mm. Standard dimensional tolerance is ±0.05 mm; precision machining reaches ±0.01 mm after engineering review of the feature. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 #### Design notes
 
@@ -3524,7 +3550,7 @@ How automation teams can specify shoulder screws for locating, pivoting and adju
 
 ### Custom Set Screws & Grub Screws to Drawing
 Source: https://zufek.net/products/set-screws/
-Last modified: 2026-12-22T12:05:40.284Z
+Last modified: 2026-12-23T01:28:19.051Z
 
 CORE CUSTOM SCREWS
 
@@ -3628,7 +3654,7 @@ CCD vision inspection
 
 Component supply-chain projects for vehicle applications
 
-Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity From 10 pcs for engineering prototypes, 100 pcs for small batches and 5,000 pcs for mass production. The quantity for your part follows the manufacturing route and is confirmed in the quotation. Size and tolerance range Threads from M1 to M24 and lengths from 2 to 200 mm. Standard dimensional tolerance is ±0.05 mm; precision machining reaches ±0.01 mm after engineering review of the feature. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 #### Design notes
 
@@ -3734,7 +3760,7 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ### Custom T-Slot Bolts to Drawing
 Source: https://zufek.net/products/t-slot-bolts/
-Last modified: 2026-12-22T12:18:52.310Z
+Last modified: 2026-12-23T01:28:19.051Z
 
 SPECIAL HEADS & FUNCTIONAL BOLTS
 
@@ -3816,7 +3842,7 @@ CCD vision inspection
 
 Component supply-chain projects for vehicle applications
 
-Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity From 10 pcs for engineering prototypes, 100 pcs for small batches and 5,000 pcs for mass production. The quantity for your part follows the manufacturing route and is confirmed in the quotation. Size and tolerance range Threads from M1 to M24 and lengths from 2 to 200 mm. Standard dimensional tolerance is ±0.05 mm; precision machining reaches ±0.01 mm after engineering review of the feature. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 #### Design notes
 
@@ -3900,7 +3926,7 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ### Custom Eye & Articulating Bolts to Drawing
 Source: https://zufek.net/products/eye-bolts/
-Last modified: 2026-12-22T12:18:52.310Z
+Last modified: 2026-12-23T01:28:19.051Z
 
 SPECIAL HEADS & FUNCTIONAL BOLTS
 
@@ -3976,7 +4002,7 @@ CCD vision inspection
 
 Component supply-chain projects for vehicle applications
 
-Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity From 10 pcs for engineering prototypes, 100 pcs for small batches and 5,000 pcs for mass production. The quantity for your part follows the manufacturing route and is confirmed in the quotation. Size and tolerance range Threads from M1 to M24 and lengths from 2 to 200 mm. Standard dimensional tolerance is ±0.05 mm; precision machining reaches ±0.01 mm after engineering review of the feature. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 #### Design notes
 
@@ -4056,7 +4082,7 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ### Custom Lifting Eye Bolt Designs to Drawing
 Source: https://zufek.net/products/lifting-eye-bolts/
-Last modified: 2026-12-22T12:18:52.310Z
+Last modified: 2026-12-23T01:28:19.051Z
 
 SPECIAL HEADS & FUNCTIONAL BOLTS
 
@@ -4134,7 +4160,7 @@ CCD vision inspection
 
 Component supply-chain projects for vehicle applications
 
-Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity From 10 pcs for engineering prototypes, 100 pcs for small batches and 5,000 pcs for mass production. The quantity for your part follows the manufacturing route and is confirmed in the quotation. Size and tolerance range Threads from M1 to M24 and lengths from 2 to 200 mm. Standard dimensional tolerance is ±0.05 mm; precision machining reaches ±0.01 mm after engineering review of the feature. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 #### Design notes
 
@@ -4210,7 +4236,7 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ### Custom U-Bolts to Drawing
 Source: https://zufek.net/products/u-bolts/
-Last modified: 2026-12-22T12:18:52.310Z
+Last modified: 2026-12-23T01:28:19.051Z
 
 SPECIAL HEADS & FUNCTIONAL BOLTS
 
@@ -4286,7 +4312,7 @@ CCD vision inspection
 
 Component supply-chain projects for vehicle applications
 
-Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity From 10 pcs for engineering prototypes, 100 pcs for small batches and 5,000 pcs for mass production. The quantity for your part follows the manufacturing route and is confirmed in the quotation. Size and tolerance range Threads from M1 to M24 and lengths from 2 to 200 mm. Standard dimensional tolerance is ±0.05 mm; precision machining reaches ±0.01 mm after engineering review of the feature. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 #### Design notes
 
@@ -4362,7 +4388,7 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ### Custom Square Head Bolts to Drawing
 Source: https://zufek.net/products/square-head-bolts/
-Last modified: 2026-12-22T12:18:52.310Z
+Last modified: 2026-12-23T01:28:19.051Z
 
 SPECIAL HEADS & FUNCTIONAL BOLTS
 
@@ -4438,7 +4464,7 @@ CCD vision inspection
 
 Component supply-chain projects for vehicle applications
 
-Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity From 10 pcs for engineering prototypes, 100 pcs for small batches and 5,000 pcs for mass production. The quantity for your part follows the manufacturing route and is confirmed in the quotation. Size and tolerance range Threads from M1 to M24 and lengths from 2 to 200 mm. Standard dimensional tolerance is ±0.05 mm; precision machining reaches ±0.01 mm after engineering review of the feature. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 #### Design notes
 
@@ -4518,7 +4544,7 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ### Custom Carriage Bolts to Drawing
 Source: https://zufek.net/products/carriage-bolts/
-Last modified: 2026-12-22T12:18:52.310Z
+Last modified: 2026-12-23T01:28:19.051Z
 
 SPECIAL HEADS & FUNCTIONAL BOLTS
 
@@ -4594,7 +4620,7 @@ CCD vision inspection
 
 Component supply-chain projects for vehicle applications
 
-Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity From 10 pcs for engineering prototypes, 100 pcs for small batches and 5,000 pcs for mass production. The quantity for your part follows the manufacturing route and is confirmed in the quotation. Size and tolerance range Threads from M1 to M24 and lengths from 2 to 200 mm. Standard dimensional tolerance is ±0.05 mm; precision machining reaches ±0.01 mm after engineering review of the feature. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 #### Design notes
 
@@ -4670,7 +4696,7 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ### Eccentric & Angled Head Screws to Drawing
 Source: https://zufek.net/products/eccentric-screws/
-Last modified: 2026-12-22T12:18:52.310Z
+Last modified: 2026-12-23T01:28:19.051Z
 
 SPECIAL HEADS & FUNCTIONAL BOLTS
 
@@ -4746,7 +4772,7 @@ CCD vision inspection
 
 Component supply-chain projects for vehicle applications
 
-Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity From 10 pcs for engineering prototypes, 100 pcs for small batches and 5,000 pcs for mass production. The quantity for your part follows the manufacturing route and is confirmed in the quotation. Size and tolerance range Threads from M1 to M24 and lengths from 2 to 200 mm. Standard dimensional tolerance is ±0.05 mm; precision machining reaches ±0.01 mm after engineering review of the feature. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 #### Design notes
 
@@ -4826,7 +4852,7 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ### Custom Double-Ended Studs to Drawing
 Source: https://zufek.net/products/double-ended-studs/
-Last modified: 2026-12-22T12:18:52.310Z
+Last modified: 2026-12-23T01:28:19.051Z
 
 SPECIAL HEADS & FUNCTIONAL BOLTS
 
@@ -4908,7 +4934,7 @@ CCD vision inspection
 
 Component supply-chain projects for vehicle applications
 
-Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity From 10 pcs for engineering prototypes, 100 pcs for small batches and 5,000 pcs for mass production. The quantity for your part follows the manufacturing route and is confirmed in the quotation. Size and tolerance range Threads from M1 to M24 and lengths from 2 to 200 mm. Standard dimensional tolerance is ±0.05 mm; precision machining reaches ±0.01 mm after engineering review of the feature. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 #### Design notes
 
@@ -5010,7 +5036,7 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ### Fine & Extra-Fine Pitch Screws to Drawing
 Source: https://zufek.net/products/fine-thread-screws/
-Last modified: 2026-12-22T12:18:52.310Z
+Last modified: 2026-12-23T01:28:19.051Z
 
 SPECIAL THREADS & SHANKS
 
@@ -5088,7 +5114,7 @@ CCD vision inspection
 
 Component supply-chain projects for vehicle applications
 
-Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity From 10 pcs for engineering prototypes, 100 pcs for small batches and 5,000 pcs for mass production. The quantity for your part follows the manufacturing route and is confirmed in the quotation. Size and tolerance range Threads from M1 to M24 and lengths from 2 to 200 mm. Standard dimensional tolerance is ±0.05 mm; precision machining reaches ±0.01 mm after engineering review of the feature. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 #### Design notes
 
@@ -5182,7 +5208,7 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ### Special & Compound Thread Profiles to Drawing
 Source: https://zufek.net/products/special-thread-profiles/
-Last modified: 2026-12-22T12:18:52.310Z
+Last modified: 2026-12-23T01:28:19.051Z
 
 SPECIAL THREADS & SHANKS
 
@@ -5250,7 +5276,7 @@ CCD vision inspection
 
 Component supply-chain projects for vehicle applications
 
-Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity From 10 pcs for engineering prototypes, 100 pcs for small batches and 5,000 pcs for mass production. The quantity for your part follows the manufacturing route and is confirmed in the quotation. Size and tolerance range Threads from M1 to M24 and lengths from 2 to 200 mm. Standard dimensional tolerance is ±0.05 mm; precision machining reaches ±0.01 mm after engineering review of the feature. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 #### Design notes
 
@@ -5338,7 +5364,7 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ### Modified-Tip Self-Tapping Screws to Drawing
 Source: https://zufek.net/products/modified-tip-self-tapping-screws/
-Last modified: 2026-12-22T12:18:52.310Z
+Last modified: 2026-12-23T01:28:19.051Z
 
 SPECIAL THREADS & SHANKS
 
@@ -5416,7 +5442,7 @@ CCD vision inspection
 
 Component supply-chain projects for vehicle applications
 
-Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity From 10 pcs for engineering prototypes, 100 pcs for small batches and 5,000 pcs for mass production. The quantity for your part follows the manufacturing route and is confirmed in the quotation. Size and tolerance range Threads from M1 to M24 and lengths from 2 to 200 mm. Standard dimensional tolerance is ±0.05 mm; precision machining reaches ±0.01 mm after engineering review of the feature. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 #### Design notes
 
@@ -5500,7 +5526,7 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ### Reduced & Variable Shank Screws to Drawing
 Source: https://zufek.net/products/reduced-shank-screws/
-Last modified: 2026-12-22T12:18:52.310Z
+Last modified: 2026-12-23T01:28:19.051Z
 
 SPECIAL THREADS & SHANKS
 
@@ -5568,7 +5594,7 @@ CCD vision inspection
 
 Component supply-chain projects for vehicle applications
 
-Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity From 10 pcs for engineering prototypes, 100 pcs for small batches and 5,000 pcs for mass production. The quantity for your part follows the manufacturing route and is confirmed in the quotation. Size and tolerance range Threads from M1 to M24 and lengths from 2 to 200 mm. Standard dimensional tolerance is ±0.05 mm; precision machining reaches ±0.01 mm after engineering review of the feature. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 #### Design notes
 
@@ -5644,7 +5670,7 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ### Tapered Shank & Cone Screws to Drawing
 Source: https://zufek.net/products/tapered-screws/
-Last modified: 2026-12-22T12:18:52.310Z
+Last modified: 2026-12-23T01:28:19.051Z
 
 SPECIAL THREADS & SHANKS
 
@@ -5710,7 +5736,7 @@ CCD vision inspection
 
 Component supply-chain projects for vehicle applications
 
-Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity From 10 pcs for engineering prototypes, 100 pcs for small batches and 5,000 pcs for mass production. The quantity for your part follows the manufacturing route and is confirmed in the quotation. Size and tolerance range Threads from M1 to M24 and lengths from 2 to 200 mm. Standard dimensional tolerance is ±0.05 mm; precision machining reaches ±0.01 mm after engineering review of the feature. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 #### Design notes
 
@@ -5790,7 +5816,7 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ### Screws with Integral Locating Pins to Drawing
 Source: https://zufek.net/products/locating-pin-screws/
-Last modified: 2026-12-22T12:18:52.310Z
+Last modified: 2026-12-23T01:28:19.051Z
 
 COMPOUND STRUCTURES
 
@@ -5862,7 +5888,7 @@ CCD vision inspection
 
 Component supply-chain projects for vehicle applications
 
-Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity From 10 pcs for engineering prototypes, 100 pcs for small batches and 5,000 pcs for mass production. The quantity for your part follows the manufacturing route and is confirmed in the quotation. Size and tolerance range Threads from M1 to M24 and lengths from 2 to 200 mm. Standard dimensional tolerance is ±0.05 mm; precision machining reaches ±0.01 mm after engineering review of the feature. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 #### Design notes
 
@@ -5942,7 +5968,7 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ### Double-Ended Shoulder Screws to Drawing
 Source: https://zufek.net/products/double-ended-shoulder-screws/
-Last modified: 2026-12-22T12:18:52.310Z
+Last modified: 2026-12-23T01:28:19.051Z
 
 COMPOUND STRUCTURES
 
@@ -6014,7 +6040,7 @@ CCD vision inspection
 
 Component supply-chain projects for vehicle applications
 
-Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity From 10 pcs for engineering prototypes, 100 pcs for small batches and 5,000 pcs for mass production. The quantity for your part follows the manufacturing route and is confirmed in the quotation. Size and tolerance range Threads from M1 to M24 and lengths from 2 to 200 mm. Standard dimensional tolerance is ±0.05 mm; precision machining reaches ±0.01 mm after engineering review of the feature. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 #### Design notes
 
@@ -6090,7 +6116,7 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ### Cross-Drilled & Head-Hole Screws to Drawing
 Source: https://zufek.net/products/cross-drilled-screws/
-Last modified: 2026-12-22T12:18:52.310Z
+Last modified: 2026-12-23T01:28:19.051Z
 
 COMPOUND STRUCTURES
 
@@ -6156,7 +6182,7 @@ CCD vision inspection
 
 Component supply-chain projects for vehicle applications
 
-Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity From 10 pcs for engineering prototypes, 100 pcs for small batches and 5,000 pcs for mass production. The quantity for your part follows the manufacturing route and is confirmed in the quotation. Size and tolerance range Threads from M1 to M24 and lengths from 2 to 200 mm. Standard dimensional tolerance is ±0.05 mm; precision machining reaches ±0.01 mm after engineering review of the feature. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 #### Design notes
 
@@ -6236,7 +6262,7 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ### Multi-Step & Multi-Shoulder Screws to Drawing
 Source: https://zufek.net/products/multi-step-screws/
-Last modified: 2026-12-22T12:18:52.310Z
+Last modified: 2026-12-23T01:28:19.051Z
 
 COMPOUND STRUCTURES
 
@@ -6308,7 +6334,7 @@ CCD vision inspection
 
 Component supply-chain projects for vehicle applications
 
-Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity From 10 pcs for engineering prototypes, 100 pcs for small batches and 5,000 pcs for mass production. The quantity for your part follows the manufacturing route and is confirmed in the quotation. Size and tolerance range Threads from M1 to M24 and lengths from 2 to 200 mm. Standard dimensional tolerance is ±0.05 mm; precision machining reaches ±0.01 mm after engineering review of the feature. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 #### Design notes
 
@@ -6392,7 +6418,7 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ### Custom Clinch Screws & Studs to Drawing
 Source: https://zufek.net/products/custom-clinch-fasteners/
-Last modified: 2026-12-22T12:18:52.310Z
+Last modified: 2026-12-23T01:28:19.051Z
 
 COMPOUND STRUCTURES
 
@@ -6458,7 +6484,7 @@ CCD vision inspection
 
 Component supply-chain projects for vehicle applications
 
-Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity Depends on the manufacturing route: cold-headed parts usually need larger lots than turned parts. The quantity is confirmed in the quotation. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
+Samples Tooling and samples take approximately 10–15 days after drawing review and quotation confirmation. Repeat production Delivery for repeat orders is quoted for each part and quantity. Monthly capacity is approximately several million parts across the product mix. Minimum order quantity From 10 pcs for engineering prototypes, 100 pcs for small batches and 5,000 pcs for mass production. The quantity for your part follows the manufacturing route and is confirmed in the quotation. Size and tolerance range Threads from M1 to M24 and lengths from 2 to 200 mm. Standard dimensional tolerance is ±0.05 mm; precision machining reaches ±0.01 mm after engineering review of the feature. What to send 2D drawing (PDF) and 3D model (STEP), material and finish, sample and annual quantity, and the critical features you will inspect. Documents State the documents you need, such as a dimensional report or an EN 10204 3.1 material certificate, so they are included in the quotation. Shipping terms State your preferred Incoterms and destination; the quotation states the agreed terms.
 
 #### Design notes
 
@@ -7062,13 +7088,23 @@ Use stage gates to move from geometry samples to approved repeat production, pre
 
 ### Custom Fastener Manufacturing Routes & Processes
 Source: https://zufek.net/capabilities/
-Last modified: 2026-12-22T12:00:27.756Z
+Last modified: 2026-12-23T01:28:19.051Z
 
 THE COMPLETE MANUFACTURING CHAIN
 
 ### From raw stock. To a verified requirement.
 
 Select a forming route, define the functional operations and agree the final material, surface and inspection condition.
+
+#### What we can make
+
+Thread diameter M1–M24 Other sizes on request
+
+Length 2–200 mm Other lengths on request
+
+Dimensional tolerance ±0.05 mm Precision machining down to ±0.01 mm, after engineering review
+
+Order quantity From 10 pcs Small batches from 100 pcs, mass production from 5,000 pcs
 
 01 / CHOOSE THE ROOT ROUTE
 
@@ -7154,6 +7190,50 @@ Cold Heading + Secondary Machining Integrate repeated bulk geometry through form
 
 Choosing a manufacturing route for a custom screw
 
+#### Engineering and R&D
+
+Bring a requirement, a sample or a finished drawing. We work on the design first, then on the tooling and the production route.
+
+##### 3D CAD modeling
+
+We turn a drawing, a sketch or a sample into a 3D model, so head clearance, shoulder position and thread engagement can be checked in your assembly before tooling is cut.
+
+##### Finite element analysis (FEA)
+
+We compare stress in the areas that usually decide the design: under the head, around the drive recess and at the thread runout. The model uses the loads and material condition you supply, and physical tests confirm the result.
+
+##### Torque and stress analysis
+
+We estimate preload, torsion and bearing pressure from thread size, material, friction and mating part, then propose a tightening torque to verify on the real joint.
+
+##### Design for manufacturing (DFM)
+
+We mark the radii, transitions, recess depths and tolerances that make a part hard to form or machine, and suggest changes that keep the function.
+
+##### Custom drive profile development
+
+We develop non-standard recesses together with the matching driver bit, for tamper resistance, limited access or a tool your service team already uses.
+
+##### Proprietary fastening solutions
+
+When a standard screw cannot do the job, we develop a fastener for one application, combining locating, sealing, locking or retention features in a single part.
+
+#### How we check the parts
+
+Name the checks you need in the RFQ. Method, sample size and report are agreed in the quotation. Read how an inspection plan is agreed .
+
+Check What it covers
+
+Dimensional inspection Lengths, diameters, shoulders and head geometry against the limits on your drawing.
+
+Automated optical sorting Camera-based sorting of visible external dimensions across the lot.
+
+Torque and tensile testing Drive, failure torque or breaking load, to the test condition you specify.
+
+Hardness testing Hardness after heat treatment, on the scale and location named on the drawing.
+
+Corrosion resistance testing For coated or passivated parts, to an agreed method, duration and pass criterion.
+
 #### Quote the complete chain.
 
 Include material grade, final condition, drive, thread, critical fits, finish, cleaning, locking features, sample approval and inspection records.
@@ -7162,7 +7242,7 @@ Prepare your RFQ ↗
 
 #### Confirm the route for the drawing.
 
-Process coverage is reviewed for the actual part. Equipment ownership, partner operations, size limits and test arrangements are confirmed during quotation rather than inferred from a process name.
+The figures on this page describe our normal range. The route, any outside processing and the tests for your part are confirmed in the quotation.
 
 Start with the material ↗
 
@@ -7720,7 +7800,7 @@ Next process Thread Rolling, Cutting & Tapping
 
 ### Thread Rolling, Cutting & Tapping
 Source: https://zufek.net/capabilities/threading/
-Last modified: 2026-12-22T12:02:50.608Z
+Last modified: 2026-12-23T01:28:19.051Z
 
 PROCESS / THREAD GENERATION
 
@@ -7734,7 +7814,7 @@ Flat dies press the thread in while the part turns between them. The blank grows
 
 #### Flat-die and cylindrical-die rolling
 
-External threads are formed by displacement. Suitable material condition, blank diameter and tool geometry are essential. Machine capability sets the actual size range; no universal M0.8–M12 limit applies.
+External threads are formed by displacement. Suitable material condition, blank diameter and tool geometry are essential. Our normal range for custom screws is M1 to M24; the actual limit depends on the profile, material and thread length.
 
 #### Single-point cutting and special profiles
 
@@ -8444,7 +8524,7 @@ Next process CCD Vision & Dimensional Inspection
 
 ### CCD Vision & Dimensional Inspection
 Source: https://zufek.net/capabilities/inspection/
-Last modified: 2026-12-22T11:58:08.508Z
+Last modified: 2026-12-23T01:28:19.051Z
 
 PROCESS / ACCEPTANCE
 
@@ -8474,7 +8554,7 @@ Coating thickness, specified salt-spray testing, metallography, fatigue and hydr
 
 #### Sampling versus full inspection
 
-Agree which characteristics receive 100% screening, sampling or first-article approval. Equipment availability, external laboratory work and reporting are confirmed for the order; no unverified in-house laboratory claim is made.
+Agree which characteristics receive 100% screening, sampling or first-article approval. External laboratory work and reporting are confirmed for the order.
 
 Process outcome reference; final requirements follow the approved drawing.
 

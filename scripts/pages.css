@@ -427,3 +427,8 @@ main:not(.home){
 @keyframes settle{from{transform:scale(1.03)}}
 @keyframes rise{from{opacity:0;transform:translateY(12px)}}
 @media print{main:not(.home){& :is(.onpage,.home){display:none}& .page-heading{background:none;color:#000}}}
+/* Capability figures: four in a row, two by two on phones. */
+main:not(.home){
+ & .limits .company-facts{grid-template-columns:repeat(4,minmax(0,1fr));& small{text-transform:none}}
+ @media(max-width:760px){& .limits .company-facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px;& p{font-size:15px}}& .catalog-grid:has(.catalog-card>figure):has(>:is(:nth-child(4),:nth-child(7),:nth-child(8)):last-child){grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:20px 16px}& .section-top{align-items:flex-start;text-align:left}}
+}
