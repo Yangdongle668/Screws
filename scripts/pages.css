@@ -206,6 +206,7 @@ main:not(.home){
   & #dwg svg{overflow:visible}
   & figcaption{left:0;bottom:12px;max-width:none;white-space:nowrap;font-size:14px;color:#b9c6d9}
   & #dwg .o{fill:#ffffff1a}
+  & #dwg .d{fill:var(--navy)}
   & .dock{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr);padding:18px var(--g) 20px;background:#fff;color:var(--ink)}
   & .ctl,& .last{padding:0}
   & .last{margin-top:8px}

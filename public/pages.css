@@ -1133,6 +1133,9 @@ main:not(.home) .part.detail-hero figcaption {
 main:not(.home) .part.detail-hero #dwg .o {
   fill: #ffffff1a;
 }
+main:not(.home) .part.detail-hero #dwg .d {
+  fill: var(--navy);
+}
 main:not(.home) .part.detail-hero .dock {
   grid-column: 1/-1;
   display: grid;

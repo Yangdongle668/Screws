@@ -1,11 +1,11 @@
 // The process scene. Time runs 0 finished part, 1 blank, 2 heading, 3 threading, 4 finish, 5 inspection.
 import * as T from './vendor/three.module.js';
 import {Screw,spec,lerp,blank,headed,metal,FINISH,clamp,mix,smooth,TAU} from './screw.js';
-import {seg,small,still} from './view.js';
+import {seg,still} from './view.js';
 const DEMO={m:8,t:22,s:16,drive:'hex'},DONE=spec('shoulder',DEMO),BLANK=blank(DONE),HEADED=headed(DONE),st=x=>Math.sin(clamp(x)*Math.PI);
 // pose(t) returns k => x, y (share of the view), length share, axis turn, tilt toward the viewer.
 export function maker(v,calls,pose){
- const mat=metal(),screw=new Screw(mat,small()?96:144),part=new T.Group(),rig=new T.Group();screw.rotation.order='YXZ';part.add(screw);rig.add(part);v.scene.add(rig);
+ const mat=metal(),screw=new Screw(mat),part=new T.Group(),rig=new T.Group();screw.rotation.order='YXZ';part.add(screw);rig.add(part);v.scene.add(rig);
  const tool=new T.MeshStandardMaterial({metalness:1,roughness:.45,color:'#6d7886',side:T.DoubleSide});
  const wire=new T.Mesh(new T.CylinderGeometry(BLANK.R,BLANK.R,120,64),mat);part.add(wire);
  const R=DONE.R,punch=new T.Mesh(new T.LatheGeometry([[0,0],[R*.97,0],[R,-.6],[R,-DONE.H*.55],[R+.6,-DONE.H*.62],[12,-DONE.H*.62],[12.6,-DONE.H*.55],[12.6,26],[9,27],[9,70],[0,60]].map(p=>new T.Vector2(...p)),80),tool);part.add(punch);

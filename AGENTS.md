@@ -19,4 +19,5 @@
 - 首页正文在 `scripts/home-sections.mjs`，交互源码在 `scripts/home/`，生成时打包为 `public/home.js`（不要直接改该文件）；样式为 `public/home.css`。公开页面禁止 `style=` 属性，动态样式用 `element.style.setProperty`。没有WebGL、关闭动画或禁用脚本时内容仍须可读。
 - 其他公开页面的版式由 `scripts/page-layout.mjs`（区块顺序、页内导航、3D区块）和 `scripts/pages.css`、`scripts/pages.js` 控制，生成时输出到 `public/`（不要直接改输出文件）；3D尺寸与工序演示源码为 `scripts/home/part.js`，与首页共用 `bench.js`、`maker.js`。产品与工艺页在生成时会重排原有区块（参数表并入标签页，关联链接并入横向图片条），新增内容仍写在原内容源里，不要在版式文件里写正文。字号只用 `pages.css` 顶部的一套变量（`--t1`、`--t2`、`--t3`、`--lead`），照片保持3:2完整显示，不整屏裁切放大。
 - 独立Docker后台在 `docker/admin/`，说明见 `docs/ADMIN.md`；原后台保留在 `/admin/classic/`，新后台里尚未重做的栏目由它嵌入。操作记录不得写入客户资料，工作群通知默认不含客户姓名和公司。改动后运行 `node docker/verify-admin.mjs`。
+- 槽型（内六角、梅花、防拆等）的形状、名称、说明和各螺丝可选范围都在 `scripts/home/drives.js`，3D、头部端视图、图标和询价文字共用这一份。
 - 没有显卡加速（软件渲染）的设备不运行3D，由 `view.js` 判断并改用 `public/stills/` 的静态图（`.flat` 版式）。改动3D零件后运行 `node scripts/home/stills.mjs` 重新出图。3D画面静止后停止重绘，新增动画需把影响画面的数值传给 `v.settled`。

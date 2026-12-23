@@ -29,7 +29,7 @@ HTML pages are the primary source. This directory lists current indexable public
 
 ### Custom Screw Manufacturer in Dongguan, China
 Source: https://zufek.net/
-Last modified: 2026-12-23T01:28:19.051Z
+Last modified: 2026-12-23T01:44:11.356Z
 
 ### Custom metal screws manufacturer.
 
@@ -75,7 +75,9 @@ Choose a type and change the numbers. The part and its drawing follow.
 
 For discussion only. The part is made to your approved drawing.
 
-Thread size Thread length Shoulder length Drive Hex Six-lobe Quote this screw ↗
+Thread size Thread length Shoulder length Drive Compare drive types
+
+Quote this screw ↗
 
 #### Screw families
 
@@ -1610,7 +1612,7 @@ Threaded shanks, shoulders and tubular components photographed together
 
 ### Custom Shoulder Screws to Drawing
 Source: https://zufek.net/products/shoulder-screws/
-Last modified: 2026-12-23T01:28:19.051Z
+Last modified: 2026-12-23T01:44:11.356Z
 
 CORE CUSTOM SCREWS
 
@@ -1620,7 +1622,9 @@ A head, a locating shoulder and a threaded section combine fastening with contro
 
 Discuss this custom part ↗ For discussion only. The part is made to your approved drawing.
 
-Thread size Thread length Shoulder length Drive Hex Six-lobe Quote this screw ↗
+Thread size Thread length Shoulder length Drive Compare drive types
+
+Quote this screw ↗
 
 ##### Shoulder diameter & length
 
@@ -1854,7 +1858,7 @@ Drawing and sample checks Quality planning Building a custom fastener inspection
 
 ### Captive Screws to Drawing
 Source: https://zufek.net/products/captive-screws/
-Last modified: 2026-12-23T01:28:19.051Z
+Last modified: 2026-12-23T01:44:11.356Z
 
 DESIGNED FOR RETENTION
 
@@ -1864,7 +1868,9 @@ Retention-oriented screw designs. Share the mating assembly so the retaining fea
 
 Request a drawing review ↗ For discussion only. The part is made to your approved drawing.
 
-Thread size Thread length Shoulder length Drive Hex Six-lobe Quote this screw ↗
+Thread size Thread length Shoulder length Drive Compare drive types
+
+Quote this screw ↗
 
 #### Review the captive screw in both service positions
 
@@ -2012,7 +2018,7 @@ Connect repair access, replacement-part control and evidence-backed product info
 
 ### Special Head Screws to Drawing
 Source: https://zufek.net/products/special-head-screws/
-Last modified: 2026-12-23T01:28:19.051Z
+Last modified: 2026-12-23T01:44:11.356Z
 
 APPLICATION-SPECIFIC GEOMETRY
 
@@ -2022,7 +2028,9 @@ Alternative head and drive geometries for access, clearance and assembly require
 
 Request a drawing review ↗ For discussion only. The part is made to your approved drawing.
 
-Thread size Thread length Shoulder length Drive Hex Six-lobe Quote this screw ↗
+Thread size Thread length Shoulder length Drive Compare drive types
+
+Quote this screw ↗
 
 #### Drawing and sample checks
 
@@ -2638,7 +2646,7 @@ Samples Tooling and samples take approximately 10–15 days after drawing review
 
 ### Security & Tamper-Resistant Screws to Drawing
 Source: https://zufek.net/products/security-screws/
-Last modified: 2026-12-23T01:28:19.051Z
+Last modified: 2026-12-23T01:44:11.356Z
 
 CORE CUSTOM SCREWS
 
@@ -2648,7 +2656,9 @@ Special drive interfaces help restrict casual access while allowing an approved 
 
 Discuss this custom part ↗ For discussion only. The part is made to your approved drawing.
 
-Thread size Thread length Shoulder length Drive Hex Six-lobe Quote this screw ↗
+Thread size Thread length Shoulder length Drive Compare drive types
+
+Quote this screw ↗
 
 ##### Drive options
 
@@ -2868,7 +2878,7 @@ Connect repair access, replacement-part control and evidence-backed product info
 
 ### Custom Hollow & Through-Hole Screws
 Source: https://zufek.net/products/hollow-screws/
-Last modified: 2026-12-23T01:28:19.051Z
+Last modified: 2026-12-23T01:44:11.356Z
 
 CORE CUSTOM SCREWS
 
@@ -2878,7 +2888,9 @@ An axial bore creates a passage through a threaded component for an application-
 
 Discuss this custom part ↗ For discussion only. The part is made to your approved drawing.
 
-Thread size Thread length Shoulder length Drive Hex Six-lobe Quote this screw ↗
+Thread size Thread length Shoulder length Drive Compare drive types
+
+Quote this screw ↗
 
 ##### Bore geometry
 
@@ -3088,7 +3100,7 @@ Review data-centre equipment fasteners for service access, captive retention, co
 
 ### Custom Flange Screws to Drawing
 Source: https://zufek.net/products/flange-screws/
-Last modified: 2026-12-23T01:28:19.051Z
+Last modified: 2026-12-23T01:44:11.356Z
 
 CORE CUSTOM SCREWS
 
@@ -3098,7 +3110,9 @@ An integral flange provides a drawing-defined bearing footprint without a separa
 
 Discuss this custom part ↗ For discussion only. The part is made to your approved drawing.
 
-Thread size Thread length Shoulder length Drive Hex Six-lobe Quote this screw ↗
+Thread size Thread length Shoulder length Drive Compare drive types
+
+Quote this screw ↗
 
 ##### Flange dimensions
 
@@ -3320,7 +3334,7 @@ Review EV charging enclosure screws through joint function, gasket stack, securi
 
 ### Knurled Thumb & Adjustment Screws to Drawing
 Source: https://zufek.net/products/knurled-thumb-screws/
-Last modified: 2026-12-23T01:28:19.051Z
+Last modified: 2026-12-23T01:44:11.356Z
 
 CORE CUSTOM SCREWS
 
@@ -3330,7 +3344,9 @@ A grip-oriented head supports manual adjustment, with optional tool drive for th
 
 Discuss this custom part ↗ For discussion only. The part is made to your approved drawing.
 
-Thread size Thread length Shoulder length Drive Hex Six-lobe Quote this screw ↗
+Thread size Thread length Shoulder length Drive Compare drive types
+
+Quote this screw ↗
 
 ##### Grip style
 
@@ -3550,7 +3566,7 @@ How automation teams can specify shoulder screws for locating, pivoting and adju
 
 ### Custom Set Screws & Grub Screws to Drawing
 Source: https://zufek.net/products/set-screws/
-Last modified: 2026-12-23T01:28:19.051Z
+Last modified: 2026-12-23T01:44:11.356Z
 
 CORE CUSTOM SCREWS
 
@@ -3560,7 +3576,9 @@ Headless threaded components transfer a locating or clamping action through a sp
 
 Discuss this custom part ↗ For discussion only. The part is made to your approved drawing.
 
-Thread size Thread length Shoulder length Drive Hex Six-lobe Quote this screw ↗
+Thread size Thread length Shoulder length Drive Compare drive types
+
+Quote this screw ↗
 
 ##### Tip options
 
