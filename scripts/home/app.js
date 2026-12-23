@@ -19,7 +19,7 @@ function story(){
  const draw=maker(v,calls,pose);let t=0;
  return now=>{
   const el=$('#story'),raw=clamp((scrollY-el.offsetTop+head$.offsetHeight)/(el.offsetHeight-stage.offsetHeight))*5.7,goal=raw;if(!v.on)return;v.size();
-  t=still||Math.abs(goal-t)<.0005?goal:mix(t,goal,.11);v.coast();
+  t=still||Math.abs(goal-t)<.0005?goal:mix(t,goal,.11);v.coast();if(v.settled(now,t,pick,still||t>=.4||now))return;
   const i=Math.min(4,Math.floor(t)),{head,strike:hit}=draw(t,now,pick);
   bg.copy(C[i]).lerp(C[Math.min(5,i+1)],smooth(seg(t-i,.45,.75)));stage.style.backgroundColor='#'+bg.getHexString();const light=t>4.6;stage.style.color=light?'#14243c':'#fff';
   const show=(e,o)=>{e.style.opacity=o;e.style.visibility=o>.01?'visible':'hidden'};show(hero,1-seg(t,.08,.35));show(hint,1-seg(t,.05,.2));hero.style.transform=`translateY(${-seg(t,0,.4)*60}px)`;

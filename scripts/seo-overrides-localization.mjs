@@ -56,8 +56,9 @@ put(d['/faq/'],'Antworten auf häufige Einkaufs- und Technikfragen vor der Anfra
 
 export function applySeoOverrideTranslations(){
  const sources=[...Object.values(seoTitles),...Object.values(seoDescriptions)];
- for(const source of sources)if(!review[source])throw Error('Missing SEO override translation: '+source);
- for(const title of Object.values(seoTitles))if(title.length<=52)review[title+' | ZUFEK']=Object.fromEntries(Object.entries(review[title]).map(([locale,value])=>[locale,value+' | ZUFEK']));
+ // The public site is English only; overrides added after that change have no translation.
+ const untranslated=sources.filter(source=>!review[source]);if(untranslated.length)console.warn('SEO overrides without translations (retired locales): '+untranslated.length);
+ for(const title of Object.values(seoTitles))if(title.length<=52&&review[title])review[title+' | ZUFEK']=Object.fromEntries(Object.entries(review[title]).map(([locale,value])=>[locale,value+' | ZUFEK']));
  fs.writeFileSync('translations/seo-overrides-review.json',JSON.stringify(review,null,2)+'\n');
  for(const locale of ['de','es','it','fr','zh']){const file='translations/'+locale+'.json',dictionary=JSON.parse(fs.readFileSync(file,'utf8'));for(const [source,values]of Object.entries(review))dictionary[source]=values[locale];fs.writeFileSync(file,JSON.stringify(dictionary,null,2)+'\n');}
  return Object.keys(review).length;

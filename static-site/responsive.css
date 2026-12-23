@@ -171,3 +171,10 @@ body:not(.admin-page) main :where(a,button,li,h1,h2,h3,p){min-width:0}
 .short-answer p{margin:0;font-size:16px;line-height:1.6;color:var(--ink)}
 /* Orange is kept for the header button; buttons inside pages use the logo blue. */
 :where(main,.cookie-notice,#cookie-dialog) .btn.btn.primary{background:var(--accent);color:#fff}:where(main,.cookie-notice,#cookie-dialog) .btn.btn.primary:hover{background:#083a82}main .cta-band .btn.btn.primary,.home .stage .btn.btn.primary,.home #quote .btn.btn.primary{background:#fff;color:var(--ink)}main .cta-band .btn.btn.primary:hover,.home .stage .btn.btn.primary:hover,.home #quote .btn.btn.primary:hover{background:#dfe8f5}
+
+/* Consent bar: one slim row on wide screens, no heading on phones (the section keeps its aria-label). */
+@media(min-width:761px){
+ .cookie-notice:not([hidden]){left:0;right:0;bottom:0;max-width:none;padding:12px 5%;border-width:1px 0 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 32px;align-items:center;box-shadow:0 -6px 24px #091e3e1a}
+ .cookie-notice strong{display:none}.cookie-notice p{margin:0;font-size:12px;line-height:1.5}.cookie-notice .button-row{margin:0;flex-wrap:nowrap}
+}
+@media(max-width:760px){.cookie-notice{padding:10px 16px 12px}.cookie-notice strong{display:none}.cookie-notice p{margin:0 0 8px}}

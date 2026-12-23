@@ -1155,10 +1155,15 @@ main:not(.home) .part.detail-hero .last .btn {
 main:not(.home) .part.detail-hero .last .btn:hover {
   background: #083b84;
 }
-main:not(.home) .part.detail-hero.flat {
-  grid-template-columns: minmax(0, 1fr);
-}
 main:not(.home) .part.detail-hero.flat .view {
+  background:
+    var(--still) no-repeat center/auto 84%,
+    radial-gradient(
+      60% 70% at 55% 50%,
+      #24426e,
+      #10233f00);
+}
+main:not(.home) .part.detail-hero.flat canvas {
   display: none;
 }
 main:not(.home) .run.detail-hero {
@@ -1263,19 +1268,29 @@ main:not(.home) .run.detail-hero.flat .stage {
   position: static;
   height: auto;
   min-height: 0;
-  padding: 72px var(--g) 60px;
+  padding: 0 0 60px;
 }
 main:not(.home) .run.detail-hero.flat :is(canvas, .bar, #calls) {
   display: none;
 }
-main:not(.home) .run.detail-hero.flat :is(.page-heading, .tell) {
+main:not(.home) .run.detail-hero.flat .page-heading {
+  position: relative;
+  inset: auto;
+  box-sizing: border-box;
+  height: calc(100vh - var(--sticky-header-height));
+  height: calc(100svh - var(--sticky-header-height));
+  padding: 72px var(--g) 84px;
+  opacity: 1;
+  transform: none;
+  background: var(--still) no-repeat center/min(64%, 900px) auto;
+}
+main:not(.home) .run.detail-hero.flat .tell {
   position: static;
   opacity: 1;
   transform: none;
   gap: 22px;
-}
-main:not(.home) .run.detail-hero.flat .tell {
-  margin-top: 48px;
+  margin: 0;
+  padding: 0 var(--g);
 }
 main:not(.home) .run.detail-hero.flat .tell h2 {
   font-size: var(--t2);
@@ -2497,6 +2512,20 @@ main:not(.home) .catalog-grid:has(.catalog-card > figure):has(> :nth-child(2):la
   }
   main:not(.home) .run.detail-hero:has(.sw) :is(.page-heading, .tell) {
     bottom: 200px;
+  }
+  main:not(.home) .run.detail-hero.flat {
+    height: auto;
+  }
+  main:not(.home) .run.detail-hero.flat .page-heading {
+    inset: auto;
+    padding: 68px var(--g) 150px;
+    background-size: min(78%, 900px) auto;
+  }
+  main:not(.home) .run.detail-hero.flat .tell {
+    inset: auto;
+  }
+  main:not(.home) .run.detail-hero.flat:has(.sw) .page-heading {
+    padding-bottom: 200px;
   }
   main:not(.home) .cta-band {
     align-items: flex-start;

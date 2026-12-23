@@ -66,7 +66,7 @@ export function specSection(slug){
  return `<section class="section compact spec-reference"><h2>${specCopy.heading}</h2><p>${specCopy.intro}</p><table><thead><tr>${specCopy.columns.map(c=>`<th scope="col">${c}</th>`).join('')}</tr></thead><tbody>${keys.map(([p,t,d,r])=>`<tr><th scope="row">${esc(p)}</th><td>${esc(t)}</td><td>${esc(d)}</td><td>${esc(r)}</td></tr>`).join('')}</tbody></table></section>`;
 }
 export function buyingSection(){
- return `<section class="section compact buying-terms"><h2>${specCopy.buyHeading}</h2><p>${specCopy.buyIntro}</p><ul class="trust-facts">${specCopy.facts.map(f=>`<li>${f}</li>`).join('')}</ul><dl>${specCopy.terms.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl></section>`;
+ return `<section class="section compact buying-terms"><h2>${specCopy.buyHeading}</h2><p>${specCopy.buyIntro}</p><ul class="trust-facts">${specCopy.facts.map(f=>`<li>${f==='Dalang, Dongguan, China'?`<a href="/about/">${f}</a>`:f}</li>`).join('')}</ul><dl>${specCopy.terms.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl></section>`;
 }
 
 // Translations: de, es, it, fr, zh. Numbers, grades and standard numbers stay identical to the English source.

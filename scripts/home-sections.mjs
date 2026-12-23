@@ -66,7 +66,7 @@ export function buildHomeScript(){
 export function enrichHome(pages){
  const version=name=>createHash('sha256').update(fs.readFileSync('public/'+name)).digest('hex').slice(0,10);
  const old=pages['/'];
- const html=old.replace(/<main id="main">[\s\S]*<\/main>/,()=>homeMain(pages,old)).replace(/(<link rel="stylesheet" href="\/responsive\.css[^>]*>)/,`$1<link rel="stylesheet" href="/home.css?v=${version('home.css')}"><script src="/home.js?v=${version('home.js')}" defer></script>`);
+ const html=old.replace(/<main id="main">[\s\S]*<\/main>/,()=>homeMain(pages,old)).replace(/(<link rel="stylesheet" href="\/responsive\.css[^>]*>)/,`$1<link rel="stylesheet" href="/home.css?v=${version('home.css')}">`).replace(/<\/body>/,`<script src="/home.js?v=${version('home.js')}" defer></script></body>`);
  pages['/']=html;fs.writeFileSync('static-site/index.html.generating',html);fs.renameSync('static-site/index.html.generating','static-site/index.html');
  const runtime=JSON.parse(fs.readFileSync('lib/runtime-pages.json'));runtime['/']=html;fs.writeFileSync('lib/runtime-pages.json',JSON.stringify(runtime));
 }

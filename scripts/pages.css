@@ -210,8 +210,7 @@ main:not(.home){
   & .ctl,& .last{padding:0}
   & .last{margin-top:8px}
   & .last .btn{background:var(--accent);color:#fff}& .last .btn:hover{background:#083b84}
-  &.flat{grid-template-columns:minmax(0,1fr)}
-  &.flat .view{display:none}
+  &.flat .view{background:var(--still) no-repeat center/auto 84%,radial-gradient(60% 70% at 55% 50%,#24426e,#10233f00)}&.flat canvas{display:none}
  }
  /* the operation, run by scrolling */
  & .run.detail-hero{height:300vh;background:var(--deep);
@@ -230,7 +229,7 @@ main:not(.home){
   & input[type=range]::-moz-range-progress{height:3px;background:#fff}
   & input[type=range]::-webkit-slider-thumb{background:#fff}
   & input[type=range]::-moz-range-thumb{background:#fff}
-  &.flat{height:auto;& .stage{position:static;height:auto;min-height:0;padding:72px var(--g) 60px}& :is(canvas,.bar,#calls){display:none}& :is(.page-heading,.tell){position:static;opacity:1;transform:none;gap:22px}& .tell{margin-top:48px}& .tell h2{font-size:var(--t2)}}
+  &.flat{height:auto;& .stage{position:static;height:auto;min-height:0;padding:0 0 60px}& :is(canvas,.bar,#calls){display:none}& .page-heading{position:relative;inset:auto;box-sizing:border-box;height:calc(100vh - var(--sticky-header-height));height:calc(100svh - var(--sticky-header-height));padding:72px var(--g) 84px;opacity:1;transform:none;background:var(--still) no-repeat center/min(64%,900px) auto}& .tell{position:static;opacity:1;transform:none;gap:22px;margin:0;padding:0 var(--g)}& .tell h2{font-size:var(--t2)}}
  }
 
  /* ---- A picture beside the text that explains it ---- */
@@ -411,6 +410,7 @@ main:not(.home){
   & :is(.scene,.studio).detail-hero{display:flex;flex-direction:column;&>div:first-child:not(.detail-art,.process-visual),&>.page-heading{order:-1;padding:68px var(--g) 32px}& figure{height:auto}& figcaption{position:static;padding:10px var(--g);background:var(--navy);color:#b9c6d9}}
   & .run.detail-hero{height:260vh;& .page-heading,& .tell{inset:68px var(--g) 150px}& .bar{bottom:76px;flex-wrap:wrap;gap:8px}& .sw{flex-wrap:nowrap}}
   & .run.detail-hero:has(.sw) :is(.page-heading,.tell){bottom:200px}
+  & .run.detail-hero.flat{height:auto;& .page-heading{inset:auto;padding:68px var(--g) 150px;background-size:min(78%,900px) auto}& .tell{inset:auto}}& .run.detail-hero.flat:has(.sw) .page-heading{padding-bottom:200px}
   & .cta-band{align-items:flex-start}
   & .rail.topic-context{& .rail-go{display:none}& li{flex-basis:66vw}}
   & .sheets .sheets-nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:calc(var(--g)*-1);padding-inline:var(--g);& a{flex:none}}

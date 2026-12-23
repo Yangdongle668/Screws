@@ -175,7 +175,9 @@ export function layoutPages(pages){
   const fit=(html,width)=>html.replace(/ sizes="[^"]*"/g,` sizes="(max-width:1000px) 100vw, ${width}"`);
   const body=parts.map(x=>/^<(?:div|section) class="[^"]*\b(?:scene|studio)\b/.test(x)?fit(x,'min(54vw, 900px)'):/^<section class="tour|class="article-visual/.test(x)?fit(x,'46vw'):/catalog-card/.test(x)?fit(x,'31vw').replaceAll('(max-width:1000px) 100vw','(max-width:1000px) 46vw'):x).join('').replace(/ ↗(?=<\/h[23]>)/g,'').replace(/<h1>([\s\S]*?)T-Slot/,'<h1>$1<span class="nb">T-Slot</span>').replace(/<h1>([\s\S]*?)<\/h1>/,(m,t)=>plain(t).length>38?m.replace('<h1>','<h1 class="long">'):m).replace(/(<a class="article-card"[^>]*href="([^"]+)"[^>]*>)(?!<img)/g,(m,open,href)=>{const c=covers[href];return c?`${open}<img src="${c[1]}-small.webp" width="560" height="374" alt="${c[2]}" loading="lazy" decoding="async">`:m;});
   html=html.replace(/<main id="main">[\s\S]*<\/main>/,()=>'<main id="main">'+body+'</main>')
-   .replace(/(<link rel="stylesheet" href="\/responsive\.css[^>]*>)/,`$1${three?`<link rel="stylesheet" href="/home.css?v=${version('home.css')}">`:''}<link rel="stylesheet" href="/pages.css?v=${version('pages.css')}"><script src="/pages.js?v=${version('pages.js')}" defer></script>${three?`<script src="/part.js?v=${version('part.js')}" defer></script>`:''}`);
+   .replace(/(<link rel="stylesheet" href="\/responsive\.css[^>]*>)/,`$1${three?`<link rel="stylesheet" href="/home.css?v=${version('home.css')}">`:''}<link rel="stylesheet" href="/pages.css?v=${version('pages.css')}"><script src="/pages.js?v=${version('pages.js')}" defer></script>`)
+   // Last in the page: the 3D bundle must not hold up the menu, the forms or the cookie choices.
+   .replace(/<\/body>/,three?`<script src="/part.js?v=${version('part.js')}" defer></script></body>`:'</body>');
   pages[url]=html;fs.writeFileSync(path.join('static-site',url,'index.html'),html);if(url in runtime)runtime[url]=html;
  }
  fs.writeFileSync('lib/runtime-pages.json',JSON.stringify(runtime));

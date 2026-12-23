@@ -12,12 +12,12 @@
   "lastmod": "2026-12-22T11:58:08.508Z"
  },
  "/products/shoulder-screws/": {
-  "hash": "728c2612c692b071",
-  "lastmod": "2026-12-22T12:05:40.284Z"
+  "hash": "fb0321a036d8cdae",
+  "lastmod": "2026-12-23T01:03:17.924Z"
  },
  "/products/captive-screws/": {
-  "hash": "804932e00c69156c",
-  "lastmod": "2026-12-22T12:05:40.284Z"
+  "hash": "755cea759a0743a7",
+  "lastmod": "2026-12-23T01:03:17.924Z"
  },
  "/products/special-head-screws/": {
   "hash": "16d4086bd6e6dfa2",
@@ -236,20 +236,20 @@
   "lastmod": "2026-12-22T12:00:27.756Z"
  },
  "/products/security-screws/": {
-  "hash": "7eff21118142bfb8",
-  "lastmod": "2026-12-22T12:05:40.284Z"
+  "hash": "9f38c89166cf1c5e",
+  "lastmod": "2026-12-23T01:03:17.924Z"
  },
  "/products/hollow-screws/": {
-  "hash": "dc6a295910fcf9a3",
-  "lastmod": "2026-12-22T12:05:40.284Z"
+  "hash": "981734095060044b",
+  "lastmod": "2026-12-23T01:03:17.924Z"
  },
  "/products/flange-screws/": {
-  "hash": "b8b8b17ad3367ee5",
-  "lastmod": "2026-12-22T12:05:40.284Z"
+  "hash": "92b9c746dbf41e00",
+  "lastmod": "2026-12-23T01:03:17.924Z"
  },
  "/products/knurled-thumb-screws/": {
-  "hash": "f00293006c6dd660",
-  "lastmod": "2026-12-22T12:05:40.284Z"
+  "hash": "d3f7e171dbfb3cc0",
+  "lastmod": "2026-12-23T01:03:17.924Z"
  },
  "/products/set-screws/": {
   "hash": "594a1e93332d3721",
@@ -360,8 +360,8 @@
   "lastmod": "2026-12-22T12:02:50.608Z"
  },
  "/capabilities/post-processing/": {
-  "hash": "dbda76c032329cb8",
-  "lastmod": "2026-12-22T12:02:50.608Z"
+  "hash": "ad8fa9857b18a238",
+  "lastmod": "2026-12-23T01:03:17.924Z"
  },
  "/capabilities/inspection/": {
   "hash": "f3a4ef84bc422d37",
@@ -392,16 +392,16 @@
   "lastmod": "2026-12-22T11:58:08.508Z"
  },
  "/industries/industrial-automation/": {
-  "hash": "e82cddf7bfef166c",
-  "lastmod": "2026-12-22T11:58:08.508Z"
+  "hash": "939979f5b39bfd65",
+  "lastmod": "2026-12-23T01:03:17.924Z"
  },
  "/industries/electronics-optics/": {
-  "hash": "ba3927770d39291c",
-  "lastmod": "2026-12-22T11:58:08.508Z"
+  "hash": "0784d8ea3be688c2",
+  "lastmod": "2026-12-23T01:03:17.924Z"
  },
  "/industries/energy-equipment/": {
-  "hash": "b4617c8286cc5ba4",
-  "lastmod": "2026-12-22T11:58:08.508Z"
+  "hash": "a4953c2cb8512b32",
+  "lastmod": "2026-12-23T01:03:17.924Z"
  },
  "/industries/molds-fixtures/": {
   "hash": "09fe5bb051cfafc9",
@@ -420,16 +420,16 @@
   "lastmod": "2026-12-22T11:58:08.508Z"
  },
  "/materials/carbon-alloy-steel/": {
-  "hash": "8a197260be56572f",
-  "lastmod": "2026-12-22T11:58:08.508Z"
+  "hash": "b2ade9876cb5bf19",
+  "lastmod": "2026-12-23T01:03:17.924Z"
  },
  "/materials/10b21-boron-steel/": {
   "hash": "b6e5b81e92b6aca6",
   "lastmod": "2026-12-22T11:58:08.508Z"
  },
  "/materials/stainless-steel-304-316/": {
-  "hash": "2a6f17d1259988d6",
-  "lastmod": "2026-12-22T11:58:08.508Z"
+  "hash": "953778bc8375b327",
+  "lastmod": "2026-12-23T01:03:17.924Z"
  },
  "/materials/aluminum-alloys/": {
   "hash": "bd1b20984cb316e4",
@@ -444,8 +444,8 @@
   "lastmod": "2026-12-22T11:58:08.508Z"
  },
  "/materials/titanium-alloys/": {
-  "hash": "3165b61dd0c19d1c",
-  "lastmod": "2026-12-22T11:58:08.508Z"
+  "hash": "5a2dbd85698f77d8",
+  "lastmod": "2026-12-23T01:03:17.924Z"
  },
  "/guides/material-strength-selection/": {
   "hash": "cce7ac58f754f75e",

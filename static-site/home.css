@@ -42,7 +42,11 @@
 .home .tabs{display:flex;overflow-x:auto;scrollbar-width:none;margin-top:22px;gap:22px}.home .tabs a{flex:none;padding:16px 0}.home .where{height:auto;grid-template-columns:minmax(0,1fr)}.home .pics{height:240px}.home .say{padding:26px var(--g) 30px;min-height:370px}
 .home dl{gap:16px}.home form{grid-template-columns:minmax(0,1fr)}.home .drop{min-height:190px}}
 @media(prefers-reduced-motion:reduce){.home *{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
-.home.flat #story{height:auto}.home.flat .stage{position:relative;height:auto;padding:20px var(--g) 60px}.home.flat .stage canvas,.home.flat .hint,.home.flat #calls,.home.flat #rail,.home.flat .view{display:none}.home.flat .intro,.home.flat #steps li{position:static;gap:24px;opacity:1;visibility:visible;margin-top:48px}.home.flat .board{grid-template-columns:minmax(0,1fr)}
+.home.flat #story{height:auto}.home.flat .stage{position:relative;top:0;height:auto;padding:0 0 60px}.home.flat .stage canvas,.home.flat .hint,.home.flat #calls,.home.flat #rail,.home.flat .view canvas{display:none}
+/* The first screen keeps the size it has with the animation, so nothing jumps when the still replaces it. */
+.home.flat .intro{position:relative;inset:auto;margin:0;box-sizing:border-box;height:calc(100vh - var(--sticky-header-height));height:calc(100svh - var(--sticky-header-height));padding:clamp(24px,5vh,56px) var(--gv) clamp(108px,14vh,128px);background:url(/stills/home.webp) no-repeat 94% 66%/auto 48%}
+.home.flat #steps li{position:static;gap:24px;opacity:1;visibility:visible;margin:48px var(--gv) 0}.view{--still:none}.flat .view{background:var(--still) no-repeat center/auto 78%,var(--navy)}
+@media(max-width:640px){.home.flat .intro{padding:20px var(--gv) 104px;background:url(/stills/home-tall.webp) no-repeat 60% 42%/auto 42%}}
 .home .btn.primary{background:var(--accent);color:#fff}.home .btn.primary:hover{background:#083a82}.home .stage .btn.primary,.home #quote .btn.primary{background:#fff;color:var(--ink)}.home .stage .btn.primary:hover,.home #quote .btn.primary:hover{background:#dfe8f5}
 
 .home .foot p a{text-underline-offset:4px;pointer-events:auto}
@@ -71,4 +75,4 @@ body:has(main.home) .quick-actions{display:none!important}
 .home .m-copper{--c:#d08560}
 .home .f-steel{--c:#c3c9cf}.home .f-zinc{--c:#c4d3e4}.home .f-black{--c:#23272d}.home .f-nickel{--c:#d8ccb6}.home .f-brass{--c:#e3a02c}.home .f-copper{--c:#d96f45}.home .f-titanium{--c:#8f9196}
 /* Without WebGL (.flat) or without JavaScript the story is plain text. */
-@media(scripting:none){.part,.home #bench,.home form>.drop{display:none}.home #story{height:auto}.home .stage{position:relative;height:auto;padding:20px var(--g) 60px}.home #types,.home .ctl,.home .last,.home .board,.home .stage canvas,.home .hint,.home #calls,.home #rail,.home .view{display:none}.home .intro,.home #steps li{position:static;gap:24px;opacity:1;visibility:visible;margin-top:48px}.home .board{grid-template-columns:minmax(0,1fr)}}
+@media(scripting:none){.part,.home #bench,.home form>.drop{display:none}.home #story{height:auto}.home .stage{position:relative;top:0;height:auto;padding:20px var(--g) 60px}.home #types,.home .ctl,.home .last,.home .board,.home .stage canvas,.home .hint,.home #calls,.home #rail,.home .view{display:none}.home .intro,.home #steps li{position:static;gap:24px;opacity:1;visibility:visible;margin-top:48px}.home .board{grid-template-columns:minmax(0,1fr)}}

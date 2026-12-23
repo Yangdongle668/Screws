@@ -1,5 +1,9 @@
 import {catalog,productOptions,processData} from './catalog.mjs';
 import {materialFamilies,industryFamilies} from './industry-material-content.mjs';
+import {deepContent} from './deep-content.mjs';
+// Pages an industry insight refers to link back to it.
+const more={'material-supply-risk-qualified-alternatives':['/materials/carbon-alloy-steel/','/materials/stainless-steel-304-316/','/materials/titanium-alloys/']};
+const insights=deepContent.filter(a=>a.kind==='insights').map(a=>({...a,on:[...a.related,...(more[a.slug]||[])]}));
 const escape=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 export function buildTopicLinks(url,body,articles){
  const links=[];const add=(path,name,kind,description)=>{if(!body.includes('href="'+path+'"')&&!links.some(x=>x.path===path))links.push({path,name,kind,description});};
@@ -20,5 +24,6 @@ export function buildTopicLinks(url,body,articles){
   const a=articles.find(a=>a.slug===slug);if(a){materials(materialFamilies.filter(m=>m.products.includes(a.product)).slice(0,2));industries(industryFamilies.filter(i=>i.products.includes(a.product)).slice(0,1));}
  }
  if(!links.length)return '';
- return '<section class="section topic-context"><div class="section-top"><div><small>CONNECTED SPECIFICATION TOPICS</small><h2>Connect the part to its requirements.</h2><p>Review these related topics for this design or route. Grade, treatment, geometry and acceptance remain drawing-specific.</p></div></div><div class="topic-context-grid">'+links.slice(0,6).map(x=>'<a href="'+x.path+'"><small>'+escape(x.kind)+'</small><h3>'+escape(x.name)+' ↗</h3><p>'+escape(x.description)+'</p></a>').join('')+'</div></section>';
+ const kept=links.slice(0,6),extra=insights.filter(a=>a.on.includes(url)&&!body.includes('href="'+a.path+'"')).map(a=>({path:a.path,name:a.title,kind:'INDUSTRY INSIGHT',description:a.description}));
+ return '<section class="section topic-context"><div class="section-top"><div><small>CONNECTED SPECIFICATION TOPICS</small><h2>Connect the part to its requirements.</h2><p>Review these related topics for this design or route. Grade, treatment, geometry and acceptance remain drawing-specific.</p></div></div><div class="topic-context-grid">'+[...kept,...extra].map(x=>'<a href="'+x.path+'"><small>'+escape(x.kind)+'</small><h3>'+escape(x.name)+' ↗</h3><p>'+escape(x.description)+'</p></a>').join('')+'</div></section>';
 }

@@ -1584,7 +1584,7 @@ Threaded shanks, shoulders and tubular components photographed together
 
 ### Custom Shoulder Screws to Drawing
 Source: https://zufek.net/products/shoulder-screws/
-Last modified: 2026-12-22T12:05:40.284Z
+Last modified: 2026-12-23T01:03:17.924Z
 
 CORE CUSTOM SCREWS
 
@@ -1816,6 +1816,10 @@ Build an inspection plan one characteristic at a time. For each drawing requirem
 
 A high-strength steel fastener needs a coating decision that considers both corrosion and hydrogen exposure throughout processing.
 
+##### Factory automation: specifying locating and pivot fasteners for repeatable assemblies
+
+How automation teams can specify shoulder screws for locating, pivoting and adjustment, with controlled interfaces and repeat-order evidence.
+
 #### Shoulder bolt reference photograph
 
 DIN 610 geometry reference from Wikimedia Commons. ARFISA Representaciones, SCP · CC BY-SA 3.0
@@ -1824,7 +1828,7 @@ Drawing and sample checks Quality planning Building a custom fastener inspection
 
 ### Captive Screws to Drawing
 Source: https://zufek.net/products/captive-screws/
-Last modified: 2026-12-22T12:05:40.284Z
+Last modified: 2026-12-23T01:03:17.924Z
 
 DESIGNED FOR RETENTION
 
@@ -1969,6 +1973,16 @@ Industry
 ##### Security & Access Equipment
 
 Special-drive and custom-head fasteners for access panels, protective housings and serviceable security equipment.
+
+#### Useful technical reading
+
+##### Data-centre equipment: fastener decisions for cooling, service access and controlled assembly
+
+Review data-centre equipment fasteners for service access, captive retention, controlled passages, cleanliness and final-condition inspection.
+
+##### Repairability and product information: what custom fastener buyers should define now
+
+Connect repair access, replacement-part control and evidence-backed product information without assuming universal passport obligations for screws.
 
 ### Special Head Screws to Drawing
 Source: https://zufek.net/products/special-head-screws/
@@ -2598,7 +2612,7 @@ Samples Tooling and samples take approximately 10–15 days after drawing review
 
 ### Security & Tamper-Resistant Screws to Drawing
 Source: https://zufek.net/products/security-screws/
-Last modified: 2026-12-22T12:05:40.284Z
+Last modified: 2026-12-23T01:03:17.924Z
 
 CORE CUSTOM SCREWS
 
@@ -2818,9 +2832,17 @@ These routes are options for technical review. The approved drawing, quantity an
 
 Explore a proposed assembly, the fastener choices, manufacturing review and sample validation plan. This is an illustrative design study, with no claimed customer delivery or measured performance.
 
+##### EV charging enclosures: why fastener specifications must follow the joint
+
+Review EV charging enclosure screws through joint function, gasket stack, security access, coating and an agreed inspection plan.
+
+##### Repairability and product information: what custom fastener buyers should define now
+
+Connect repair access, replacement-part control and evidence-backed product information without assuming universal passport obligations for screws.
+
 ### Custom Hollow & Through-Hole Screws
 Source: https://zufek.net/products/hollow-screws/
-Last modified: 2026-12-22T12:05:40.284Z
+Last modified: 2026-12-23T01:03:17.924Z
 
 CORE CUSTOM SCREWS
 
@@ -3034,9 +3056,13 @@ These routes are options for technical review. The approved drawing, quantity an
 
 ##### Knurled thumb screws: specifying grip and adjustment
 
+##### Data-centre equipment: fastener decisions for cooling, service access and controlled assembly
+
+Review data-centre equipment fasteners for service access, captive retention, controlled passages, cleanliness and final-condition inspection.
+
 ### Custom Flange Screws to Drawing
 Source: https://zufek.net/products/flange-screws/
-Last modified: 2026-12-22T12:05:40.284Z
+Last modified: 2026-12-23T01:03:17.924Z
 
 CORE CUSTOM SCREWS
 
@@ -3262,9 +3288,13 @@ Explore a proposed assembly, the fastener choices, manufacturing review and samp
 
 A preassembled screw is supplied as a small assembly. The washer, retention method and component sequence need the same control as the screw itself.
 
+##### EV charging enclosures: why fastener specifications must follow the joint
+
+Review EV charging enclosure screws through joint function, gasket stack, security access, coating and an agreed inspection plan.
+
 ### Knurled Thumb & Adjustment Screws to Drawing
 Source: https://zufek.net/products/knurled-thumb-screws/
-Last modified: 2026-12-22T12:05:40.284Z
+Last modified: 2026-12-23T01:03:17.924Z
 
 CORE CUSTOM SCREWS
 
@@ -3487,6 +3517,10 @@ These routes are options for technical review. The approved drawing, quantity an
 ##### Review the fixture adjustment and locking concept
 
 Explore a proposed assembly, the fastener choices, manufacturing review and sample validation plan. This is an illustrative design study, with no claimed customer delivery or measured performance.
+
+##### Factory automation: specifying locating and pivot fasteners for repeatable assemblies
+
+How automation teams can specify shoulder screws for locating, pivoting and adjustment, with controlled interfaces and repeat-order evidence.
 
 ### Custom Set Screws & Grub Screws to Drawing
 Source: https://zufek.net/products/set-screws/
@@ -8272,7 +8306,7 @@ Next process Cleaning, Locking & Assembly
 
 ### Cleaning, Locking & Assembly
 Source: https://zufek.net/capabilities/post-processing/
-Last modified: 2026-12-22T12:02:50.608Z
+Last modified: 2026-12-23T01:03:17.924Z
 
 PROCESS / FINAL CONDITION
 
@@ -8401,6 +8435,10 @@ Hollow, cross-drilled and taper-related custom components for application-specif
 ##### Nickel plating and stainless passivation: different RFQ requirements
 
 ##### Technical cleanliness: writing a useful fastener requirement
+
+##### Battery energy storage equipment: defining fastener interfaces beyond the material grade
+
+Specify battery storage fasteners by mechanical or electrical function, material condition, coating, cleanliness and traceable acceptance.
 
 Next process CCD Vision & Dimensional Inspection
 
@@ -8817,7 +8855,7 @@ Follow the material and strength selection workflow ↗
 
 ### Carbon and Alloy Steel Screws: Grades & Strength
 Source: https://zufek.net/materials/carbon-alloy-steel/
-Last modified: 2026-12-22T11:58:08.508Z
+Last modified: 2026-12-23T01:03:17.924Z
 
 GRADE / CONDITION / FINAL REQUIREMENT
 
@@ -8981,6 +9019,14 @@ A high-strength steel fastener needs a coating decision that considers both corr
 
 A coating belongs in the dimensional plan. The final fit must be evaluated in the condition that the customer receives, not only before surface treatment.
 
+##### Battery energy storage equipment: defining fastener interfaces beyond the material grade
+
+Specify battery storage fasteners by mechanical or electrical function, material condition, coating, cleanliness and traceable acceptance.
+
+##### Material supply risk: qualifying fastener alternatives without losing the approved interface
+
+Qualify alternative fastener materials through final properties, manufacturability, treatment, fit, documentation and controlled release.
+
 ### 10B21 Boron Steel Screws: Forming & Final Properties
 Source: https://zufek.net/materials/10b21-boron-steel/
 Last modified: 2026-12-22T11:58:08.508Z
@@ -9131,7 +9177,7 @@ A high-strength steel fastener needs a coating decision that considers both corr
 
 ### 304 vs 316 Stainless Screws: Grades & Conditions
 Source: https://zufek.net/materials/stainless-steel-304-316/
-Last modified: 2026-12-22T11:58:08.508Z
+Last modified: 2026-12-23T01:03:17.924Z
 
 GRADE / CONDITION / FINAL REQUIREMENT
 
@@ -9316,6 +9362,10 @@ Stainless steel describes several material families. Specify the grade and final
 ##### Nickel plating and stainless passivation: different RFQ requirements
 
 A bright appearance does not identify a surface process. Specify the substrate and required surface function before choosing between plating, passivation or another treatment.
+
+##### Material supply risk: qualifying fastener alternatives without losing the approved interface
+
+Qualify alternative fastener materials through final properties, manufacturability, treatment, fit, documentation and controlled release.
 
 ### Aluminum Screws: 6061, 6082 & 7075 Selection
 Source: https://zufek.net/materials/aluminum-alloys/
@@ -9789,7 +9839,7 @@ Material selection begins with the service environment and mechanical requiremen
 
 ### Titanium Screws: Grade 2 vs Grade 5 vs Grade 23
 Source: https://zufek.net/materials/titanium-alloys/
-Last modified: 2026-12-22T11:58:08.508Z
+Last modified: 2026-12-23T01:03:17.924Z
 
 GRADE / CONDITION / FINAL REQUIREMENT
 
@@ -9946,6 +9996,10 @@ Material selection begins with the service environment and mechanical requiremen
 ##### First-article approval for custom screws: a practical handoff
 
 A sample is most useful when its identity, revision and acceptance scope are clear. First-article planning connects the approved drawing with the evidence needed before the next production decision.
+
+##### Material supply risk: qualifying fastener alternatives without losing the approved interface
+
+Qualify alternative fastener materials through final properties, manufacturability, treatment, fit, documentation and controlled release.
 
 
 ## Industries
@@ -10132,7 +10186,7 @@ A high-strength steel fastener needs a coating decision that considers both corr
 
 ### Custom Fasteners for Industrial Automation
 Source: https://zufek.net/industries/industrial-automation/
-Last modified: 2026-12-22T11:58:08.508Z
+Last modified: 2026-12-23T01:03:17.924Z
 
 LOCATING & MOVING INTERFACES
 
@@ -10254,9 +10308,13 @@ Combining a small locating pin with a screw can reduce separate components, but 
 
 A coating belongs in the dimensional plan. The final fit must be evaluated in the condition that the customer receives, not only before surface treatment.
 
+##### Factory automation: specifying locating and pivot fasteners for repeatable assemblies
+
+How automation teams can specify shoulder screws for locating, pivoting and adjustment, with controlled interfaces and repeat-order evidence.
+
 ### Custom Screws for Electronics & Optical Assemblies
 Source: https://zufek.net/industries/electronics-optics/
-Last modified: 2026-12-22T11:58:08.508Z
+Last modified: 2026-12-23T01:03:17.924Z
 
 COMPACT & ADJUSTABLE PARTS
 
@@ -10378,9 +10436,13 @@ Thread acceptance begins with the specified thread system and fit. The gauge, su
 
 Specify the complete bore, minimum remaining wall, internal edges and acceptance method. Use thread-root geometry and bore offset in the section review.
 
+##### Data-centre equipment: fastener decisions for cooling, service access and controlled assembly
+
+Review data-centre equipment fasteners for service access, captive retention, controlled passages, cleanliness and final-condition inspection.
+
 ### Custom Fasteners for Charging & Energy Equipment
 Source: https://zufek.net/industries/energy-equipment/
-Last modified: 2026-12-22T11:58:08.508Z
+Last modified: 2026-12-23T01:03:17.924Z
 
 ENCLOSURE & CONNECTION DETAILS
 
@@ -10498,6 +10560,10 @@ Match the flange bearing face to the actual supporting surface. Compare the cont
 
 Specify the complete bore, minimum remaining wall, internal edges and acceptance method. Use thread-root geometry and bore offset in the section review.
 
+##### Battery energy storage equipment: defining fastener interfaces beyond the material grade
+
+Specify battery storage fasteners by mechanical or electrical function, material condition, coating, cleanliness and traceable acceptance.
+
 ### Custom Screws for Molds, Tooling & Test Fixtures
 Source: https://zufek.net/industries/molds-fixtures/
 Last modified: 2026-12-22T11:58:08.508Z
@@ -10614,7 +10680,7 @@ A hand-adjusted screw must be accessible, comfortable to grip and compatible wit
 
 Several shoulders can locate several components. A clear dimension scheme explains which axial distances control the assembly and which are consequences of other dimensions.
 
-### Tamper-Resistant Screws for Security & Access Equipment
+### Tamper-Resistant Screws for Security Equipment
 Source: https://zufek.net/industries/security-equipment/
 Last modified: 2026-12-22T11:58:08.508Z
 

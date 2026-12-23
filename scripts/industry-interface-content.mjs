@@ -83,7 +83,7 @@ export const industryInterfaceCopy={
  toolingCaseTitle:'Change example: replace a worn contact pad',
  toolingCase:'Compare the replacement pad thickness, contact shape and material condition with the approved setup. A new pad can shift the workpiece reference even when the screw setting is unchanged. Re-establish the reference position, check the adjustment limits and record the pad and screw revisions. Separate setup measurements from any subsequent workpiece inspection so a successful fixture check is not mistaken for product acceptance.',
  toolingNext:'Compare set-screw points and contact marking',
- securityMetaTitle:'Tamper-Resistant Screws for Security & Access Equipment',
+ securityMetaTitle:'Tamper-Resistant Screws for Security Equipment',
  securityMeta:'Review restricted drives, captive service panels and recessed bearing faces for security housings. Match the tool, access path and finished assembly.',
  securityTitle:'Design for restricted access and authorized maintenance',
  securityIntro:'A special drive can discourage casual removal while still allowing planned servicing. Specify the matching tool and installed access, then decide whether the released screw must stay attached to the panel.',
